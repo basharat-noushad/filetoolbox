@@ -3266,7 +3266,163 @@ export const BLOG_POSTS: BlogPost[] = [
       }
     ]
   },
-
+  {
+    "slug": "how-to-extract-text-from-an-image",
+    "title": "How to Extract Text From an Image or Screenshot",
+    "metaTitle": "How to Extract Text From an Image (Free, In Browser)",
+    "metaDescription": "Extract text from a photo or screenshot with OCR in your browser. Paste, pick a language, copy or save as .txt, and fix common errors.",
+    "excerpt": "Paste a screenshot or upload a JPG, PNG or WebP, choose the language, and copy the recognised text. Here is how to get clean results and fix the usual OCR mistakes.",
+    "category": "Image Guide",
+    "readTime": "7 min read",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "relatedTool": "image-to-text",
+    "relatedTools": [
+      "ocr-pdf",
+      "pdf-to-text",
+      "crop-image"
+    ],
+    "keywords": [
+      "how to extract text from an image",
+      "extract text from screenshot",
+      "copy text from image",
+      "image to text ocr",
+      "get text from photo"
+    ],
+    "sections": [
+      {
+        "paragraphs": [
+          "To extract text from an image, run it through OCR (optical character recognition): open the Image to Text tool, add a JPG, PNG or WebP file or paste a screenshot with Ctrl+V, pick the language, and click Extract Text. The recognised text appears in an editable box where you can copy it or download it as a .txt file.",
+          "The recognition runs in your browser using the Tesseract engine, so the image is not uploaded for English text. This guide covers when OCR is the right tool, the exact steps, what limits accuracy, and how to fix the errors you are most likely to see."
+        ]
+      },
+      {
+        "heading": "When do you need to extract text from an image?",
+        "paragraphs": [
+          "An image of text is just pixels. You cannot select a word, search for it, or paste it into a document. OCR turns those pixels back into characters you can edit. The situations where this saves real time are fairly specific:",
+          "Most people reach for it when retyping would be slow or error-prone. A tracking number, a long URL or a licence key in a screenshot is easy to mistype by hand, and a recognised copy lets you paste it directly. The same goes for a paragraph from a slide, a photographed page of a book, or a table of figures someone sent as a picture."
+        ],
+        "bullets": [
+          "Quoting text from a screenshot of a chat, an app, a video frame or a slide that has no copy option.",
+          "Pulling a reference number, address or code from a photo of a letter, receipt or label.",
+          "Digitising a photographed page of a printed document or book for notes.",
+          "Getting text out of a scanned form that was saved as JPG or PNG instead of PDF.",
+          "Making screenshot content searchable by saving it as a plain text file alongside the image."
+        ]
+      },
+      {
+        "heading": "How to extract text from an image, step by step",
+        "steps": [
+          "Open the Image to Text tool on pdfandimage.com.",
+          "Add the image: drag a JPG, PNG or WebP file onto the drop area, or copy a screenshot and press Ctrl+V (Cmd+V on Mac) anywhere on the page.",
+          "Choose the Language of the text from the dropdown. Options are English, Spanish, French, German and Chinese (Simplified).",
+          "Click Extract Text and wait while the progress bar shows the OCR engine loading and then reading the text.",
+          "Read the result in the text box and correct any mistakes directly there, since the box is editable.",
+          "Click Copy Text to paste it elsewhere, or Download .txt to save it. The file is named after your image."
+        ],
+        "tip": "The paste shortcut is the fastest route for screenshots. Take the screenshot to your clipboard, switch to the tool and press Ctrl+V. You skip saving a file entirely."
+      },
+      {
+        "heading": "Image to text or PDF to text: which one do you need?",
+        "paragraphs": [
+          "Check what you actually have before you start. A screenshot, a phone photo or a saved JPG, PNG or WebP is an image, and Image to Text is the right tool. A PDF is different: if you can already click and highlight words in it, the text exists and PDF to Text extracts it exactly, with no recognition errors at all. If the PDF is a scan and you cannot select anything, it holds page images, and OCR PDF runs recognition on every page.",
+          "A quick test is to open the file and try to drag-select a word. Selection works means no OCR is needed. Selection fails means OCR is the only way to get the characters out, and then image quality decides everything."
+        ]
+      },
+      {
+        "heading": "What the tool supports and its limits",
+        "paragraphs": [
+          "These details come from how the tool is built, so you know what to expect before you start:"
+        ],
+        "bullets": [
+          "Input formats: JPG, PNG and WebP. For HEIC, AVIF or BMP photos, convert them to JPG first.",
+          "One image per run. For a multi-page scanned document, use OCR PDF instead.",
+          "Languages: English, Spanish, French, German and Chinese (Simplified). Pick one language per run.",
+          "Privacy: the image is decoded and recognised in your browser. English recognition data is served from this site. Other languages download their data file once from a public CDN the first time you use them, and the image itself is not uploaded.",
+          "Transparent PNGs are placed on a white background before recognition, so dark text on a transparent layer is still read.",
+          "Output: plain text only. Fonts, colours, columns and layout are not preserved.",
+          "Handwriting is not reliably recognised. The tool is built for printed text."
+        ]
+      },
+      {
+        "heading": "What affects how accurate the text is",
+        "paragraphs": [
+          "OCR compares shapes in the image with known letter forms, so anything that blurs or distorts those shapes costs accuracy. A clean screenshot of system text usually comes out almost perfectly, because the letters are crisp and evenly spaced. A phone photo of a curved book page can contain many errors.",
+          "Resolution matters most. As a rough guide, letters should be at least about 20 to 30 pixels tall in the image. A screenshot taken on a small phone screen and then shrunk by a messaging app is often below that, and recognition suffers. If you have the original, use it instead of a forwarded copy.",
+          "Contrast and background come next. Dark text on a plain light background is ideal. Text over a photo, a gradient or a patterned background gives the engine a hard time, because it cannot separate the letters from the texture behind them. Skew also hurts: a photo taken at an angle makes lines slope, so photograph documents from directly above."
+        ],
+        "tip": "Crop the image to just the block of text you need before running OCR. Removing icons, borders and unrelated content reduces garbage characters. The Crop Image tool does this in a few clicks."
+      },
+      {
+        "heading": "Common mistakes and how to fix them",
+        "paragraphs": [
+          "Most bad results trace back to a handful of causes. Work through them in this order:"
+        ],
+        "bullets": [
+          "Output is gibberish or empty: check the language setting first. Reading French text with English selected, or the reverse, damages accents and word shapes. If the box says no text was found, try a sharper, higher-contrast image.",
+          "Letters swapped, such as 0 and O, 1 and l, rn and m: these are classic OCR confusions. Proofread numbers, codes and names against the original, and fix them in the editable box.",
+          "Lines merged or out of order: multi-column layouts, tables and sidebars are read as one stream. Crop each column separately and run them one at a time.",
+          "Image is blurry or tiny: re-take or re-export the screenshot at full size. Enlarging a low-resolution image adds pixels but not real detail, so it rarely rescues unreadable text.",
+          "Faded or low-contrast text: raise contrast or convert to grayscale before extracting, so the letters stand out from the background.",
+          "Extraction fails with an error: for non-English languages the data file needs a connection the first time. Check your connection and try again.",
+          "Handwriting comes out wrong: expected. Type those parts manually."
+        ]
+      },
+      {
+        "heading": "Tips for the best results",
+        "bullets": [
+          "Screenshot at 100 percent zoom rather than zoomed out. Larger on-screen text gives cleaner recognition.",
+          "Use dark text on a light background. If your app uses dark mode, switch to light mode for the screenshot if you can.",
+          "Hold the camera parallel to the page and use even light, with no shadow across the text.",
+          "Select the correct language every time, even if you extract text often.",
+          "Proofread anything that matters, such as amounts, dates, IDs and email addresses, against the original image.",
+          "Never rely on OCR alone for legal or financial documents. Treat the output as a draft."
+        ],
+        "tip": "For a long block of text, paste it into a document and use find and replace to check for repeating errors, such as a number that keeps appearing as a letter."
+      },
+      {
+        "heading": "Related tasks: PDFs, cropping and plain text",
+        "paragraphs": [
+          "If the text lives in a scanned PDF rather than a single image, use OCR PDF. It renders each page and recognises it in turn, which is quicker than saving every page as an image yourself. If your PDF already has selectable text, PDF to Text pulls it out directly without OCR, which is both faster and exact.",
+          "Crop Image is useful before extraction, to isolate one block of text and drop the clutter around it. For a full walkthrough of scanned documents, see the guide on extracting text from scanned PDFs using OCR."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How do I copy text from an image on my computer?",
+        "a": "Open the Image to Text tool, add the image or paste a screenshot with Ctrl+V, choose the language and click Extract Text. When recognition finishes, click Copy Text and paste it wherever you need it."
+      },
+      {
+        "q": "Is it safe to extract text from a private screenshot?",
+        "a": "For English text, the image is recognised in your browser and is not uploaded. For other languages, only the language data file is downloaded from a public CDN, and your image still stays on your device. You can check the page for the processing notes."
+      },
+      {
+        "q": "What image formats can I use?",
+        "a": "JPG, PNG and WebP. If your photo is HEIC from an iPhone, convert it to JPG first, then extract the text from the converted file."
+      },
+      {
+        "q": "Why is the extracted text full of mistakes?",
+        "a": "The usual causes are a low-resolution image, a wrong language selection, a busy background or a tilted photo. Fix those first, then proofread the output, since characters like 0 and O or 1 and l are easy to confuse."
+      },
+      {
+        "q": "Can it read handwriting?",
+        "a": "Not reliably. The tool is designed for printed text such as screenshots, documents and labels. Handwritten notes will produce errors or no result, so plan to type them manually."
+      },
+      {
+        "q": "Does it keep the original layout, tables or fonts?",
+        "a": "No. The result is plain text in reading order. Columns and tables can end up merged, so crop sections separately if the order matters."
+      },
+      {
+        "q": "Can I extract text from several images at once?",
+        "a": "The tool processes one image per run. For several pages, run them one after another, or put them in a PDF and use OCR PDF."
+      },
+      {
+        "q": "Which languages are supported?",
+        "a": "English, Spanish, French, German and Simplified Chinese. Choose one language per run, since mixing languages in the same image lowers accuracy."
+      }
+    ]
+  }
 
 ]
 
