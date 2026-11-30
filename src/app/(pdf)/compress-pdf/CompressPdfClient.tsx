@@ -110,8 +110,8 @@ export function CompressPdfClient() {
             </div>
           </fieldset>
           <p className="mt-3 text-sm text-amber-900 bg-amber-50 border border-amber-200 rounded-lg px-4 py-2 leading-relaxed">
-            Target size turns every page into an image. Text will not be selectable or searchable,
-            and links and form fields are removed. Your original file is not changed.
+            If lossless compression cannot meet the target, the tool turns pages into images.
+            This removes selectable text, links and form fields from the compressed copy.
           </p>
         </div>
       )}

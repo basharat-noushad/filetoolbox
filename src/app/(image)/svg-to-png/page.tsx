@@ -25,7 +25,7 @@ export async function generateMetadata(): Promise<Metadata> {
 
 const HOW_TO_STEPS = [
   'Upload your SVG file by clicking "Select File" or dragging and dropping it into the upload area.',
-  'Optionally enter a custom width and/or height in pixels for the output PNG. Leave blank to use the SVG\'s original dimensions.',
+  'Enter both width and height in pixels for a new size, or leave both fields blank to use the SVG\'s dimensions.',
   'Click "Convert to PNG" to generate your image and download it instantly.',
 ]
 
@@ -36,7 +36,7 @@ const FAQS = [
   },
   {
     q: 'Can I set a custom resolution for the PNG?',
-    a: 'Yes. Enter a custom width or height (in pixels) in the optional fields. If you set only one dimension, the other will be derived from the SVG\'s aspect ratio.',
+    a: 'Yes. Set both width and height to keep the proportions you want. For example, to double a 200 × 100 SVG, enter 400 × 200. If you change only one dimension, the other keeps its original value.',
   },
   {
     q: 'Will the transparent background be preserved?',
@@ -50,7 +50,7 @@ const FAQS = [
 
 export default function SvgToPngPage() {
   return (
-    <ToolLayout tool={tool} howToSteps={HOW_TO_STEPS} faqs={FAQS}>
+    <ToolLayout tool={tool} howToTitle="How to turn an SVG into a PNG" howToSteps={HOW_TO_STEPS} faqs={FAQS}>
       <SvgToPngClient />
     </ToolLayout>
   )

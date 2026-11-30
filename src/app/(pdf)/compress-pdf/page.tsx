@@ -31,7 +31,7 @@ const FAQS = [
   },
   {
     "q": "What do I lose in Target size mode?",
-    "a": "Pages become images. Text is no longer selectable or searchable, and links, bookmarks and form fields are removed. Page sizes stay the same. Use Lossless mode if you need to keep text."
+    "a": "If lossless compression already fits, the tool keeps the text. Otherwise it converts pages to images at the original page sizes, and the result loses selectable text, links, bookmarks and form fields. Choose Lossless if you must keep selectable text."
   },
   {
     "q": "Why is my PDF not getting smaller in Lossless mode?",
@@ -48,5 +48,15 @@ const FAQS = [
 ]
 
 export default function Page() {
-  return <ToolLayout tool={tool} howToTitle="How to compress a PDF to a target size" howToSteps={HOW_TO_STEPS} faqs={FAQS}><CompressPdfClient /></ToolLayout>
+  return (
+    <ToolLayout tool={tool} howToTitle="How to compress a PDF to a target size" howToSteps={HOW_TO_STEPS} faqs={FAQS}>
+      <CompressPdfClient />
+      <section className="mt-8 space-y-3" aria-labelledby="sample-compression">
+        <h2 id="sample-compression" className="text-xl font-semibold">Try the 200 KB setting on a sample PDF</h2>
+        <p>In a desktop Chrome test, the tool reported 192.2 KB for this 445 KB one-page sample. Your browser may give a slightly different size.</p>
+        <p>Download the sample, select Target size and choose 200 KB. After converting, open the result and read the application reference and the smallest line near the bottom of the form.</p>
+        <a className="text-brand-700 underline" href="/examples/pdf-compression-sample.pdf" download>Download the sample application attachment</a>
+      </section>
+    </ToolLayout>
+  )
 }

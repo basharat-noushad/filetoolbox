@@ -40,13 +40,13 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'how-to-compress-pdf-without-losing-quality',
     title: "How to Compress a PDF: Lossless Options and Size Limits",
-    metaTitle: "How to Compress a PDF Without Downsampling Images",
-    metaDescription: "Learn how lossless PDF structure compression works, why scanned PDFs may not shrink, and what to try when a file exceeds an email or upload limit.",
+    metaTitle: "How to Compress a PDF and Meet an Upload Limit",
+    metaDescription: "Choose lossless PDF compression or a file-size target. Try a 200 KB example and learn what to check before submitting your file.",
     excerpt: "Start with a lossless attempt, compare the actual file sizes, and keep your original. A smaller PDF is useful only if it still meets your document requirements.",
     category: 'PDF Guide',
     readTime: "3 min read",
     datePublished: '2025-05-01',
-    dateModified: "2026-09-29",
+    dateModified: "2026-11-30",
     relatedTool: 'compress-pdf',
     relatedTools: ['merge-pdf', 'split-pdf', 'delete-pdf-pages'],
     keywords: ['compress pdf', 'reduce pdf size', 'compress pdf without losing quality', 'how to compress pdf', 'make pdf smaller'],
@@ -54,7 +54,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     "heading": "What this compressor changes",
     "paragraphs": [
-      "PDF and Image rewrites PDF structure with compressed object streams. It does not resize the images inside a PDF, rasterize pages or offer a target file size. A document that already uses efficient structures may show no reduction. The tool keeps the original when the rewritten file is not smaller."
+      "In Lossless mode, the tool rewrites the PDF structure without lowering image resolution or turning pages into images. A document that already uses efficient structures may show little or no reduction. The tool keeps the original when rewriting it would make it larger."
     ]
   },
   {
@@ -62,15 +62,17 @@ export const BLOG_POSTS: BlogPost[] = [
     "paragraphs": [],
     "steps": [
       "Open Compress PDF and select one file up to 50 MB.",
-      "Click Compress PDF. Keep the browser tab open while processing finishes.",
-      "Read the size comparison and download the result. If no reduction was possible, the download contains the original.",
+      "Select Lossless to keep selectable text, or choose Target size and enter your upload limit. Keep the browser tab open while the file is compressed.",
+      "Read the size comparison and download the result. In Target size mode, check whether the tool reports that the file fits.",
       "Open the downloaded file and check page count, text, diagrams and any interactive content before sharing."
     ]
   },
   {
     "heading": "Can I compress a PDF to 200 KB or 1 MB?",
     "paragraphs": [
-      "There is no guaranteed target size. A 20 MB scanned document is mostly image data, so structure compression alone is unlikely to make it fit a 1 MB portal limit. If you have the source document, export it with appropriate image dimensions. Otherwise, ask whether the recipient accepts separate files and use Split PDF or remove pages that are not required."
+      "Yes. In the Compress PDF tool, choose Target size and select 200 KB or 1 MB. The tool tries lossless compression first. If it still needs a smaller file, it rebuilds the pages as images and adjusts quality and resolution.",
+      "Try the sample application attachment linked on the tool page. In desktop Chrome, the 445 KB sample came out at 192.2 KB as shown by the tool. Open the result and check the smallest line of text before using the same settings on your own file.",
+      "In a second desktop Chrome test, a 36-page sample report started at about 1.60 MB and came out at 456.8 KB. It still exceeded 200 KB. If your result remains too large, compress just the pages the recipient asks for, or ask whether separate files are accepted."
     ]
   },
   {
@@ -89,11 +91,11 @@ export const BLOG_POSTS: BlogPost[] = [
     faqs: [
   {
     "q": "Why did my PDF not get smaller?",
-    "a": "It may already use compressed structures, or most of its size may be image data. This tool does not downsample those images."
+    "a": "In Lossless mode, the tool keeps image resolution, so a scan can stay close to its original size. Use Target size if a smaller file matters more than selectable text."
   },
   {
-    "q": "Are there Low, Medium and High settings?",
-    "a": "No. This compressor uses a single structure-optimization method; it does not offer image-quality levels."
+    "q": "Which mode should I use for a size limit?",
+    "a": "Try Lossless first if you need selectable text. If the file remains over the limit and rasterized pages are acceptable, use Target size and check the output for legibility."
   },
   {
     "q": "Is the PDF uploaded?",
@@ -2680,14 +2682,14 @@ export const BLOG_POSTS: BlogPost[] = [
   // ── 28 ─────────────────────────────────────────────────────────────────────
   {
     slug: 'convert-svg-to-png',
-    title: 'How to Convert SVG to PNG at Any Resolution (Free)',
-    metaTitle: 'Convert SVG to PNG: Free Online Converter (Any Size)',
-    metaDescription: 'Convert SVG to PNG online for free. Set exact pixel dimensions, keep transparency, and download instantly in your browser — no upload, no watermark.',
-    excerpt: 'SVG files look great everywhere, but plenty of tools and platforms still only accept raster images. Here is how to convert SVG to PNG at exactly the resolution you need, without losing quality.',
+    title: 'How to Turn an SVG into a PNG at the Right Size',
+    metaTitle: 'How to Turn an SVG into a PNG with a Custom Size',
+    metaDescription: 'Turn an SVG logo or icon into a PNG in your browser. See how to keep its proportions, choose a pixel size, and check the white background.',
+    excerpt: 'Export a logo or icon as a PNG at the dimensions your project needs. Follow a worked example to keep the original proportions and check the background.',
     category: 'Image Guide',
     readTime: '5 min read',
     datePublished: '2026-08-31',
-    dateModified: '2026-08-31',
+    dateModified: '2026-11-30',
     relatedTool: 'svg-to-png',
     relatedTools: ['png-to-svg', 'resize-image', 'compress-image'],
     keywords: ['convert svg to png', 'svg to png converter', 'svg to png online free', 'how to convert svg to png', 'svg to raster image'],
@@ -2701,23 +2703,22 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: 'SVG vs PNG: What Is Actually Different',
         paragraphs: [
           'An SVG (Scalable Vector Graphic) stores an image as a set of shapes, paths, and coordinates — instructions for how to draw the picture, not the picture itself. That is why an SVG logo looks identical on a phone screen and a billboard: it is redrawn at whatever size is needed, with no loss of sharpness.',
-          'A PNG, by contrast, is a raster (bitmap) format — a fixed grid of pixels. Once exported, a PNG has a set width and height, and enlarging it beyond that size makes it blurry or pixelated. PNG also supports full transparency, which is why it is the standard target format when converting from SVG: you keep the see-through background instead of getting a solid white box.',
+          'A PNG is a fixed grid of pixels. Export at the width and height you need so you can use the PNG without enlarging it afterward.',
         ],
       },
       {
         heading: 'How to Convert SVG to PNG — Step by Step',
         steps: [
           'Open the SVG to PNG tool and drag in your .svg file, or click to browse and select it.',
-          'Enter the width and height you want for the output PNG, in pixels.',
-          'Preview the result to confirm the image looks correct at the chosen size.',
-          'Click "Convert" — the file is rendered entirely in your browser, so nothing is uploaded to a server.',
-          'Click "Download" to save the PNG. Your original SVG file is never changed.',
+          'Leave both size fields blank to use the SVG dimensions, or enter both width and height in pixels to resize it.',
+          'Click "Convert to PNG". The file is rendered in your browser.',
+          'Download the PNG, then open it to check the dimensions and background.',
         ],
       },
       {
         heading: 'Choosing the Right Output Resolution',
         paragraphs: [
-          'This is the one decision that matters most, because unlike converting between two raster formats, you are deciding the pixel dimensions from scratch. Since the source SVG has no fixed size, you can request any resolution and get a perfectly sharp result — there is no upscaling penalty the way there would be with a JPG or PNG source.',
+          'For a logo that measures 200 × 100 in the SVG, enter 400 for Width and 200 for Height to export at twice the size. Changing only Width leaves Height at 100, so the PNG would be 400 × 100 instead.',
         ],
         bullets: [
           'Web icons and favicons — export at the exact pixel size the platform requires, commonly 32×32, 64×64, or 512×512.',
@@ -2725,13 +2726,12 @@ export const BLOG_POSTS: BlogPost[] = [
           'Retina or high-DPI displays — export at 2x or 3x the display size so the image stays sharp on modern screens.',
           'Print or large-format use — export at a high pixel size (2000px+ on the longest side) since PNG cannot be scaled up cleanly after the fact.',
         ],
-        tip: 'When in doubt, export larger than you think you need. A PNG can always be resized down with the Resize Image tool without any quality loss — but it can never be scaled back up sharply once exported too small.',
+        tip: 'Keep the SVG as your master copy. Export it again when you need a PNG at a different size.',
       },
       {
-        heading: 'Keeping Transparency When You Convert',
+        heading: 'Why the PNG Has a White Background',
         paragraphs: [
-          'Most SVGs — logos and icons especially — are designed with a transparent background so they can sit on top of any color or photo. PNG is the right target format specifically because it preserves that transparency through an alpha channel, unlike JPG, which always fills transparent areas with solid white.',
-          'If your converted PNG shows a white background where you expected transparency, check the original SVG — some files include an explicit white background rectangle rather than true transparency, in which case the fill is part of the design, not a conversion issue.',
+          'PNG supports transparency, but this converter renders the SVG on white. Check the corners of the output if you plan to place the logo on a coloured background. For a transparent PNG, export the original SVG with a transparent background in your design editor.',
         ],
       },
       {
@@ -2766,11 +2766,11 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         q: 'What size should I choose when converting SVG to PNG?',
-        a: 'It depends on where the PNG will be used. Match the platform\'s exact pixel requirement when there is one (favicons, app icons); otherwise export larger than you think you need, since a PNG can be resized down later without quality loss but not scaled back up sharply.',
+        a: 'Match the pixel dimensions required by the site or app. To keep the SVG proportions, multiply its width and height by the same amount.',
       },
       {
         q: 'Will the converted PNG keep a transparent background?',
-        a: 'Yes, as long as the original SVG uses true transparency rather than a solid background fill. PNG supports full alpha transparency, so logos and icons keep their see-through background after conversion.',
+        a: 'This converter fills transparent areas with white. To keep transparency, open the SVG in a design editor and export a PNG with a transparent background.',
       },
       {
         q: 'Does converting SVG to PNG reduce image quality?',
@@ -2778,7 +2778,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         q: 'Can I convert multiple SVG files to PNG at once?',
-        a: 'Convert each file individually through the SVG to PNG tool — there is no file limit or account requirement, so you can repeat the process for as many files as you need.',
+        a: 'Convert one SVG at a time. The tool accepts files up to 50 MB, and available browser memory can limit large exports.',
       },
       {
         q: 'Is my SVG file uploaded to a server when I convert it?',
