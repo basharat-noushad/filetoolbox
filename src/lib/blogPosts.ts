@@ -1587,61 +1587,146 @@ export const BLOG_POSTS: BlogPost[] = [
 
   // ── 17 ─────────────────────────────────────────────────────────────────────
   {
-    slug: 'how-to-upscale-image-without-losing-quality',
-    title: "How to Upscale an Image: Larger Dimensions, Realistic Detail",
-    metaTitle: "How to Upscale an Image to 2x, 3x or 4x",
-    metaDescription: "Enlarge an image to 2x, 3x or 4x in your browser and export PNG. Learn how interpolation differs from AI upscaling and what to check before use.",
-    excerpt: "Increasing pixel dimensions can help a layout, but it does not recreate missing detail. This tool uses browser interpolation, not an AI model.",
-    category: 'Image Guide',
-    readTime: "3 min read",
-    datePublished: '2026-07-09',
-    dateModified: "2026-09-29",
-    relatedTool: 'upscale-image',
-    relatedTools: ['resize-image', 'compress-image', 'png-to-jpg'],
-    keywords: ['ai image upscaler free', 'upscale image without losing quality', 'increase image resolution', 'ai upscaler online', 'how to upscale an image'],
-    sections: [
-  {
-    "heading": "Choose a suitable source",
-    "paragraphs": [
-      "Start with the largest clean original you have. A blurry thumbnail stays limited by its source detail even when its pixel dimensions increase."
+    "slug": "how-to-upscale-image-without-losing-quality",
+    "title": "How to Upscale an Image: AI 2× and 4× in Your Browser",
+    "metaTitle": "How to Upscale an Image with AI (2x or 4x) - Free Online",
+    "metaDescription": "Upscale an image 2x or 4x with a Real-ESRGAN AI model in your browser, or enlarge without AI. Private, no upload, saves PNG or JPG.",
+    "excerpt": "Enlarge a JPG, PNG or WebP with an on-device AI model or fast interpolation. Learn the limits, when AI helps, and how to fix common problems.",
+    "category": "Image Guide",
+    "readTime": "8 min read",
+    "datePublished": "2026-07-09",
+    "dateModified": "2026-12-01",
+    "relatedTool": "upscale-image",
+    "relatedTools": [
+      "resize-image",
+      "compress-image",
+      "png-to-jpg"
+    ],
+    "keywords": [
+      "ai image upscaler free",
+      "upscale image without losing quality",
+      "increase image resolution",
+      "ai upscaler online",
+      "how to upscale an image"
+    ],
+    "sections": [
+      {
+        "heading": "How to upscale an image in your browser",
+        "paragraphs": [
+          "To upscale an image, open the Upscale Image tool, drop in a JPG, PNG or WebP file, choose AI upscale at 2× or 4×, and click Upscale Image. The tool runs a Real-ESRGAN neural network on your own device, so nothing is uploaded, and you can download the result as PNG or JPG.",
+          "There is also a fast non-AI option that simply enlarges pixels. The two methods behave very differently, and picking the right one is the main decision in this guide. AI upscaling invents plausible detail; plain enlargement only stretches what is already there."
+        ]
+      },
+      {
+        "heading": "When and why you need to upscale",
+        "paragraphs": [
+          "Upscaling helps when an image is smaller than the space it must fill and you have no larger original. Common cases are a small logo that must appear on a banner, an old photo you want to print, a product shot that a marketplace rejects for being under its minimum size, or a screenshot that looks soft on a high-density display.",
+          "It is not a rescue for every bad image. If you can still find the original file, a larger export from the source app, or a higher-resolution download, use that instead. Upscaling is for the cases where the small version is all you have."
+        ]
+      },
+      {
+        "heading": "Step-by-step: upscale an image",
+        "paragraphs": [],
+        "steps": [
+          "Open the Upscale Image tool and drop in a JPG, PNG or WebP image. The tool shows the current pixel size and the output size for the scale you pick.",
+          "Choose a method. AI upscale (sharper) offers 2× and 4×. Enlarge without AI (fast) offers 2×, 3× and 4×. If the image is too large for AI mode, click Resize to fit when the amber notice appears.",
+          "Pick the output format: PNG for lossless output, or JPG with a quality slider from 50 to 100 (default 92).",
+          "Click Upscale Image. In AI mode a progress bar counts tiles and shows an estimate of the time left. You can press Cancel at any time.",
+          "Drag the comparison slider to inspect original against result, then download the file. The file name ends in the scale, for example photo-4x.png."
+        ]
+      },
+      {
+        "heading": "Choosing between AI and non-AI enlargement",
+        "paragraphs": [
+          "AI mode uses the realesr-general-x4v3 Real-ESRGAN model. The first run downloads a model of roughly 5 MB from this site, and your browser caches it afterwards. The image is cut into overlapping tiles of 192 pixels, each tile is enlarged by the model, and the tiles are blended with feathered edges so seams are not visible. The 2× setting runs the 4× model and then scales the result down by half.",
+          "Non-AI mode uses the browser's built-in high-quality canvas smoothing. It is instant, works on any size your device can hold in memory, and never alters content. It also never adds sharpness, so edges stay soft as the scale grows.",
+          "As a rule: use AI for photographs, textures and artwork where a slightly invented fine detail is acceptable. Use non-AI when fidelity matters more than sharpness, such as a scan of a document, a chart, or anything where an invented stroke could change the meaning."
+        ]
+      },
+      {
+        "heading": "Reference: limits, formats and behaviour",
+        "bullets": [
+          "Input formats: JPG, PNG and WebP. For HEIC, BMP or AVIF files, convert them first with the matching converter.",
+          "AI 4× accepts images up to 1,500 px on the long edge, so the largest output is 6,000 px on the long edge.",
+          "AI 2× accepts images up to 3,000 px on the long edge, which also gives a 6,000 px maximum output.",
+          "Larger images in AI mode need Resize to fit, which shrinks the image to the limit first. That discards detail before the AI sees it, so crop instead if you only need part of the picture.",
+          "Non-AI mode offers 2×, 3× and 4× and has no fixed edge limit, though very large results can run out of device memory.",
+          "Output formats: PNG, or JPG with quality from 50 to 100. JPG has no transparency, so transparent areas are flattened onto white.",
+          "Transparency in PNG and WebP is kept. The model only sees colour, so the alpha channel is enlarged separately with smooth scaling, and soft edges may look slightly different from the colour detail.",
+          "Speed: with WebGPU the tiles run on your graphics card. Without it, the tool falls back to the CPU through WebAssembly, and a large image can take several minutes. The progress label shows GPU or CPU.",
+          "Privacy: the image never leaves your device. Only the model file is downloaded."
+        ]
+      },
+      {
+        "heading": "Common mistakes and how to fix them",
+        "bullets": [
+          "The result looks smooth but not sharp. You probably used non-AI mode. Switch to AI upscale, which adds detail rather than only stretching pixels.",
+          "Faces, hands or small text look wrong. The AI invents detail and can guess incorrectly. Compare with the slider, try 2× instead of 4×, or use non-AI mode for that image.",
+          "The tool says the image is too large. AI limits are 1,500 px at 4× and 3,000 px at 2×. Use Resize to fit, crop the image, or choose 2×.",
+          "It is taking minutes. Your browser has no WebGPU, so it is running on the CPU. Try a recent desktop Chrome or Edge, use a smaller image, or pick 2×.",
+          "Not enough memory error. Close other tabs, try a smaller image or 2×, and avoid phones for large files, since the tool warns that they can run out of memory.",
+          "The output file is huge. A 4× enlargement has sixteen times as many pixels. Save as JPG at quality 80 to 90, or run the result through the image compressor.",
+          "The background turned white. You saved as JPG. Choose PNG to keep transparency.",
+          "Upscaling a screenshot of a photo made things worse. Compression artifacts in the source get enlarged too. Start from the cleanest original you have."
+        ]
+      },
+      {
+        "heading": "Tips for the best results",
+        "paragraphs": [
+          "Quality in equals quality out. Start with the largest, least compressed source, and fix obvious problems such as a wrong crop or rotation before upscaling, because the AI will enlarge those flaws too.",
+          "Match the scale to your need. If a print or banner needs 2,400 px and you have 1,200 px, 2× is enough. Going to 4× only adds processing time, file size and more invented detail."
+        ],
+        "tip": "Always check the result at the size it will be viewed. Zoom to 100% in the comparison slider and look at eyes, text, straight edges and skin. If anything looks plastic or distorted, rerun at 2× or use the non-AI option."
+      },
+      {
+        "heading": "Output choices and file size",
+        "paragraphs": [
+          "Use PNG when the image will be edited again, contains text or flat colour, or needs transparency. Use JPG for photographs that are going straight to a web page or an email, where a quality of 85 to 92 keeps files far smaller with little visible change.",
+          "Upscaled files grow fast. Doubling width and height creates four times as many pixels, and a 4× setting creates sixteen times as many. Actual file size depends on content and format, so there is no fixed multiplier, but plan for a noticeably larger file and compress it afterward if it is going online."
+        ],
+        "tip": "For web use, upscale first, then compress. Compressing before upscaling bakes blocky artifacts into the source that the enlargement then magnifies."
+      },
+      {
+        "heading": "Related tasks",
+        "paragraphs": [
+          "If you only need exact pixel dimensions without any added detail, the Resize Image tool (/resize-image) sets width and height directly. After upscaling, shrink the file with Compress Image (/compress-image). If a transparent PNG must become a smaller JPG for upload, PNG to JPG (/png-to-jpg) handles the conversion."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is this an AI upscaler?",
+        "a": "Yes, by default. AI mode runs the Real-ESRGAN realesr-general-x4v3 model inside your browser at 2× or 4×. A separate Enlarge without AI option does plain browser interpolation at 2×, 3× or 4×."
+      },
+      {
+        "q": "Is my image uploaded anywhere?",
+        "a": "No. The image is processed entirely on your device. The only download is the model file of roughly 5 MB the first time you use AI mode, which your browser then caches."
+      },
+      {
+        "q": "Does AI upscaling recover real detail?",
+        "a": "No. It generates plausible detail learned from many photos, which usually looks sharper but is not the true original. Faces and small text can look slightly off, so compare before and after with the slider before using the result."
+      },
+      {
+        "q": "What are the size limits?",
+        "a": "AI 4× works on images up to 1,500 px on the long edge and AI 2× up to 3,000 px, so either can output up to 6,000 px. Larger images need Resize to fit first. Non-AI mode has no fixed limit but is bounded by device memory."
+      },
+      {
+        "q": "Why is upscaling slow on my device?",
+        "a": "Without WebGPU the model runs on the CPU, and large images can take several minutes. The progress bar shows tiles completed and an estimated time remaining, and you can cancel at any point."
+      },
+      {
+        "q": "Which output format should I choose?",
+        "a": "Choose PNG for lossless output and to keep transparency. Choose JPG, with quality from 50 to 100, for smaller photo files; transparent areas become white because JPG has no alpha channel."
+      },
+      {
+        "q": "Is 2× or 4× better?",
+        "a": "Use 2× when it reaches the size you need, since it is faster, allows larger inputs and invents less detail. Use 4× for very small sources, remembering the 1,500 px input limit."
+      },
+      {
+        "q": "Can I upscale transparent PNGs?",
+        "a": "Yes. Transparency is preserved, because the alpha channel is enlarged separately with smooth scaling. Save as PNG, as JPG would flatten it onto white."
+      }
     ]
-  },
-  {
-    "heading": "Enlarge your image",
-    "paragraphs": [],
-    "steps": [
-      "Select a JPG, PNG or WebP image.",
-      "Choose 2x, 3x or 4x and click Upscale Image.",
-      "Download the PNG and check its edges and detail at the intended display size."
-    ]
-  },
-  {
-    "heading": "What the scale means",
-    "paragraphs": [
-      "A 2x setting doubles width and height, creating four times as many pixels. A 4x setting creates sixteen times as many pixels. File size and memory use vary; they do not follow a guaranteed byte-size multiplier."
-    ]
-  },
-  {
-    "heading": "Interpolation is not AI reconstruction",
-    "paragraphs": [
-      "This tool uses the browser canvas with high-quality smoothing. The browser chooses the interpolation implementation. There is no configured AI reconstruction path in this tool, and it cannot promise to restore faces, text or other missing detail."
-    ]
-  }
-],
-    faqs: [
-  {
-    "q": "Is this an AI upscaler?",
-    "a": "No. It enlarges images using browser interpolation."
-  },
-  {
-    "q": "What format is the output?",
-    "a": "The enlarged image is exported as PNG."
-  },
-  {
-    "q": "Will it sharpen a blurry photo?",
-    "a": "Larger dimensions do not recover missing detail. Compare the result before using it."
-  }
-],
   },
 
   // ── 18 ─────────────────────────────────────────────────────────────────────
