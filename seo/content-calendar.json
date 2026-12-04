@@ -312,14 +312,19 @@
       "workingTitle": "How to Extract Text From an Image or Screenshot",
       "relatedTool": "image-to-text",
       "category": "Image Guides",
-      "status": "pending"
+      "status": "published",
+      "publishedSlug": "how-to-extract-text-from-an-image",
+      "publishedDate": "2026-11-30"
     },
     {
       "keyword": "how to compress a pdf to 200kb",
       "workingTitle": "How to Compress a PDF to 200KB for Online Forms",
       "relatedTool": "compress-pdf",
       "category": "PDF Guides",
-      "status": "pending"
+      "status": "published",
+      "publishedSlug": "how-to-compress-pdf-without-losing-quality",
+      "publishedDate": "2026-11-30",
+      "note": "Existing compress-pdf guide already covers a 200 KB target example; avoiding a near-duplicate post."
     },
     {
       "keyword": "how to blur the background of a photo",
