@@ -67,7 +67,7 @@ const IMAGE_TOOLS = [
   { name: 'Add Watermark',         slug: '/add-watermark-image', Icon: Stamp },
   { name: 'Add Text to Image',     slug: '/add-text-to-image',   Icon: Type },
   { name: 'Upscale Image',         slug: '/upscale-image',       Icon: ZoomIn },
-  { name: 'Bulk Compressor',       slug: '/bulk-image-compressor',Icon: FolderDown },
+  { name: 'Bulk Image Compressor', slug: '/bulk-image-compressor',Icon: FolderDown },
   { name: 'GIF to MP4',            slug: '/gif-to-mp4',          Icon: Film },
   { name: 'MP4 to GIF',            slug: '/mp4-to-gif',          Icon: Clapperboard },
   { name: 'Meme Generator',        slug: '/meme-generator',      Icon: Laugh },
