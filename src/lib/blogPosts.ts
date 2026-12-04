@@ -2689,7 +2689,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: 'Image Guide',
     readTime: '5 min read',
     datePublished: '2026-08-31',
-    dateModified: '2026-11-30',
+    dateModified: '2026-12-04',
     relatedTool: 'svg-to-png',
     relatedTools: ['png-to-svg', 'resize-image', 'compress-image'],
     keywords: ['convert svg to png', 'svg to png converter', 'svg to png online free', 'how to convert svg to png', 'svg to raster image'],
@@ -2713,6 +2713,12 @@ export const BLOG_POSTS: BlogPost[] = [
           'Leave both size fields blank to use the SVG dimensions, or enter both width and height in pixels to resize it.',
           'Click "Convert to PNG". The file is rendered in your browser.',
           'Download the PNG, then open it to check the dimensions and background.',
+        ],
+      },
+      {
+        heading: 'Export a square logo at 512 × 512 pixels',
+        paragraphs: [
+          'For a 128 × 128 SVG logo, enter 512 in both the Width and Height fields. Download the PNG and open its file properties to confirm the dimensions. For a rectangular logo, add padding on a square artboard in your design editor first so the lettering keeps its proportions.',
         ],
       },
       {
