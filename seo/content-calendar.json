@@ -331,7 +331,9 @@
       "workingTitle": "How to Blur the Background of a Photo (Portrait Mode Without a Fancy Camera)",
       "relatedTool": "blur-image",
       "category": "Image Guides",
-      "status": "pending"
+      "status": "published",
+      "publishedSlug": "how-to-blur-the-background-of-a-photo",
+      "publishedDate": "2026-12-07"
     },
     {
       "keyword": "how to convert word to pdf without losing formatting",
@@ -366,7 +368,10 @@
       "workingTitle": "How to Blur Part of a Photo (Faces, Plates, Private Info)",
       "relatedTool": "blur-image",
       "category": "Image Tips",
-      "status": "pending"
+      "status": "published",
+      "publishedSlug": "how-to-blur-the-background-of-a-photo",
+      "publishedDate": "2026-12-07",
+      "note": "Covered by the blur-image guide (mode comparison section); avoids a near-duplicate post."
     },
     {
       "keyword": "how to rearrange pages in a pdf",
