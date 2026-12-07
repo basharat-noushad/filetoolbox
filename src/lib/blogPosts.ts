@@ -2774,7 +2774,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: 'Image Guide',
     readTime: '5 min read',
     datePublished: '2026-08-31',
-    dateModified: '2026-11-30',
+    dateModified: '2026-12-04',
     relatedTool: 'svg-to-png',
     relatedTools: ['png-to-svg', 'resize-image', 'compress-image'],
     keywords: ['convert svg to png', 'svg to png converter', 'svg to png online free', 'how to convert svg to png', 'svg to raster image'],
@@ -2798,6 +2798,12 @@ export const BLOG_POSTS: BlogPost[] = [
           'Leave both size fields blank to use the SVG dimensions, or enter both width and height in pixels to resize it.',
           'Click "Convert to PNG". The file is rendered in your browser.',
           'Download the PNG, then open it to check the dimensions and background.',
+        ],
+      },
+      {
+        heading: 'Export a square logo at 512 × 512 pixels',
+        paragraphs: [
+          'For a 128 × 128 SVG logo, enter 512 in both the Width and Height fields. Download the PNG and open its file properties to confirm the dimensions. For a rectangular logo, add padding on a square artboard in your design editor first so the lettering keeps its proportions.',
         ],
       },
       {
@@ -3052,13 +3058,13 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     "slug": "how-to-compress-image-to-100kb",
     "title": "How to Compress an Image to 100KB (or 50KB, 20KB) Without Ruining It",
-    "metaTitle": "How to Compress an Image to 100KB Without Quality Loss",
+    "metaTitle": "How to Compress an Image to 100 KB and Keep It Readable",
     "metaDescription": "Get a JPG, PNG or WebP under 100KB for upload forms. Learn what to change first, how target-size compression works, and how to fix common failures.",
     "excerpt": "Upload forms often reject photos over 100KB, 50KB or 20KB. Here is how to hit an exact size limit, what the tool trades off, and what to do when it will not fit.",
     "category": "Image Guide",
     "readTime": "8 min read",
     "datePublished": "2026-11-16",
-    "dateModified": "2026-11-16",
+    "dateModified": "2026-12-07",
     "relatedTool": "compress-image",
     "relatedTools": [
       "resize-image",
@@ -3071,6 +3077,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "reduce image size to 100kb",
       "compress image to 50kb",
       "compress image to 20kb",
+      "compress image to 200kb",
       "reduce image size in kb"
     ],
     "sections": [
@@ -3105,6 +3112,13 @@ export const BLOG_POSTS: BlogPost[] = [
           "Download the result and check it at the size it will be used. If the tool says it could not reach the target, read the note, it reports the smallest size it achieved."
         ],
         "tip": "Aim a little under the cap, for example 95 KB for a 100 KB limit. Some portals count 1 KB as 1,024 bytes and some as 1,000. The tool targets the decimal figure, which fits under both, but a small margin avoids surprises."
+      },
+      {
+        "heading": "Use the right target for the form: 20 KB or 200 KB",
+        "paragraphs": [
+          "For a form with a 200 KB maximum, choose the 200 KB preset and use the least aggressive result that fits. Check text and fine details at full size before uploading a scan or screenshot.",
+          "For a small photo with a 20 KB maximum, check the required dimensions and format first. Start with the original, crop empty space if the form allows it, select the 20 KB preset, and confirm the downloaded file meets every requirement. If the form lists a minimum file size, check that too."
+        ]
       },
       {
         "heading": "How target-size compression actually works",

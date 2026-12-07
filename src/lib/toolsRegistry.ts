@@ -87,7 +87,7 @@ export const tools: Tool[] = [
   {
     slug: 'compress-image',
     name: 'Compress Image',
-    description: 'Reduce JPG, PNG or WebP file size with a quality slider, or compress to an exact target like 100 KB or 50 KB.',
+    description: 'Shrink JPG, PNG or WebP by quality or choose a file-size target like 20, 50, 100 or 200 KB. Check the result before you upload it.',
     category: 'image', icon: 'ImageDown',
     keywords: ["compress image online", "compress image online free", "compress image", "compress image to 100kb", "compress image to 50kb", "compress image to 20kb", "compress jpeg to 200kb", "reduce image size in kb", "reduce image size", "compress png online", "compress jpg online free", "image compressor online free", "shrink image file size", "compress image online without losing quality", "compress webp image"],
     relatedTools: ['resize-image', 'png-to-jpg', 'image-to-webp'], tier: 1,

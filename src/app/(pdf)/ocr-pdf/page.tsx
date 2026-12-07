@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import { withSocialMetadata } from '@/lib/seo'
 import type { Metadata } from 'next'
 import { getToolBySlug } from '@/lib/toolsRegistry'
@@ -56,6 +57,9 @@ export default function OcrPdfPage() {
   return (
     <ToolLayout tool={tool} howToSteps={HOW_TO_STEPS} faqs={FAQS}>
       <OcrPdfClient />
+      <p className="mt-4 text-sm text-gray-700">
+        Need spreadsheet cells from a scan? <Link className="underline" href="/pdf-to-excel">Extract PDF tables to Excel</Link> and compare the sample workbook with its source PDF.
+      </p>
     </ToolLayout>
   )
 }

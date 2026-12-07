@@ -11,10 +11,11 @@ interface Outcome { blob: Blob; ext: string; note: string | null; warn: boolean;
 
 const PRESETS = [
   { label: '20 KB', kb: 20 }, { label: '50 KB', kb: 50 }, { label: '100 KB', kb: 100 },
-  { label: '200 KB', kb: 200 }, { label: '500 KB', kb: 500 }, { label: '1 MB', kb: 1024 },
+  { label: '200 KB', kb: 200 }, { label: '500 KB', kb: 500 }, { label: '1 MB', kb: 1000 },
 ]
+const QUICK_PRESETS = PRESETS.slice(0, 4)
 const EXT: Record<string, string> = { 'image/jpeg': 'jpg', 'image/webp': 'webp', 'image/png': 'png' }
-const kb = (n: number) => `${(n / 1024).toFixed(1)} KB`
+const kb = (n: number) => `${(n / 1000).toFixed(1)} KB`
 
 export function CompressImageClient() {
   const [file, setFile] = useState<File | null>(null)
@@ -43,7 +44,7 @@ export function CompressImageClient() {
         const r = await compressToTargetSize(file, Math.round(targetNum * 1000) /* decimal KB: passes both 1000- and 1024-based upload limits */, outMime)
         const ext = r.unchanged ? (file.name.split('.').pop()?.toLowerCase() || EXT[file.type] || 'jpg') : EXT[r.mimeType]
         let note: string | null = null
-        if (r.unchanged) note = `Your image is already ${kb(file.size)}, which is under ${targetNum} KB, so it was left unchanged.`
+        if (r.unchanged) note = `Your image is already ${kb(file.size)}, which is within ${targetNum} KB, so it was left unchanged.`
         else if (!r.reached) note = `Could not reach ${targetNum} KB. This is the smallest we could make it: ${kb(r.blob.size)}. Try a larger target.`
         setOutcome({
           blob: r.blob, ext, note, warn: !r.reached,
@@ -68,13 +69,25 @@ export function CompressImageClient() {
         accept={{ 'image/jpeg': ['.jpg', '.jpeg'], 'image/png': ['.png'], 'image/webp': ['.webp'] }}
         onFilesSelected={f => { setFile(f[0] || null); reset() }}
         label="Drag & drop your image here"
-        sublabel="Supports JPG, PNG, WebP"
+        sublabel="JPG, PNG or WebP, up to 50 MB"
       />
 
       <div role="group" aria-label="Compression mode" className="mt-4 flex gap-1 p-1 bg-gray-100 rounded-lg">
         <button type="button" aria-pressed={mode === 'quality'} onClick={() => { setMode('quality'); reset() }} className={tab('quality')}>By quality</button>
         <button type="button" aria-pressed={mode === 'target'} onClick={() => { setMode('target'); reset() }} className={tab('target')}>To target size</button>
       </div>
+
+      {mode === 'quality' && (
+        <div className="mt-3 flex flex-wrap items-center gap-2" role="group" aria-label="Quick file size targets">
+          <span className="text-sm text-gray-600">Need to fit a file size limit?</span>
+          {QUICK_PRESETS.map(p => (
+            <button key={p.kb} type="button" onClick={() => { setMode('target'); setTargetKb(String(p.kb)); reset() }}
+              className="cursor-pointer rounded-lg border border-gray-300 px-3 py-1.5 text-xs font-medium text-brand-700 hover:border-brand-600">
+              {p.label}
+            </button>
+          ))}
+        </div>
+      )}
 
       {file && (
         <div className="mt-3 text-sm text-gray-600 bg-gray-50 rounded-lg px-3 py-2">
