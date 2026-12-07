@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { getToolBySlug } from '@/lib/toolsRegistry'
 import { withSocialMetadata } from '@/lib/seo'
 import { ToolLayout } from '@/components/tools/ToolLayout'
@@ -9,7 +10,7 @@ const tool = getToolBySlug('heic-to-jpg')!
 export async function generateMetadata(): Promise<Metadata> {
   return withSocialMetadata({
     title: "HEIC to JPG Online Free — Bulk, iPhone Photos",
-    description: "HEIC to JPG converter online free. Convert up to 20 iPhone HEIC or HEIF photos at once, in your browser. Download JPGs as a ZIP. No sign-up.",
+    description: "Convert HEIC to JPG for free in your browser. Choose up to 20 iPhone photos, then download a single JPG or a ZIP for multiple photos. No sign-up.",
     keywords: tool.keywords,
     alternates: { canonical: '/heic-to-jpg' },
   }, '/heic-to-jpg')
@@ -44,5 +45,12 @@ const FAQS = [
 ]
 
 export default function Page() {
-  return <ToolLayout tool={tool} howToSteps={HOW_TO_STEPS} faqs={FAQS}><HeicToJpgClient /></ToolLayout>
+  return (
+    <ToolLayout tool={tool} howToSteps={HOW_TO_STEPS} faqs={FAQS}>
+      <HeicToJpgClient />
+      <p className="mt-4 text-sm text-gray-700">
+        On a Mac? See <Link className="underline" href="/blog/heic-to-jpg-convert-iphone-photos">how to convert HEIC to JPG with Preview</Link> for one photo without using a website.
+      </p>
+    </ToolLayout>
+  )
 }

@@ -451,7 +451,7 @@ export const tools: Tool[] = [
   {
     slug: 'pdf-to-text',
     name: 'PDF to Text',
-    description: "Extract the text from a PDF and copy it or download a .txt file. Runs in your browser.",
+    description: "Extract selectable text from a PDF. Copy it or download a UTF-8 TXT file. Runs in your browser.",
     category: 'pdf', icon: 'FileText',
     keywords: ["pdf to text", "pdf to text converter", "pdf to text converter free online", "pdf to text converter free", "pdf to text free", "pdf to text word converter free", "pdf to text extractor", "pdf to text file", "pdf to text converter online"],
     relatedTools: ['ocr-pdf', 'pdf-to-word', 'txt-to-pdf'], tier: 2,

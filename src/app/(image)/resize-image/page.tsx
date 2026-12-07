@@ -1,5 +1,6 @@
 import { withSocialMetadata } from '@/lib/seo'
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { getToolBySlug } from '@/lib/toolsRegistry'
 import { ToolLayout } from '@/components/tools/ToolLayout'
 import { ResizeImageClient } from './ResizeImageClient'
@@ -41,6 +42,9 @@ const FAQS = [
 export default function ResizeImagePage() {
   return (
     <ToolLayout tool={tool} howToSteps={HOW_TO_STEPS} faqs={FAQS}>
+      <p className="mb-4 text-sm text-gray-700">
+        Use this tool when a form specifies width or height. If it only gives a file-size limit, <Link className="underline" href="/compress-image">compress your image to a KB limit</Link> instead.
+      </p>
       <ResizeImageClient />
     </ToolLayout>
   )
