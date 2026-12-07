@@ -667,6 +667,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'heic-to-jpg-convert-iphone-photos',
     title: "How to Convert HEIC to JPG on Mac, Windows, or Online",
+    metaTitle: "How to Convert HEIC to JPG on Mac, Windows, or Online",
     metaDescription: "Convert HEIC to JPG on a Mac with Preview, or use a free browser converter on Windows or mobile. Keep your originals and check the exported JPGs.",
     excerpt: "A JPG copy is easier to share with software that cannot decode your HEIC photo. Convert the actual file, then check the result before discarding anything.",
     category: 'Image Guide',
