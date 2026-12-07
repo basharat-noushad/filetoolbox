@@ -1368,7 +1368,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: 'PDF Guide',
     readTime: '5 min read',
     datePublished: '2026-06-29',
-    dateModified: '2026-11-23',
+    dateModified: '2026-12-07',
     relatedTool: 'pdf-to-excel',
     relatedTools: ['excel-to-pdf', 'pdf-to-word', 'compress-pdf'],
     keywords: ['convert pdf to excel', 'pdf to excel free', 'pdf to excel converter', 'pdf table to excel', 'extract pdf table to spreadsheet'],
@@ -1414,7 +1414,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
         bullets: [
           'Native, text-based PDFs (exported directly from Excel, accounting software, or a database report) convert most accurately, because the underlying text and its position are already precise.',
-          'PDFs with clear gridlines and consistent column spacing convert more reliably than tables that rely only on whitespace to separate columns.',
+          'Digital tables can benefit from clear gridlines. For an image-only scan, the browser uses the spacing of recognized words rather than rebuilding the printed grid, so look for merged or shifted cells.',
           'Scanned PDFs (a photographed or scanned paper document) require OCR to even recognize the text before table structure can be detected, which introduces more room for error, especially with small or blurry numbers.',
           'Merged cells, multi-line headers, and tables that span multiple pages are the hardest cases and are the most likely spots to double-check after conversion.',
         ],
@@ -1423,6 +1423,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: 'Converting Scanned PDF Tables',
         paragraphs: [
+          'To compare a scan with the selectable-text example, download the image-only scanned sample and its browser OCR workbook from the PDF to Excel tool. Check that Notebook shows 3 and 18, Pencil shows 5 and 10, and the Total column adds up to 28.',
           'If your PDF is a scan or photo of a printed table rather than a digitally generated document, the converter needs to run OCR (optical character recognition) first to turn the pixels into readable text before it can detect rows and columns. Scanned tables convert less reliably than digital ones — expect to spend a few minutes double-checking numbers, especially decimal points and similar-looking digits like 0/O or 1/I, which OCR can occasionally misread.',
           'For best results with a scan, make sure the original image is as high-resolution and well-lit as possible. A blurry or low-contrast scan produces far more OCR errors than a crisp 300 DPI scan.',
         ],
