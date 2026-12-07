@@ -3533,6 +3533,163 @@ export const BLOG_POSTS: BlogPost[] = [
         "a": "English, Spanish, French, German and Simplified Chinese. Choose one language per run, since mixing languages in the same image lowers accuracy."
       }
     ]
+  },
+  {
+    "slug": "how-to-blur-the-background-of-a-photo",
+    "title": "How to Blur the Background of a Photo (Portrait Effect Without a Fancy Camera)",
+    "metaTitle": "How to Blur the Background of a Photo (Free, No Upload)",
+    "metaDescription": "Blur the background of a photo while keeping the subject sharp. Pick the subject, set the strength and download the result, all in your browser.",
+    "excerpt": "You do not need a wide-aperture lens to get a portrait look. Here is how to blur a photo background, keep the subject sharp, choose the right strength and fix the usual problems.",
+    "category": "Image Guide",
+    "readTime": "9 min read",
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07",
+    "relatedTool": "blur-image",
+    "relatedTools": [
+      "remove-background",
+      "image-brightness",
+      "compress-image"
+    ],
+    "keywords": [
+      "how to blur the background of a photo",
+      "blur background of a picture",
+      "portrait mode effect on any photo",
+      "blur background keep subject sharp",
+      "blur background product photo"
+    ],
+    "sections": [
+      {
+        "paragraphs": [
+          "To blur the background of a photo, open Blur Image, choose \"Background only\", upload your picture and click Blur Background. The tool finds the subject, keeps it sharp and blurs everything behind it, and you download the result as a new file.",
+          "This works on pictures that were never taken in portrait mode: a phone snapshot, a product shot on a cluttered desk or a pet photographed in a messy room. The blur is applied after the fact, so the quality of the result depends on how clearly the subject stands apart from what is behind it."
+        ]
+      },
+      {
+        "heading": "When do you need to blur a photo background?",
+        "paragraphs": [
+          "A blurred background removes the things a viewer should not be looking at. The usual situations are practical rather than artistic:"
+        ],
+        "bullets": [
+          "Profile and ID-style pictures: a tidy-looking backdrop for a LinkedIn, team page or marketplace profile when the real room behind you is messy.",
+          "Product listings: a bottle, mug or pair of shoes shot at home, with the clutter behind it softened so the item reads clearly.",
+          "Privacy: a street number, a document on a table or a child's school uniform visible behind the person you meant to photograph.",
+          "Pets and kids: photos where the subject is great but the room is not.",
+          "Thumbnails and social posts: separating the subject from a busy scene so it stays readable at small sizes."
+        ],
+        "tip": "If the real goal is to hide something specific, such as a face or a licence plate, use the \"Selected areas\" mode instead. A blurred background still shows the subject in full, so it does not anonymise anyone."
+      },
+      {
+        "heading": "How do you blur the background step by step?",
+        "paragraphs": [
+          "The whole process runs in your browser tab. The first time you use background blur, the page downloads a small AI model from pdfandimage.com itself, then reuses it."
+        ],
+        "steps": [
+          "Open Blur Image and drop in a JPG, PNG or WebP file (up to 50 MB). The tool takes one image at a time.",
+          "Under \"What to blur\", choose \"Background only\". Leave \"Subject to keep sharp\" on Auto, or pick Person or \"Any subject (pets, products)\" if Auto picks the wrong thing.",
+          "Set the blur strength with the slider. It runs from 1 to 50 and starts at 10, which is a clear but moderate softening. Raise it for a stronger separation.",
+          "Optional: tick \"Depth-graded blur (portrait mode)\" so the blur increases with distance from the subject instead of being uniform. This downloads an extra model of about 27 MB once.",
+          "Click Blur Background and wait for the progress label to finish. The first run is the slowest because of the model download.",
+          "Compare the Before and After previews, then download the file. If the edge or strength is off, change the slider or subject setting and run it again."
+        ]
+      },
+      {
+        "heading": "What settings and limits does the tool have?",
+        "paragraphs": [
+          "These are the specifics that decide how the result looks and how long it takes."
+        ],
+        "bullets": [
+          "Input formats: JPG, PNG and WebP, up to 50 MB per file. HEIC from an iPhone is not accepted directly, so convert it to JPG first.",
+          "Output format: a PNG stays PNG and a WebP stays WebP. Everything else, including JPG, is saved as JPG at quality 0.92. The file is named blurred with the matching extension.",
+          "Subject modes: Auto, Person and \"Any subject\". Person uses a model of roughly 26 MB that is tuned to people. Any subject uses a model of about 5 MB that can also pick out pets and products.",
+          "Blur strength: 1 to 50. The effect is a lens-style blur rather than a flat smear, and bright highlights in the background can turn into soft round bokeh spots.",
+          "Depth-graded blur: optional, about 27 MB extra on first use, and it can add around 10 seconds on a slower device. If the depth model cannot load, the tool tells you and falls back to a uniform blur.",
+          "Sharpness: the subject is composited back at the original resolution. The blurred layer is computed at a reduced size and scaled up, which is not noticeable because a blur has no fine detail to lose.",
+          "Privacy: processing happens on your device and the models are served from this site, so the photo is not uploaded for the blur.",
+          "Fallback: if the advanced model cannot run in your browser, the tool switches to a basic people-only detector and shows a notice saying so."
+        ]
+      },
+      {
+        "heading": "Why does the blur look wrong, and how do you fix it?",
+        "paragraphs": [
+          "Most bad results come from the subject being hard to separate, not from the slider. Match the symptom to the fix:"
+        ],
+        "bullets": [
+          "\"No clear subject found\": the photo has nothing that stands out. Switch the subject to \"Any subject\", pick a picture where the subject contrasts with its surroundings, or use \"Whole image\" if you simply want it softened.",
+          "A pet or product gets blurred along with the background: Person mode only knows people. Choose \"Any subject (pets, products)\" and run it again.",
+          "A rough or cut-off edge around hair, fur or glass: thin and see-through edges are the hardest for any automatic cutout. Lower the strength a little so the transition is less obvious, and avoid shots where hair crosses a bright background.",
+          "Part of the background stays sharp: items touching the subject, such as a chair or hand-held object, may be treated as part of it. Reframe or crop before blurring.",
+          "It looks fake or \"pasted on\": a uniform blur behind a subject that stands in a deep scene looks flat. Turn on depth-graded blur so the near ground softens less than the far wall.",
+          "Several people, only one is sharp: the matte follows what it detects as the main subject. Try Person mode, or take the photo with the group at a similar distance.",
+          "Slow or stuck on first run: it is downloading the model. Wait for it once, then later runs are faster in the same tab session."
+        ]
+      },
+      {
+        "heading": "Tips for a natural-looking result",
+        "paragraphs": [
+          "The best fix starts with the photo you take. A subject standing a few metres in front of the background separates far better than one leaning against a wall, and any gap gives the depth-graded option something to work with."
+        ],
+        "bullets": [
+          "Choose moderate strength first. Values around 8 to 15 look like a normal portrait lens, while 35 to 50 starts to look like a studio cut-out.",
+          "Use a subject that contrasts in colour or brightness with what is behind it. A dark sweater on a dark door is the hard case.",
+          "Keep the subject fully in frame and unobstructed. Cropped hands and objects partly hidden behind the subject confuse the edge.",
+          "Fix exposure after blurring, not before. If the photo is dull, adjust it afterwards with Adjust Brightness & Contrast.",
+          "For listings and web pages, finish with compression so the file stays light. Blurred areas compress very well because they contain little detail."
+        ],
+        "tip": "Run it twice on purpose: once with a mild setting and once with a stronger one, and keep both downloads. Comparing them side by side on a phone screen is the quickest way to find the level that looks natural."
+      },
+      {
+        "heading": "What is the difference between blurring the whole photo and the background only?",
+        "paragraphs": [
+          "Blur Image has three modes, and picking the right one avoids redoing the job. \"Whole image\" applies one blur to every pixel, which suits a soft-focus look or a photo you want to use as a text backdrop. \"Background only\" protects the subject and is the one for portraits and products. \"Selected areas\" blurs or pixelates only the boxes you draw, and its Detect faces button boxes faces for you so you can check and adjust them before applying.",
+          "Whole-image mode uses the browser's own blur filter, so the strength is measured in pixels of radius. Background mode uses the subject detection described above, which is why it needs the model download and takes longer."
+        ]
+      },
+      {
+        "heading": "What other tasks go with blurring a background?",
+        "paragraphs": [
+          "Blurring is often one step in a small editing chain. These are the nearby tools and what each one solves:"
+        ],
+        "bullets": [
+          "Remove Background: when you want the background gone or replaced with a plain colour rather than softened, for example a white product backdrop.",
+          "Adjust Brightness & Contrast: to lift a dull or dark photo after the blur, or to make the subject stand out further.",
+          "Compress Image: to shrink the finished photo for email, a website or an upload form."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can I blur the background of a photo that was not taken in portrait mode?",
+        "a": "Yes. The tool works on any ordinary JPG, PNG or WebP by detecting the subject after the fact. Results are best when the subject clearly stands out from what is behind it."
+      },
+      {
+        "q": "Is my photo uploaded when I blur the background?",
+        "a": "No. Detection and blurring run in your browser, and the AI models are served from this site, so the photo stays on your device. The only thing downloaded is the model, once, the first time you use the feature."
+      },
+      {
+        "q": "Can it blur the background behind a pet or a product?",
+        "a": "Yes. Set \"Subject to keep sharp\" to \"Any subject (pets, products)\". Auto will often work too, but picking it yourself avoids a case where a people-only detector ignores the object."
+      },
+      {
+        "q": "What blur strength should I use?",
+        "a": "Start at the default of 10 and move up in small steps. Around 8 to 15 looks like a natural portrait, and higher values look more dramatic and make edge flaws easier to see."
+      },
+      {
+        "q": "What does depth-graded blur do?",
+        "a": "It makes the blur grow with distance from the subject instead of applying one amount everywhere, which is closer to how a real lens behaves. It needs an extra download of about 27 MB the first time and can add roughly 10 seconds on slower devices."
+      },
+      {
+        "q": "Why do I get a \"No clear subject found\" message?",
+        "a": "The model could not find a subject that stands out from the background. Try \"Any subject\", use a photo with more contrast between the subject and the scene, or choose \"Whole image\" if you only want an overall softening."
+      },
+      {
+        "q": "Can I blur several photos at once?",
+        "a": "No. Blur Image handles one image per run, so repeat the steps for each photo. Use the same strength and subject setting each time so a set of pictures looks consistent."
+      },
+      {
+        "q": "Will blurring the background hide a person's identity?",
+        "a": "No, the subject stays sharp by design. To hide faces, plates or text, use the \"Selected areas\" mode, which blurs or pixelates only the regions you choose, and check every box before downloading."
+      }
+    ]
   }
 
 ]
