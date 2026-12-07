@@ -9,7 +9,7 @@ const tool = getToolBySlug('compress-pdf')!
 export async function generateMetadata(): Promise<Metadata> {
   return withSocialMetadata({
     title: "Compress PDF to 100KB, 200KB, 1MB Online",
-    description: "Compress a PDF online for free. Use lossless mode to keep text, or pick a target size like 200 KB or 1 MB for email. Runs in your browser.",
+    description: "Compress a PDF to 100 KB, 200 KB, or a custom limit for free. Use lossless mode to keep text selectable. Your file stays in your browser.",
     keywords: tool.keywords,
     alternates: { canonical: '/compress-pdf' },
   }, '/compress-pdf')
@@ -17,13 +17,13 @@ export async function generateMetadata(): Promise<Metadata> {
 
 const HOW_TO_STEPS = [
   "Select one PDF up to 50 MB. Keep your original document, especially if it contains signatures.",
-  "Choose Lossless to keep text selectable, or Target size and pick 100 KB, 200 KB, 500 KB, 1 MB, 2 MB or a custom value.",
+  "Pick the 100 KB or 200 KB shortcut for an upload limit, or choose Target size for a custom limit. Use Lossless if you need to keep text selectable.",
   "Click compress, check the reported size, and download compressed.pdf. If the target is out of reach, you get the smallest result and its size."
 ]
 const FAQS = [
   {
-    "q": "How do I compress a PDF to 200 KB?",
-    "a": "For a form with a 200 KB upload limit, choose Target size, select 200 KB and compress. Check the reported size and open the download to make sure small text is readable. If the result is still above the limit, try extracting only the pages the form asks for and compress those."
+    "q": "How do I compress a PDF to 100 KB or 200 KB?",
+    "a": "Select the 100 KB or 200 KB shortcut and click Compress. The tool checks against 100,000 or 200,000 bytes respectively, and tells you if the result is still too large. Check the reported size and open the download to make sure small text is readable. If the result is still above the limit, try extracting only the pages the form asks for and compress those."
   },
   {
     "q": "Can I compress a PDF for email?",
@@ -53,8 +53,8 @@ export default function Page() {
       <CompressPdfClient />
       <section className="mt-8 space-y-3" aria-labelledby="sample-compression">
         <h2 id="sample-compression" className="text-xl font-semibold">Try the 200 KB setting on a sample PDF</h2>
-        <p>In a desktop Chrome test, the tool reported 192.2 KB for this 445 KB one-page sample. Your browser may give a slightly different size.</p>
-        <p>Download the sample, select Target size and choose 200 KB. After converting, open the result and read the application reference and the smallest line near the bottom of the form.</p>
+        <p>In a desktop Chrome test, this one-page sample went from 455,673 bytes to under the 200,000-byte limit. Your browser may give a slightly different size.</p>
+        <p>Download the sample, then choose the 200 KB shortcut beside the file picker. After converting, open the result and read the application reference and the smallest line near the bottom of the form.</p>
         <a className="text-brand-700 underline" href="/examples/pdf-compression-sample.pdf" download>Download the sample application attachment</a>
       </section>
     </ToolLayout>

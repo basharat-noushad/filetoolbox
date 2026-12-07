@@ -8,9 +8,10 @@ interface ToolResultProps {
   blob: Blob
   filename: string
   label?: string
+  sizeLabel?: string
 }
 
-export function ToolResult({ blob, filename, label }: ToolResultProps) {
+export function ToolResult({ blob, filename, label, sizeLabel }: ToolResultProps) {
   const handleDownload = () => saveAs(blob, filename)
 
   return (
@@ -22,7 +23,7 @@ export function ToolResult({ blob, filename, label }: ToolResultProps) {
       <Button onClick={handleDownload} size="lg" className="w-full gap-2 cursor-pointer">
         <Download className="w-5 h-5 shrink-0" />
         <span className="min-w-0 truncate">Download {filename}</span>
-        <span className="shrink-0">({(blob.size / 1024).toFixed(1)} KB)</span>
+        <span className="shrink-0">({sizeLabel ?? `${(blob.size / 1024).toFixed(1)} KB`})</span>
       </Button>
       <div className="mt-4 flex justify-center">
         <AdBanner slot="in-result" format="rectangle" />

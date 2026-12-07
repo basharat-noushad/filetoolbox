@@ -7,7 +7,7 @@ import { ToolResult } from '@/components/tools/ToolResult'
 type Mode = 'lossless' | 'target'
 const PRESETS = [100, 200, 500, 1000, 2000]
 const fmt = (kb: number) => (kb >= 1000 ? `${kb / 1000} MB` : `${kb} KB`)
-const fmtBytes = (b: number) => (b >= 1048576 ? `${(b / 1048576).toFixed(2)} MB` : `${(b / 1024).toFixed(0)} KB`)
+const fmtBytes = (bytes: number) => `${(bytes / 1000).toFixed(1)} KB (${bytes.toLocaleString('en-US')} bytes)`
 
 const chip = (active: boolean) =>
   `rounded-lg border px-3 py-1.5 text-sm font-medium cursor-pointer transition-colors ${
@@ -37,7 +37,7 @@ export function CompressPdfClient() {
         setResult({
           blob,
           label: blob.size < file.size
-            ? `Saved ${((file.size - blob.size) / 1024).toFixed(1)} KB (${Math.round((1 - blob.size / file.size) * 100)}%)`
+            ? `Saved ${((file.size - blob.size) / 1000).toFixed(1)} KB (${Math.round((1 - blob.size / file.size) * 100)}%)`
             : 'No size reduction. Your original PDF is ready to download.',
         })
       } else {
@@ -48,9 +48,9 @@ export function CompressPdfClient() {
         setResult({
           blob: r.blob,
           label: r.lossless
-            ? `Already under ${target} (${fmtBytes(r.blob.size)}) with lossless optimization. Text is still selectable.`
+            ? `Within your ${target} limit (${fmtBytes(r.blob.size)}) without converting pages to images.`
             : r.reached
-              ? `Compressed to ${fmtBytes(r.blob.size)}, under your ${target} target.`
+              ? `Compressed to ${fmtBytes(r.blob.size)}, within your ${target} limit.`
               : `Could not reach ${target}. The smallest result is ${fmtBytes(r.blob.size)}. Try a larger target or split the PDF.`,
         })
       }
@@ -74,6 +74,22 @@ export function CompressPdfClient() {
         label="Drag & drop your PDF here"
       />
 
+      <fieldset className="mt-5" disabled={processing} aria-describedby="pdf-size-hint">
+        <legend className="text-sm font-medium text-gray-900 mb-2">Need to fit an upload limit?</legend>
+        <div className="flex flex-wrap gap-2">
+          {PRESETS.map(kb => {
+            const active = mode === 'target' && targetKb === kb && !custom
+            return (
+              <button key={kb} type="button" aria-pressed={active} className={chip(active)}
+                onClick={() => { setMode('target'); setTargetKb(kb); setCustom(''); reset() }}>{fmt(kb)}</button>
+            )
+          })}
+        </div>
+        <p id="pdf-size-hint" className="mt-2 text-sm text-gray-600">
+          Pick a limit to switch to Target size mode. Check the result before uploading.
+        </p>
+      </fieldset>
+
       <fieldset className="mt-5" disabled={processing}>
         <legend className="text-sm font-medium text-gray-900 mb-2">Compression mode</legend>
         <div className="flex flex-wrap gap-2">
@@ -92,22 +108,15 @@ export function CompressPdfClient() {
       ) : (
         <div className="mt-4">
           <fieldset disabled={processing}>
-            <legend className="text-sm font-medium text-gray-900 mb-2">Target size</legend>
-            <div className="flex flex-wrap items-center gap-2">
-              {PRESETS.map(kb => (
-                <button key={kb} type="button" aria-pressed={targetKb === kb && !custom}
-                  className={chip(targetKb === kb && !custom)}
-                  onClick={() => { setTargetKb(kb); setCustom(''); reset() }}>{fmt(kb)}</button>
-              ))}
-              <label className="flex items-center gap-1.5 text-sm text-gray-700">
-                <span className="sr-only">Custom target in KB</span>
-                <input type="number" inputMode="numeric" min={20} placeholder="Custom"
-                  value={custom}
-                  onChange={e => { setCustom(e.target.value); setTargetKb(Number(e.target.value) || 0); reset() }}
-                  className="w-24 rounded-lg border border-gray-300 px-2 py-1.5 text-sm text-gray-900 focus:border-brand-600 focus:outline-none" />
-                KB
-              </label>
-            </div>
+            <legend className="text-sm font-medium text-gray-900 mb-2">Custom target</legend>
+            <label className="flex items-center gap-1.5 text-sm text-gray-700">
+              <span className="sr-only">Custom target in KB</span>
+              <input type="number" inputMode="numeric" min={20} placeholder="Custom"
+                value={custom}
+                onChange={e => { setCustom(e.target.value); setTargetKb(Number(e.target.value) || 0); reset() }}
+                className="w-24 rounded-lg border border-gray-300 px-2 py-1.5 text-sm text-gray-900 focus:border-brand-600 focus:outline-none" />
+              KB
+            </label>
           </fieldset>
           <p className="mt-3 text-sm text-amber-900 bg-amber-50 border border-amber-200 rounded-lg px-4 py-2 leading-relaxed">
             If lossless compression cannot meet the target, the tool turns pages into images.
@@ -120,7 +129,7 @@ export function CompressPdfClient() {
       <Button onClick={handleCompress} disabled={!file || processing} className="mt-4 w-full cursor-pointer" size="lg">
         {processing ? `Compressing… ${status}` : mode === 'target' ? `Compress to ${targetKb ? fmt(targetKb) : '…'}` : 'Compress PDF'}
       </Button>
-      {result && <ToolResult blob={result.blob} filename="compressed.pdf" label={result.label} />}
+      {result && <ToolResult blob={result.blob} filename="compressed.pdf" label={result.label} sizeLabel={`${(result.blob.size / 1000).toFixed(1)} KB`} />}
     </div>
   )
 }
