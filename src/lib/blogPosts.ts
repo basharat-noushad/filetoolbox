@@ -666,14 +666,14 @@ export const BLOG_POSTS: BlogPost[] = [
   // ── 9 ──────────────────────────────────────────────────────────────────────
   {
     slug: 'heic-to-jpg-convert-iphone-photos',
-    title: "How to Convert HEIC to JPG for Sharing iPhone Photos",
-    metaTitle: "How to Convert HEIC to JPG on Windows or in a Browser",
-    metaDescription: "Convert an original HEIC or HEIF photo to JPG in your browser. Follow the steps, check orientation and quality, and keep your original iPhone file.",
+    title: "How to Convert HEIC to JPG on Mac, Windows, or Online",
+    metaTitle: "How to Convert HEIC to JPG on Mac, Windows, or Online",
+    metaDescription: "Convert HEIC to JPG on a Mac with Preview, or use a free browser converter on Windows or mobile. Keep your originals and check the exported JPGs.",
     excerpt: "A JPG copy is easier to share with software that cannot decode your HEIC photo. Convert the actual file, then check the result before discarding anything.",
     category: 'Image Guide',
     readTime: "3 min read",
     datePublished: '2025-01-25',
-    dateModified: "2026-09-29",
+    dateModified: "2026-12-07",
     relatedTool: 'heic-to-jpg',
     relatedTools: ['compress-image', 'png-to-jpg', 'resize-image'],
     keywords: ['heic to jpg', 'convert heic to jpg', 'iphone heic to jpg', 'heic converter free', 'how to convert heic to jpg'],
@@ -685,13 +685,24 @@ export const BLOG_POSTS: BlogPost[] = [
     ]
   },
   {
-    "heading": "Convert HEIC to JPG step by step",
+      "heading": "Convert HEIC to JPG on a Mac with Preview",
+    "paragraphs": [
+      "For a single photo, use the Preview app included with macOS. Export a new JPEG rather than renaming the HEIC file."
+    ],
+    "steps": [
+      "In Finder, open the .heic file in Preview. If it opens in another app, Control-click the file and choose Open With, then Preview.",
+      "Choose File > Export. In the Format menu, choose JPEG and adjust Quality if you need a smaller copy.",
+      "Save the JPG with a new name or in a separate folder, then reopen it to check orientation and detail. Keep the HEIC original."
+    ]
+  },
+  {
+    "heading": "Convert HEIC to JPG for free in a browser",
     "paragraphs": [],
     "steps": [
       "Open HEIC to JPG in a current browser on your computer or phone.",
-      "Select one .heic or .heif file up to 50 MB.",
+      "Select one .heic or .heif file, or choose up to 20 at a time. Each file can be up to 50 MB.",
       "Click Convert to JPG and keep the tab open while decoding runs.",
-      "Download converted.jpg and check its orientation, color and detail."
+      "Download the JPG for a single photo, or a ZIP for multiple photos. Open the results and check their orientation, color and detail."
     ]
   },
   {
@@ -703,7 +714,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     "heading": "Quality, metadata and multiple images",
     "paragraphs": [
-      "This converter exports JPEG at a quality setting of 92%. JPEG is lossy, so the output is not identical to the original. Do not rely on preservation of EXIF, HDR information or camera metadata. The tool returns the first image when decoding produces multiple images; it is not a Live Photo or batch archive converter."
+      "This converter exports JPEG at a quality setting of 92%. JPEG is lossy, so the output is not identical to the original. Do not rely on preservation of EXIF, HDR information or camera metadata. A batch can convert multiple separate photo files. If one HEIC file contains multiple images, the tool only converts the first. It does not export a Live Photo video."
     ]
   },
   {
@@ -716,7 +727,7 @@ export const BLOG_POSTS: BlogPost[] = [
     faqs: [
   {
     "q": "Can I batch convert HEIC to JPG?",
-    "a": "This tool accepts one file at a time. It does not export a batch ZIP."
+    "a": "Yes. The browser converter accepts up to 20 HEIC or HEIF files, up to 50 MB each, and downloads multiple JPGs together in a ZIP."
   },
   {
     "q": "Are my photos uploaded?",

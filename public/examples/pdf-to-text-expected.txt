@@ -1,0 +1,9 @@
+--- Page 1 ---
+FileToolBox PDF to Text Sample
+Order 1042: cafe menu proof
+Customer: José Martin
+
+--- Page 2 ---
+Proof notes
+Keep the printed accent in café.
+This is sample data, not a real order.
