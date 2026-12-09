@@ -4663,6 +4663,165 @@ export const BLOG_POSTS: BlogPost[] = [
         "a": "If your bank offers a CSV or Excel export, use it, since it is the original data and needs no conversion. Convert the PDF when the statement is an older one, was emailed to you, or the bank offers no export."
       }
     ]
+  },
+
+  // ── 30 ─
+  {
+    "slug": "how-to-compress-a-pdf-on-mac",
+    "title": "How to Compress a PDF on Mac (Preview and Free Online Options)",
+    "metaTitle": "How to Compress a PDF on Mac: Preview & Browser Tool",
+    "metaDescription": "Compress a PDF on Mac with Preview's Reduce File Size filter or in your browser with a lossless or target-size option. Compare results first.",
+    "excerpt": "Preview can shrink a PDF on your Mac, but its filter is one fixed setting. Learn when it works, when it blurs your pages, and how to hit an exact size limit instead.",
+    "category": "PDF Guide",
+    "readTime": "9 min read",
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "relatedTool": "compress-pdf",
+    "relatedTools": [
+      "split-pdf",
+      "extract-pdf-pages",
+      "delete-pdf-pages"
+    ],
+    "keywords": [
+      "how to compress a pdf on mac",
+      "reduce pdf size mac",
+      "compress pdf preview mac",
+      "shrink pdf macbook",
+      "preview reduce file size"
+    ],
+    "sections": [
+      {
+        "heading": "The quick answer for Mac users",
+        "paragraphs": [
+          "On a Mac you can open the PDF in Preview, choose File > Export, and pick the Quartz Filter called Reduce File Size. If you need control over the result, or a specific limit such as 200 KB or 1 MB, use the Compress PDF tool in Safari or Chrome instead: it offers a lossless mode and a target-size mode, and it works the same on any Mac.",
+          "Neither route is always better. Preview is built in and fast for a quick email attachment. A browser tool gives you a choice between keeping selectable text and shrinking as far as possible, and it tells you whether the size you asked for was reached."
+        ]
+      },
+      {
+        "heading": "When you need to compress a PDF on a Mac",
+        "paragraphs": [
+          "Most people compress a PDF because something rejects it. The reasons are usually concrete, and knowing yours decides which method to use."
+        ],
+        "bullets": [
+          "An application or government portal that caps uploads, often at 200 KB, 500 KB, 1 MB or 2 MB.",
+          "An email that bounces because the attachment is over the limit of your provider or the recipient's.",
+          "A scan made with a phone or a multifunction printer, where each page is a large photograph.",
+          "A slide deck or design export saved as PDF with full-resolution images.",
+          "Storing many documents where disk space or sync time matters."
+        ],
+        "tip": "Find the real limit before you compress. A portal that says 'maximum 1 MB' needs a file under 1 MB, so compress to a little below the number, not exactly to it."
+      },
+      {
+        "heading": "Option 1: Compress a PDF with Preview",
+        "paragraphs": [
+          "Preview ships with macOS, so there is nothing to install. The filter applies one fixed set of settings and offers no slider, so check the output. It tends to work well on PDFs that carry oversized images and poorly on text-only files."
+        ],
+        "bullets": [
+          "Open the PDF in Preview. If another app opens it, Control-click the file and choose Open With > Preview.",
+          "Choose File > Export (not Save).",
+          "Open the Quartz Filter menu and choose Reduce File Size.",
+          "Change the name or folder so the original is not overwritten, then click Save.",
+          "Check the new size in Finder with Get Info, then open the file and zoom in on small text and images."
+        ],
+        "tip": "Always export to a new name. Preview can replace a file in place, and the Reduce File Size filter often makes images noticeably softer, so you want the original to fall back on."
+      },
+      {
+        "heading": "Option 2: Compress a PDF in your browser (step by step)",
+        "paragraphs": [
+          "The Compress PDF tool runs in your browser, so Safari, Chrome, Firefox and Edge on a Mac all work. The file is compressed locally and one PDF up to 50 MB is accepted at a time. Keep the tab open until the result appears."
+        ],
+        "steps": [
+          "Open Compress PDF and drag your PDF into the drop area, or click it to choose the file from Finder.",
+          "Pick a mode. Lossless (keeps text) rewrites the file structure without lowering image resolution. Target size (strong) aims for a limit: choose a preset chip such as 100 KB, 200 KB, 500 KB, 1 MB or 2 MB, or type a custom value in KB (minimum 20 KB).",
+          "Click Compress PDF, or Compress to followed by your chosen size, and wait while the progress counter runs through each page.",
+          "Read the message under the result. It either reports how much was saved, says the file is within your limit, or says it could not reach the target and shows the smallest size it got.",
+          "Download compressed.pdf, then open it in Preview and check the pages before you upload or send it."
+        ]
+      },
+      {
+        "heading": "Lossless or target size: which should you choose?",
+        "paragraphs": [
+          "Lossless mode is the safer first attempt. It re-saves the PDF with a more compact structure and keeps text selectable, images at their original resolution and links intact. If the rewrite would make the file larger, the tool hands back your original instead, so you never get a bigger file by accident. The cost is that a scan, or a PDF that is already well optimized, may barely shrink.",
+          "Target size mode also starts with the lossless attempt. If that already fits your limit, you get it with text preserved. If not, the tool redraws each page as a JPEG image and retries up to six times, adjusting resolution and quality to land under your number. That reaches small sizes, but the text is no longer selectable or searchable, and fine print gets softer."
+        ]
+      },
+      {
+        "heading": "Reference: settings, limits and what each method does",
+        "bullets": [
+          "Preview Reduce File Size: one fixed filter, no size target, no report on whether a limit was met.",
+          "Compress PDF, Lossless: keeps text, links and image resolution; the original is returned if no saving is possible.",
+          "Compress PDF, Target size: preset limits of 100 KB, 200 KB, 500 KB, 1 MB and 2 MB, or a custom limit of at least 20 KB.",
+          "Input limit: one PDF per run, up to 50 MB.",
+          "Size units: the target is read as decimal kilobytes (1 KB = 1,000 bytes), which is safe whether the receiving system counts 1,000 or 1,024.",
+          "Target-size output: pages become JPEG images, so selectable text is lost and digital signatures no longer apply.",
+          "Password-protected PDFs need to be unlocked first by someone allowed to open them."
+        ]
+      },
+      {
+        "heading": "Common mistakes and how to fix them",
+        "bullets": [
+          "The file barely shrank in Lossless mode. It is probably a scan or already optimized. Switch to Target size, or reduce the page count with Extract PDF Pages if the recipient only needs some of them.",
+          "The text looks blurry after compressing. The target was too tight for the content. Raise the limit one step, for example from 200 KB to 500 KB, and run it again from your original, not from the compressed copy.",
+          "The tool says it could not reach the target. A long or image-heavy document may not fit under a small number. Use the smallest size it reports, split the file with Split PDF, or ask whether the recipient accepts several parts.",
+          "Preview's export came out larger than the original. This can happen with PDFs that were already compact. Keep the original and try the browser tool.",
+          "Preview saved over your original. If the filter made it unreadable, you cannot undo it after closing, so export under a new name every time.",
+          "You compressed a signed document. Rewriting a PDF can break a digital signature. Keep the signed original and ask the recipient whether a compressed copy is acceptable."
+        ],
+        "tip": "Re-compressing a file that has already been compressed usually compounds the quality loss. Go back to the original each time you change settings."
+      },
+      {
+        "heading": "Tips for the smallest file that still looks right",
+        "bullets": [
+          "Delete pages you do not need first. Removing a cover sheet or blank pages with Delete PDF Pages is a saving with no quality cost.",
+          "Try Lossless before anything else and compare the actual byte sizes in Finder, not the estimate in your head.",
+          "For a hard limit, aim for roughly 10% below it, since some systems count slightly differently.",
+          "Scan at a sensible resolution next time. Black-and-white text at a moderate resolution is far smaller than a colour photograph of the same page.",
+          "After compressing, zoom to 200% in Preview and read the smallest text, such as dates, serial numbers and reference codes.",
+          "Keep both versions: the original for records and the compressed one for sending."
+        ]
+      },
+      {
+        "heading": "Related tasks",
+        "paragraphs": [
+          "If a PDF is large because it has many pages, Split PDF breaks it into parts that each fit under a limit, and Extract PDF Pages saves only the pages someone asked for as a new file. If you only need to drop a few pages, Delete PDF Pages removes them and leaves the rest untouched. Do these before compressing, since fewer pages means a smaller file at the same quality.",
+          "For limits, mode choices and a worked 200 KB example, see our general guide on how to compress a PDF without losing quality."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How do I compress a PDF on a Mac without any software?",
+        "a": "Open the file in Preview, choose File > Export, set Quartz Filter to Reduce File Size and save under a new name. Alternatively, use a browser-based tool, which needs no installation. Check the result by zooming in before sending it."
+      },
+      {
+        "q": "Why is Preview's Reduce File Size making my PDF look bad?",
+        "a": "The filter applies fixed, fairly aggressive image settings and you cannot adjust them. Images and scans soften most. If quality matters, try Lossless mode in the Compress PDF tool, or choose a larger target size so the pages are not squeezed as hard."
+      },
+      {
+        "q": "How can I compress a PDF to a specific size like 200 KB on a Mac?",
+        "a": "Preview has no size setting, so use the Compress PDF tool in your browser, choose Target size and select 200 KB or type a custom value. The tool reports whether it reached the limit. If it could not, it shows the smallest size it achieved."
+      },
+      {
+        "q": "Will compressing a PDF on a Mac remove selectable text?",
+        "a": "Preview's filter and the Lossless mode generally keep it. Target size mode redraws pages as images when it needs to shrink the file further, which makes text unselectable. Try Lossless first if you need to search or copy text."
+      },
+      {
+        "q": "Is my PDF uploaded when I compress it in the browser?",
+        "a": "The Compress PDF tool processes the file in your browser, and it accepts one PDF up to 50 MB. Keep the tab open while it runs. For sensitive documents, still remove pages you do not need to share."
+      },
+      {
+        "q": "Why did my PDF not get smaller at all?",
+        "a": "It may already be optimized, or it may be a scan where each page is a large image. In Lossless mode the tool returns your original if rewriting would make it bigger. Use Target size if a smaller file matters more than keeping text selectable."
+      },
+      {
+        "q": "Does the tool work in Safari on a Mac?",
+        "a": "Yes. The Compress PDF tool runs in the browser, so Safari, Chrome, Firefox and Edge on macOS can all use it. Downloads land in your usual Downloads folder, where you can open them in Preview to check the pages."
+      },
+      {
+        "q": "Can I compress several PDFs at once?",
+        "a": "The Compress PDF tool takes one PDF per run. Compress each file separately and name the outputs clearly. If you want one file instead, combine them with Merge PDF first, then compress the result."
+      }
+    ]
   }
 ]
 
