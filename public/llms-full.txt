@@ -260,3 +260,4 @@ Converts raster PNG images to SVG vector format using Potrace. Server-side.
 | How to Convert an Image to PDF: PNG, Screenshots and Mixed Photos in One File | https://pdfandimage.com/blog/how-to-convert-image-to-pdf |
 | How to Make an Image Black and White (Grayscale) Online | https://pdfandimage.com/blog/how-to-make-an-image-black-and-white |
 | How to Convert a PDF Bank Statement to Excel | https://pdfandimage.com/blog/how-to-convert-pdf-bank-statement-to-excel |
+| How to Compress a PDF on Mac (Preview and Free Online Options) | https://pdfandimage.com/blog/how-to-compress-a-pdf-on-mac |
