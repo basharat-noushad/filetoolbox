@@ -1,6 +1,6 @@
 import { MetadataRoute } from 'next'
+import { SITE_URL } from '@/lib/seo'
 
-const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://pdfandimage.com').replace(/\/$/, '')
 
 export default function robots(): MetadataRoute.Robots {
   return {

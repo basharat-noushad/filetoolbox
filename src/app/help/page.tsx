@@ -1,8 +1,7 @@
-import { withSocialMetadata } from '@/lib/seo'
+import { withSocialMetadata, SITE_URL } from '@/lib/seo'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://pdfandimage.com'
 
 export const metadata: Metadata = withSocialMetadata({
   title: 'Help Centre — FAQ & Support',

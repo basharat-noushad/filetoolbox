@@ -1,6 +1,6 @@
 import { Tool } from '@/types/tools'
+import { SITE_URL } from '@/lib/seo'
 
-const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://pdfandimage.com').replace(/\/$/, '')
 const ORG_NAME = 'PDF and Image'
 
 export function StructuredData({ tool, howToTitle, howToSteps, faqs }: {

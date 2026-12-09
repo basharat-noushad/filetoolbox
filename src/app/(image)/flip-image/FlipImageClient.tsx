@@ -42,6 +42,7 @@ export function FlipImageClient() {
       />
       {preview && (
         <div className="mt-4 flex justify-center">
+          {/* eslint-disable-next-line @next/next/no-img-element -- local blob: preview, next/image cannot optimize it */}
           <img src={preview} alt="Preview" className="max-h-56 max-w-full rounded-lg border border-gray-200 object-contain" />
         </div>
       )}

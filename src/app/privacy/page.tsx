@@ -1,8 +1,7 @@
-import { withSocialMetadata } from '@/lib/seo'
+import { withSocialMetadata, SITE_URL } from '@/lib/seo'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 
-const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://pdfandimage.com').replace(/\/$/, '')
 const LAST_UPDATED = '2025-01-01'
 const LAST_UPDATED_DISPLAY = 'January 1, 2025'
 

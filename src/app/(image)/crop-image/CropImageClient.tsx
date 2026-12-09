@@ -219,6 +219,7 @@ export function CropImageClient() {
       {imgSrc && (
         <>
           {/* Hidden full-res img — always mounted, fires onSrcLoad, used by drawImage */}
+          {/* eslint-disable-next-line @next/next/no-img-element -- local blob: preview, next/image cannot optimize it */}
           <img
             ref={imgRef}
             src={imgSrc}

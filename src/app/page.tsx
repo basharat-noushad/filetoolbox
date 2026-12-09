@@ -1,4 +1,4 @@
-import { withSocialMetadata } from '@/lib/seo'
+import { withSocialMetadata, SITE_URL } from '@/lib/seo'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import {
@@ -18,7 +18,6 @@ import { AllTools } from '@/components/home-v2/AllTools'
 import { Showcase } from '@/components/home-v2/Showcase'
 import { HYBRID_SLUGS, POPULAR_SLUGS, SERVER_SLUGS, type ToolItem } from '@/components/home-v2/data'
 
-const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://pdfandimage.com').replace(/\/$/, '')
 const DESCRIPTION = `Free online PDF and image tools: ${tools.length} tools to merge, compress, convert, crop, resize and more. No sign-up, no watermarks. Most run in your browser.`
 
 export const metadata: Metadata = withSocialMetadata({

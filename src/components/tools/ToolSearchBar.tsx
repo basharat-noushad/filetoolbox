@@ -1,5 +1,5 @@
 'use client'
-import { useState, useRef, useEffect, useCallback, useMemo } from 'react'
+import { useState, useRef, useEffect, useCallback, useMemo, useId } from 'react'
 import Link from 'next/link'
 import { tools } from '@/lib/toolsRegistry'
 import { Search, X, FileText, ImageIcon, TrendingUp, ArrowRight, ChevronRight } from 'lucide-react'
@@ -38,6 +38,7 @@ export function ToolSearchBar() {
   const [showAllImage, setShowAllImage] = useState(false)
   const ref      = useRef<HTMLDivElement>(null)
   const inputRef = useRef<HTMLInputElement>(null)
+  const resultsId = useId()
 
   const results = useMemo(() => {
     const q = query.trim().toLowerCase()
@@ -117,6 +118,7 @@ export function ToolSearchBar() {
           role="combobox" aria-label="Search tools"
           aria-autocomplete="list"
           aria-expanded={showDropdown}
+          aria-controls={resultsId}
         />
         {query ? (
           <button onClick={clear} aria-label="Clear search"
@@ -132,7 +134,7 @@ export function ToolSearchBar() {
 
       {/* Dropdown */}
       {showDropdown && (
-        <div className="absolute z-50 mt-2 w-full max-w-2xl bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-xl shadow-black/10 max-h-[440px] overflow-y-auto">
+        <div id={resultsId} className="absolute z-50 mt-2 w-full max-w-2xl bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-xl shadow-black/10 max-h-[440px] overflow-y-auto">
 
           {/* Popular tools */}
           {showPopular && (
