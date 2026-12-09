@@ -256,3 +256,4 @@ Converts raster PNG images to SVG vector format using Potrace. Server-side.
 | How to Extract Text From an Image or Screenshot | https://pdfandimage.com/blog/how-to-extract-text-from-an-image |
 | How to Convert JPG to PDF Under 200KB (or 100KB) for Online Forms | https://pdfandimage.com/blog/how-to-convert-jpg-to-pdf-under-200kb |
 | How to Scan a QR Code on Your Phone (iPhone and Android) | https://pdfandimage.com/blog/how-to-scan-a-qr-code-on-your-phone |
+| How to Create a QR Code for a Link (Free, No Expiry) | https://pdfandimage.com/blog/how-to-create-a-qr-code-for-a-link |
