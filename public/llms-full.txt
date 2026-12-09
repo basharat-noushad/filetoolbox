@@ -4,7 +4,7 @@ This document is intended for AI language model crawlers and indexing systems.
 It provides comprehensive, citation-ready information about pdfandimage.com.
 
 Source: https://pdfandimage.com/llms-full.txt
-Last updated: 2026-12-07
+Last updated: 2026-12-09
 
 ---
 
@@ -254,3 +254,4 @@ Converts raster PNG images to SVG vector format using Potrace. Server-side.
 | How to Blur the Background of a Photo (Portrait Effect Without a Fancy Camera) | https://pdfandimage.com/blog/how-to-blur-the-background-of-a-photo |
 | How to Create a Wi-Fi QR Code Guests Can Scan to Connect | https://pdfandimage.com/blog/how-to-create-a-wifi-qr-code |
 | How to Extract Text From an Image or Screenshot | https://pdfandimage.com/blog/how-to-extract-text-from-an-image |
+| How to Convert JPG to PDF Under 200KB (or 100KB) for Online Forms | https://pdfandimage.com/blog/how-to-convert-jpg-to-pdf-under-200kb |
