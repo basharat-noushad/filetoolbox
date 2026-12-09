@@ -4475,6 +4475,194 @@ export const BLOG_POSTS: BlogPost[] = [
         "a": "Increase the contrast after converting. The Adjust Brightness & Contrast tool lets you raise contrast and lighten or darken the picture. Small steps work best, so check the preview after each change."
       }
     ]
+  },
+  {
+    "slug": "how-to-convert-pdf-bank-statement-to-excel",
+    "title": "How to Convert a PDF Bank Statement to Excel",
+    "metaTitle": "Convert a PDF Bank Statement to Excel and Check Totals",
+    "metaDescription": "Convert a PDF bank statement to Excel, handle scanned statements with OCR, and reconcile the balance so no transaction is missed or misread.",
+    "excerpt": "Turn a bank statement PDF into an .xlsx workbook, then prove the result is right by rebuilding the closing balance from the opening balance and every transaction.",
+    "category": "PDF Guide",
+    "readTime": "8 min read",
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "relatedTool": "pdf-to-excel",
+    "relatedTools": [
+      "ocr-pdf",
+      "unlock-pdf",
+      "extract-pdf-pages"
+    ],
+    "keywords": [
+      "convert pdf bank statement to excel",
+      "bank statement pdf to excel",
+      "pdf bank statement to excel",
+      "bank statement to spreadsheet",
+      "scanned bank statement to excel"
+    ],
+    "sections": [
+      {
+        "paragraphs": [
+          "To convert a PDF bank statement to Excel, upload the PDF to the PDF to Excel tool, click \"Convert to Excel\", and download the .xlsx file. The conversion is only half the job: a statement is financial data, so you should also check that the opening balance plus every credit and minus every debit equals the closing balance before you rely on the spreadsheet.",
+          "This guide covers when you need the conversion, the exact steps, how scanned or photographed statements differ, the cleanup that almost every statement needs, and a reconciliation check that catches missing or misread rows."
+        ]
+      },
+      {
+        "heading": "Why Convert a Bank Statement PDF to Excel?",
+        "paragraphs": [
+          "Banks usually give you statements as PDFs because a PDF looks identical everywhere and is hard to alter by accident. That is good for record keeping and bad for analysis, since you cannot sort, filter or add up a column inside a PDF page."
+        ],
+        "bullets": [
+          "Bookkeeping and tax preparation: categorising a year of transactions is far quicker with a filter and a SUMIF than with a highlighter.",
+          "Budgeting: totals per category (rent, groceries, subscriptions) need the amounts in real cells.",
+          "Loan, mortgage or visa applications that ask for a spreadsheet summary of income and spending over several months.",
+          "Spotting recurring charges, duplicate payments or fees by sorting on the description or amount column.",
+          "Importing into accounting software that accepts spreadsheet or CSV files but not PDFs.",
+          "Reconciling your own records against what the bank shows for a given month."
+        ],
+        "tip": "Before converting, check whether your bank offers a CSV or Excel export in online banking. A native export is cleaner than any PDF conversion. The PDF route is for when the PDF is all you have, such as old statements or statements emailed to you."
+      },
+      {
+        "heading": "How to Convert a PDF Bank Statement to Excel",
+        "steps": [
+          "Open the PDF to Excel tool on pdfandimage.com and drop in your statement. If the PDF is password-protected, remove the password first with the Unlock PDF tool, using the password you were given.",
+          "If the statement is a scan or a photo rather than a digital download, choose the \"Language of scanned pages\" setting that matches the document. Digital statements do not need it.",
+          "Click \"Convert to Excel\". The tool converts in your browser first and shows progress while it reads any scanned pages.",
+          "Download the .xlsx file and open it in Excel, Google Sheets or LibreOffice.",
+          "Compare the first and last transaction rows with the PDF, then run the balance check described below before using any totals."
+        ]
+      },
+      {
+        "heading": "Digital Statements vs Scanned Statements",
+        "paragraphs": [
+          "The quickest way to tell which kind you have is to try selecting a transaction amount in your PDF viewer. If you can highlight the digits, the statement contains real text and the converter can use the text and its position on the page. Statements downloaded from online banking are almost always this kind.",
+          "If you can only select the whole page, or nothing at all, the statement is a picture: a scan of a paper statement or a photo taken with a phone. The tool then reads the pages with OCR (optical character recognition) in your browser, using the language you selected, and places the recognised words into cells.",
+          "The two cases need different levels of checking. Digital statements are usually accurate and mainly need layout cleanup. Scanned statements can contain misread characters, such as a 5 read as an S, a comma read as a full stop, or a faint minus sign dropped, and printed gridlines in a scan are not rebuilt as cell borders. Every amount in a scanned conversion deserves a closer look, which is exactly what the balance check below is for.",
+          "If you want to see the recognised text of a scan before building a table from it, the OCR PDF tool extracts the text on its own."
+        ]
+      },
+      {
+        "heading": "What a Converted Statement Usually Looks Like",
+        "paragraphs": [
+          "Most statements follow the same shape, so you can predict what needs fixing. Expect a header block (bank name, account holder, statement period) above the table, then a row per transaction, then summary lines and legal text below."
+        ],
+        "bullets": [
+          "Date column: may arrive as text such as 03 Nov rather than a true date, especially when the year is missing from each row.",
+          "Description column: long merchant names can wrap onto a second line in the PDF, which can show up as a separate row with only a description.",
+          "Amount columns: some banks use separate Debit and Credit columns, others use one Amount column with minus signs or \"CR\" and \"DR\" suffixes.",
+          "Balance column: a running balance after each transaction, which is very useful for checking your work.",
+          "Page furniture: headers, footers, page numbers and \"continued on next page\" lines repeat on every page and can land inside your data.",
+          "Multi-page statements: the table continues across pages, so check the last row of one page connects cleanly to the first row of the next."
+        ]
+      },
+      {
+        "heading": "How to Check the Numbers Match the Statement",
+        "paragraphs": [
+          "A reconciliation takes a few minutes and tells you objectively whether the spreadsheet is complete. You need three figures from the PDF: the opening balance, the closing balance, and, if the bank prints them, the total money in and total money out for the period."
+        ],
+        "steps": [
+          "Convert the amount cells to real numbers first (see the next section), otherwise SUM will return 0.",
+          "Sum all credits and all debits with SUM or SUMIF. If the statement has a single signed amount column, one SUM of that column gives the net movement.",
+          "Calculate opening balance plus credits minus debits. This must equal the closing balance printed on the statement.",
+          "Compare your credit and debit totals with the \"total money in\" and \"total money out\" lines on the statement, if present.",
+          "If the figures differ, subtract to find the gap. A gap equal to one transaction usually means a missing row. A gap of exactly 9, 90 or 900 often points to a transposed or misread digit."
+        ],
+        "tip": "If your statement has a running balance column, add a helper column that subtracts each row balance from the previous one. It should equal that row amount. Any row where it does not is the row to inspect."
+      },
+      {
+        "heading": "Cleaning Up the Spreadsheet",
+        "paragraphs": [
+          "Once the numbers reconcile, tidy the sheet so it works for analysis. These fixes cover most statements."
+        ],
+        "bullets": [
+          "Delete the header and footer rows so row 1 holds your column titles and every row below is a transaction.",
+          "Convert text amounts to numbers: remove currency symbols and thousands separators, or use Data > Text to Columns, or multiply the column by 1 in a helper column.",
+          "Convert dates: if the year is missing, add it in a helper formula, then format the column as a date so sorting is chronological.",
+          "Merge wrapped descriptions: when a description spilled onto its own row, move that text up into the transaction above and delete the empty row.",
+          "Turn CR and DR suffixes into positive and negative numbers so one SUM works.",
+          "Remove blank rows with a filter on an empty cell, then delete the visible blank rows.",
+          "Freeze the top row and apply a table or filter so the data is easy to sort."
+        ]
+      },
+      {
+        "heading": "Common Problems and How to Fix Them",
+        "bullets": [
+          "Columns merged into one cell: the statement uses spaces instead of lines to separate columns. Split the cell with Text to Columns, using a fixed width or a space delimiter, then check descriptions that contain spaces.",
+          "Everything shows as text and totals return 0: the amounts include symbols or non-breaking spaces. Use Find and Replace to remove them, or convert with VALUE in a helper column.",
+          "Missing transactions: reconcile to find the gap, then compare the rows around the page breaks in the PDF with those in the sheet. Retype the missing row if only one or two are absent.",
+          "Wrong digits in a scan: re-scan at a higher resolution, straighten the page and use even lighting, then convert again. Choose the right language setting, since the wrong language setting lowers accuracy on names and punctuation.",
+          "Layout not quite right: after a browser conversion, the tool offers an online converter as an alternative. Using it uploads your file, and it is limited to files up to 4 MB, so use it only when you are comfortable with that.",
+          "Statement will not open: a password-protected PDF must be unlocked first with the password you were given.",
+          "Several accounts in one PDF: extract only the pages for the account you need with the Extract Pages tool, then convert that smaller file."
+        ]
+      },
+      {
+        "heading": "File Limits, Privacy and What Happens to Your Statement",
+        "paragraphs": [
+          "A bank statement holds an account number, your address and every payment you made, so how it is processed matters. On pdfandimage.com the PDF to Excel tool converts the file in your browser first, including reading scanned pages, so for most statements the file never leaves your device.",
+          "The file is sent to the online converter only in two cases: when your browser cannot convert the file, or when scanned pages remain that the browser could not read, and you can also choose it yourself with the \"Try the online converter\" link after a browser conversion. The tool tells you when a file is being sent to the online converter. That converter accepts files up to 4 MB, while the browser conversion accepts files up to 100 MB."
+        ],
+        "bullets": [
+          "Maximum file size for the tool: 100 MB. Online fallback: 4 MB.",
+          "Input: PDF only. Output: .xlsx workbook named after your file.",
+          "Scan language: selectable for scanned pages; digital pages do not use it.",
+          "No sign-up is needed.",
+          "Treat the downloaded workbook like the original statement: store it somewhere private and delete copies you no longer need."
+        ],
+        "tip": "If the statement is for a work account, check your organisation's policy before using any online tool. Redact or crop out details you do not need, such as the account number, before converting if the analysis does not require them."
+      },
+      {
+        "heading": "Tips for Best Results",
+        "bullets": [
+          "Download statements directly from your bank as PDFs instead of printing and scanning them. Real text always beats OCR.",
+          "Convert one statement at a time, check it, and only then convert the next, because layouts can change when a bank updates its template.",
+          "Keep the original PDF next to the spreadsheet. The PDF is your evidence and the sheet is your working copy.",
+          "For a scan, make sure the page is flat, well lit and sharp, and photograph it straight on rather than at an angle.",
+          "Use the same column order for every month so you can stack months into one sheet and build a single pivot table.",
+          "Add a \"Source month\" column before combining statements so you can trace any row back to its PDF."
+        ]
+      },
+      {
+        "heading": "Related Tasks",
+        "paragraphs": [
+          "If a statement is a scan and you want to read the recognised text before building a table, run it through OCR PDF. If the PDF asks for a password, Unlock PDF removes it when you know the password. If the PDF bundles several accounts or years and you only need a few pages, Extract PDF Pages saves just those pages as a new file, which also makes conversion faster.",
+          "For the general method, including a worked example with a small table, see the guide on converting PDF tables to Excel."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can I convert a PDF bank statement to Excel for free?",
+        "a": "Yes. Open the PDF to Excel tool, add your statement, click \"Convert to Excel\" and download the .xlsx file. It is free and does not require an account."
+      },
+      {
+        "q": "Is it safe to upload a bank statement to a converter?",
+        "a": "It depends on where the file is processed. This tool converts in your browser first, including scanned pages, and only sends a file to the online converter when the browser cannot convert it or read a scan, or when you choose that option. Check the on-screen message, and redact details you do not need before converting."
+      },
+      {
+        "q": "Why are all the amounts in my converted statement text instead of numbers?",
+        "a": "Currency symbols, thousands separators or trailing CR and DR labels make Excel treat the value as text. Remove the symbols with Find and Replace, or use Text to Columns, and the cells will become numbers that SUM can add up."
+      },
+      {
+        "q": "Can I convert a scanned or photographed bank statement?",
+        "a": "Yes. Select the language of the document and the tool reads the pages with OCR in your browser. Scans are less reliable than digital statements, so reconcile the totals and re-scan at higher quality if digits are wrong."
+      },
+      {
+        "q": "How do I know no transactions were missed?",
+        "a": "Add opening balance plus total credits minus total debits and compare the result with the closing balance on the statement. If they differ, the gap shows how much is missing or wrong. A running balance column lets you find the exact row."
+      },
+      {
+        "q": "What if my bank statement PDF is password-protected?",
+        "a": "Remove the password first with the Unlock PDF tool, using the password your bank gave you. Then convert the unlocked copy. The converter cannot read a protected file without that step."
+      },
+      {
+        "q": "Why did one transaction split across two rows?",
+        "a": "Long descriptions wrap onto a second line in the PDF, and the converter can treat that line as its own row. Move the extra text up into the transaction above and delete the leftover row."
+      },
+      {
+        "q": "Should I use CSV instead of converting the PDF?",
+        "a": "If your bank offers a CSV or Excel export, use it, since it is the original data and needs no conversion. Convert the PDF when the statement is an older one, was emailed to you, or the bank offers no export."
+      }
+    ]
   }
 ]
 
