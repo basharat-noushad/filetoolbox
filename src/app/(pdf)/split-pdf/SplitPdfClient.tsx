@@ -1,5 +1,6 @@
 'use client'
 import { useState } from 'react'
+import Link from 'next/link'
 import { Button } from '@/components/ui/button'
 import { FileDropzone } from '@/components/tools/FileDropzone'
 import { ToolResult } from '@/components/tools/ToolResult'
@@ -154,7 +155,7 @@ export function SplitPdfClient() {
 
       {error && (
         <p className="mt-3 text-sm text-red-600 bg-red-50 border border-red-200 rounded-lg px-4 py-2">
-          {error}{encrypted && <> <a href="/unlock-pdf" className="underline font-medium">Open Unlock PDF</a></>}
+          {error}{encrypted && <> <Link href="/unlock-pdf" className="underline font-medium">Open Unlock PDF</Link></>}
         </p>
       )}
 

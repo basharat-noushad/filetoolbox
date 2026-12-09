@@ -3,6 +3,7 @@ import { withSocialMetadata } from '@/lib/seo'
 import type { Metadata } from 'next'
 import { getToolBySlug } from '@/lib/toolsRegistry'
 import { ToolLayout } from '@/components/tools/ToolLayout'
+import { SizeShortcuts } from '@/components/tools/SizeShortcuts'
 import { CompressImageClient } from './CompressImageClient'
 
 const tool = getToolBySlug('compress-image')!
@@ -46,6 +47,7 @@ export default function CompressImagePage() {
   return (
     <ToolLayout tool={tool} howToSteps={HOW_TO_STEPS} faqs={FAQS}>
       <CompressImageClient />
+      <SizeShortcuts kind="image" />
       <p className="mt-4 text-sm text-gray-700">
         Preparing photos for a website? <Link className="underline" href="/image-to-webp">Convert JPG or PNG to WebP</Link> and compare the download size with your original.
       </p>

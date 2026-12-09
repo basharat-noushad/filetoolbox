@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { getToolBySlug } from '@/lib/toolsRegistry'
 import { withSocialMetadata } from '@/lib/seo'
 import { ToolLayout } from '@/components/tools/ToolLayout'
+import { SizeShortcuts } from '@/components/tools/SizeShortcuts'
 import { CompressPdfClient } from './CompressPdfClient'
 
 const tool = getToolBySlug('compress-pdf')!
@@ -51,6 +52,7 @@ export default function Page() {
   return (
     <ToolLayout tool={tool} howToTitle="How to compress a PDF to a target size" howToSteps={HOW_TO_STEPS} faqs={FAQS}>
       <CompressPdfClient />
+      <SizeShortcuts kind="pdf" />
       <section className="mt-8 space-y-3" aria-labelledby="sample-compression">
         <h2 id="sample-compression" className="text-xl font-semibold">Try the 200 KB setting on a sample PDF</h2>
         <p>In a desktop Chrome test, this one-page sample went from 455,673 bytes to under the 200,000-byte limit. Your browser may give a slightly different size.</p>

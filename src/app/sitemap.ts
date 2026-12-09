@@ -2,6 +2,7 @@ import { MetadataRoute } from 'next'
 import { tools } from '@/lib/toolsRegistry'
 import { BLOG_POSTS } from '@/lib/blogPosts'
 import { SITE_URL } from '@/lib/seo'
+import { SIZE_PAGES } from '@/lib/sizePages'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const siteUrl = SITE_URL
@@ -33,6 +34,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${siteUrl}/${tool.slug}`,
       changeFrequency: 'monthly' as const,
       priority: tool.tier === 1 ? 0.9 : 0.7,
+    })),
+
+    // Exact-size landing pages (compress image/PDF to N KB)
+    ...SIZE_PAGES.map(p => ({
+      url: `${siteUrl}/${p.slug}`,
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
     })),
 
     // All blog posts — now included with real datePublished dates

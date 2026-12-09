@@ -8,6 +8,7 @@ import {
   detectBackground, jpgToTransparentPng, loadImageData, makeTransparent, type RGB,
 } from '@/lib/tools/image/transparentBg'
 import JSZip from 'jszip'
+import Link from 'next/link'
 
 const CHECKER = {
   backgroundColor: '#fff',
@@ -107,7 +108,7 @@ export function JpgToPngClient() {
           <input type="checkbox" checked={transparent} onChange={e => setTransparent(e.target.checked)} className="mt-1 h-4 w-4 accent-brand-600" />
           <span>
             <span className="block text-sm font-medium text-gray-900">Make background transparent</span>
-            <span className="block text-xs text-gray-500">Works best on logos, signatures and products on a plain, solid background. For photos of people or complex scenes use <a href="/remove-background" className="underline text-brand-700">Remove Background</a>.</span>
+            <span className="block text-xs text-gray-500">Works best on logos, signatures and products on a plain, solid background. For photos of people or complex scenes use <Link href="/remove-background" className="underline text-brand-700">Remove Background</Link>.</span>
           </span>
         </label>
 
