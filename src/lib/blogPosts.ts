@@ -3846,6 +3846,163 @@ export const BLOG_POSTS: BlogPost[] = [
         "a": "It reports the smallest size it could produce. Remove pages you do not need, crop empty margins, convert to grayscale, or ask whether the portal accepts a slightly larger file. Retaking the photo in better light also helps more than extra compression does."
       }
     ]
+  },
+  {
+    "slug": "how-to-scan-a-qr-code-on-your-phone",
+    "title": "How to Scan a QR Code on Your Phone (iPhone and Android)",
+    "metaTitle": "How to Scan a QR Code on Your Phone: iPhone & Android",
+    "metaDescription": "Scan a QR code on iPhone or Android with the built-in camera, or read one from a screenshot or saved image. Steps and fixes included.",
+    "excerpt": "Most phones scan QR codes with the normal camera app, no extra app needed. Here is how on iPhone and Android, what to do when the code is a screenshot, and how to avoid dodgy links.",
+    "category": "Image Guide",
+    "readTime": "9 min read",
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "relatedTool": "qr-code-scanner",
+    "relatedTools": [
+      "qr-code-generator",
+      "image-to-text",
+      "crop-image"
+    ],
+    "keywords": [
+      "how to scan a qr code on your phone",
+      "how to scan a qr code on iphone",
+      "how to scan a qr code on android",
+      "scan qr code from screenshot",
+      "qr code not scanning",
+      "scan qr code from image"
+    ],
+    "sections": [
+      {
+        "paragraphs": [
+          "To scan a QR code on your phone, open the normal Camera app, point it at the code so the whole square is in view, and tap the banner or link that appears. Current iPhones and most Android phones do this without any extra app.",
+          "The case that trips people up is when the code is not in front of you: it is in a screenshot, a photo, a PDF or on your laptop screen. A phone cannot point its camera at itself, so you need a way to read the code from an image. This guide covers both situations, plus the fixes for codes that refuse to scan and a few checks worth doing before you open any link."
+        ]
+      },
+      {
+        "heading": "When and Why You Need to Scan a QR Code",
+        "paragraphs": [
+          "QR codes now sit on restaurant tables, parcels, posters, tickets and bills, and the quickest route is nearly always the phone camera. A second group of situations needs a different approach, because the code is stored as an image rather than printed somewhere you can aim at."
+        ],
+        "bullets": [
+          "Menus, parking meters and posters: point the camera at the printed code. This is the standard case.",
+          "Wi-Fi codes: scanning offers a one-tap join, so you skip typing a long password.",
+          "Event tickets and boarding passes sent by email: the code is on your screen, often on the same phone, so you read it from a screenshot or saved image instead.",
+          "Codes in a PDF or on a laptop: you can scan the laptop screen with your phone, or load a screenshot of it into a scanner on the computer itself.",
+          "Codes you want to check first: reading the code as text lets you see the full address before anything opens."
+        ],
+        "tip": "If the code is on the same phone you are holding, do not try to photograph the screen. Take a screenshot and read the code from that image instead; it is faster and sharper."
+      },
+      {
+        "heading": "How to Scan a QR Code with the Camera App",
+        "paragraphs": [
+          "The built-in method is the same idea on both systems, with small differences in where the result appears."
+        ],
+        "bullets": [
+          "iPhone: open the Camera app, hold the phone about 15 to 30 cm from the code, and keep the whole code in the frame. A yellow link or banner appears at the top of the screen; tap it to open the content.",
+          "Android: open the Camera app, or Google Lens if your phone has no scanning in the camera. Point at the code and tap the suggestion that appears. Phone brands vary, and some bury the option in a Scan or Lens mode.",
+          "If nothing appears on an iPhone, check that Scan QR Codes is switched on under Settings, then Camera. If nothing appears on Android, open the camera settings and look for a QR or Google Lens suggestions option.",
+          "Both systems show the result before opening anything, which gives you a chance to read the address first."
+        ]
+      },
+      {
+        "heading": "How to Scan a QR Code from a Screenshot or Image",
+        "steps": [
+          "Save the image to the device you are using. On a phone, take a screenshot of the code or save the picture from the message, email or website.",
+          "Open the QR Code Scanner in your browser on that device.",
+          "Drop the image onto the page, choose it from your files, or paste it with Ctrl+V if you copied it. The scanner accepts PNG, JPG, WebP, GIF and BMP images.",
+          "Read the result. The scanner shows what kind of code it found, such as a web link, Wi-Fi network, contact or email, and lists the fields it could read, along with the raw text.",
+          "Use Copy content to copy the text, or check the link carefully and open it. Links are shown with a warning to check the address before you go there."
+        ],
+        "tip": "Decoding happens in your browser, and the page says the image is never uploaded. That matters for tickets, boarding passes and anything that carries a personal code."
+      },
+      {
+        "heading": "How to Scan with a Camera in the Browser",
+        "paragraphs": [
+          "The QR Code Scanner also has a Use camera button. Your browser asks for permission first, then the scanner checks the live video repeatedly and stops as soon as it finds a code. The video stays on your device. This is useful on a laptop with a webcam, where there is no camera app that reads QR codes, or when you want the raw content instead of a one-tap action.",
+          "If the camera is blocked or missing, the tool says so and suggests uploading an image instead. On a phone you can allow the camera for the site in the browser settings, then try again."
+        ]
+      },
+      {
+        "heading": "What a QR Code Can Contain: Quick Reference",
+        "paragraphs": [
+          "A QR code is just text in a square. What your phone does depends on how that text starts. The QR Code Scanner recognises these common formats and lays them out in readable fields."
+        ],
+        "bullets": [
+          "Web links: text starting with http:// or https://. These are the only ones the scanner offers to open, and only after you click the link.",
+          "Wi-Fi: text starting with WIFI:, showing the network name, security type, password and whether the network is hidden.",
+          "Contacts: vCard or MeCard text, shown as name, phone, email, organisation and address.",
+          "Email, phone and SMS: mailto:, tel: and sms: codes, shown as recipient, number and message.",
+          "Locations and events: geo: coordinates and calendar events with title, start, end and place.",
+          "Payments: UPI payment codes show the UPI ID, payee, amount and note. Anything else appears as plain text."
+        ],
+        "tip": "Read a payment code before you approve it. Check the payee name and the amount in your payment app, because a code only carries what its creator put in."
+      },
+      {
+        "heading": "QR Code Not Scanning? Common Problems and Fixes",
+        "bullets": [
+          "The code is too small or too far away: move closer until the code fills about half the frame. On a screenshot, crop tightly around the code with Crop Image and try again.",
+          "The image is blurry: hold still, tap the code on the screen to focus, or retake the screenshot. A blurred, low-resolution picture of a code often cannot be recovered.",
+          "Glare or shadows: tilt the phone to avoid reflection from glossy paper or a screen, and turn the torch on in dim places.",
+          "The white border is cut off: a code needs a blank margin around it. The scanner tells you to keep that border in view when it finds nothing.",
+          "The code is damaged or stylised: logos and colours are fine, but torn, creased or heavily covered areas can make it unreadable. Try another copy of the code.",
+          "The code is upside down or sideways: you do not need to rotate it. The scanner tries four rotations on an uploaded image, and phone cameras read codes at any angle.",
+          "Light code on a dark background: inverted codes are tried automatically by the scanner. Some camera apps cannot read them, so use an image scan if the camera fails.",
+          "A \"no QR code found\" message: crop closer, avoid glare, and keep the white border. If the image is a different kind of barcode, such as the stripes on a product, a QR scanner will not read it."
+        ]
+      },
+      {
+        "heading": "How to Scan Safely: Tips for Best Results",
+        "bullets": [
+          "Check the address before you open it. Look at the full domain, not just the start, and be wary of misspellings, extra words or unfamiliar endings.",
+          "Be careful with codes stuck over other codes, on parking meters or on unsolicited letters. Printed stickers can be placed over the original.",
+          "Do not enter a password, payment card or login on a page you reached from a code you do not trust. Type the known address into the browser yourself instead.",
+          "Prefer to read the content as text when the code is from a stranger. The QR Code Scanner shows the raw text and the type, so you decide whether to open it.",
+          "For your own codes, test them on a different phone before printing. The QR Code Generator checks that its code reads back correctly, but a real test is still worth the minute."
+        ],
+        "tip": "A code that you cannot verify is the same as a link from a stranger. Reading it as text first costs ten seconds and removes the guesswork."
+      },
+      {
+        "heading": "Related Tasks and Tools",
+        "paragraphs": [
+          "If you want to make a code rather than read one, the QR Code Generator creates codes for links, Wi-Fi, contacts and more, and downloads them as PNG, SVG or PDF. Test the result with the scanner before you print it.",
+          "If the picture you need to scan is too wide or has a lot of empty space, Crop Image trims it down to the code so the scanner has less to search. And if what you actually need is the words in an image, such as a printed ticket with no code, Image to Text extracts the text with OCR instead."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do I need an app to scan a QR code on my phone?",
+        "a": "Usually not. The Camera app on current iPhones reads QR codes, and most Android phones can do it from the Camera app or through Google Lens. If your camera does not react, check the camera settings first."
+      },
+      {
+        "q": "How do I scan a QR code that is on my phone screen?",
+        "a": "Take a screenshot, then load the screenshot into an image-based scanner such as the QR Code Scanner on this site. You cannot aim the same phone camera at its own screen, so reading the saved image is the practical way."
+      },
+      {
+        "q": "How do I scan a QR code from a photo in my gallery?",
+        "a": "Open the QR Code Scanner in your browser, choose the photo from your files, and read the result shown on the page. If it finds nothing, crop the picture tighter around the code and try again."
+      },
+      {
+        "q": "Is it safe to scan a QR code?",
+        "a": "Scanning itself only reads text. The risk is what the text points to, such as a look-alike website. Read the address before opening it, and never enter payment or login details on a page you reached from a code you do not trust."
+      },
+      {
+        "q": "Why will my QR code not scan?",
+        "a": "The common causes are blur, glare, a code that is too small, a missing white border or a damaged print. Move closer, hold steady, add light and keep the whole code in frame. For an image, crop it so the code fills most of the picture."
+      },
+      {
+        "q": "Does the QR Code Scanner upload my image?",
+        "a": "No. The page states that decoding happens in your browser and the image is never uploaded. Camera video also stays on your device."
+      },
+      {
+        "q": "Can I scan a QR code on a laptop?",
+        "a": "Yes. Upload or paste a screenshot of the code into the QR Code Scanner, or use its Use camera button if your laptop has a webcam. You can then copy the content as text."
+      },
+      {
+        "q": "Can one scan tell me what a Wi-Fi code contains?",
+        "a": "Yes. The scanner reads a Wi-Fi code and lists the network name, security type, password and hidden setting. That is handy for recovering a password that you only have as a code."
+      }
+    ]
   }
 ]
 
