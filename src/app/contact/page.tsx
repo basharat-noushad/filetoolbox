@@ -1,10 +1,9 @@
-import { withSocialMetadata } from '@/lib/seo'
+import { withSocialMetadata, SITE_URL } from '@/lib/seo'
 import type { Metadata } from 'next'
 import { Mail, MessageSquare, Clock, HelpCircle } from 'lucide-react'
 import Link from 'next/link'
 import { ContactForm } from './ContactForm'
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://pdfandimage.com'
 
 export const metadata: Metadata = withSocialMetadata({
   title: { absolute: 'Contact PDF and Image — Get Support & Send Feedback' },

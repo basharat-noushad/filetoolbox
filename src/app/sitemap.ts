@@ -1,9 +1,10 @@
 import { MetadataRoute } from 'next'
 import { tools } from '@/lib/toolsRegistry'
 import { BLOG_POSTS } from '@/lib/blogPosts'
+import { SITE_URL } from '@/lib/seo'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://pdfandimage.com').replace(/\/$/, '')
+  const siteUrl = SITE_URL
   // Omit lastModified unless we have an actual content revision date.
   // A deploy or request does not mean every page's content has changed.
 

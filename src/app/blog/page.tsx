@@ -1,10 +1,9 @@
-import { withSocialMetadata } from '@/lib/seo'
+import { withSocialMetadata, SITE_URL } from '@/lib/seo'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { Clock } from 'lucide-react'
 import { BLOG_POSTS } from '@/lib/blogPosts'
 
-const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://pdfandimage.com').replace(/\/$/, '')
 
 export const metadata: Metadata = withSocialMetadata({
   title: 'Blog — PDF & Image Tips, Tutorials and Guides',

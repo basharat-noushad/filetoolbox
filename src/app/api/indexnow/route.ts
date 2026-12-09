@@ -2,9 +2,9 @@ import { timingSafeEqual } from 'crypto'
 import { NextRequest, NextResponse } from 'next/server'
 import { tools } from '@/lib/toolsRegistry'
 import { BLOG_POSTS } from '@/lib/blogPosts'
+import { SITE_URL } from '@/lib/seo'
 
 const KEY = 'vu3g3z19yfmyhkj26d19str8e3cvzz2s'
-const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://pdfandimage.com').replace(/\/$/, '')
 const HOST = new URL(SITE_URL).hostname
 
 const STATIC_PAGES = ['about', 'blog', 'contact', 'help', 'privacy', 'terms']

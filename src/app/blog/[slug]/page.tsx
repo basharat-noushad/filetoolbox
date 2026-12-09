@@ -3,8 +3,8 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { ArrowLeft, Clock, Calendar } from 'lucide-react'
 import { getBlogPostBySlug, getAllBlogSlugs, BLOG_POSTS } from '@/lib/blogPosts'
+import { SITE_URL } from '@/lib/seo'
 
-const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://pdfandimage.com').replace(/\/$/, '')
 
 export function generateStaticParams() {
   return getAllBlogSlugs().map(slug => ({ slug }))

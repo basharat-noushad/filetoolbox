@@ -19,8 +19,13 @@ const eslintConfig = [
       "build/**",
       "next-env.d.ts",
       "vendor/**",
-      "public/doc-convert/**",
+      "public/**/*.js",
+      "public/**/*.mjs",
     ],
+  },
+  {
+    files: ["**/*.cjs"],
+    rules: { "@typescript-eslint/no-require-imports": "off" },
   },
 ];
 

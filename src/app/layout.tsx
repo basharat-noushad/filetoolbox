@@ -5,6 +5,7 @@ import { Analytics } from '@vercel/analytics/next'
 import { Header } from '@/components/layout/Header'
 import { Footer } from '@/components/layout/Footer'
 import { Toaster } from '@/components/ui/sonner'
+import { SITE_URL } from '@/lib/seo'
 import './globals.css'
 
 const plusJakarta = localFont({
@@ -15,7 +16,6 @@ const plusJakarta = localFont({
   variable: '--font-plus-jakarta',
 })
 
-const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://pdfandimage.com').replace(/\/$/, '')
 const ORG_NAME  = 'PDF and Image'
 
 export const metadata: Metadata = {
