@@ -8,15 +8,15 @@ const tool = getToolBySlug('grayscale-image')!
 
 export async function generateMetadata(): Promise<Metadata> {
   return withSocialMetadata({
-    title: "Grayscale Image Online Free — B&W Converter",
+    title: "Black and White Image Converter — Grayscale Free",
     description: "Grayscale image online for free. Convert a color JPG, PNG or WebP to black and white in one click, keeping the same dimensions. No sign-up.",
     keywords: tool.keywords,
     openGraph: {
-      title: 'Grayscale Image Online Free — Black & White Photo Converter | PDF and Image',
+      title: 'Black and White Image Converter — Grayscale Free | PDF and Image',
       description: 'Convert color images to black and white online for free. Instant, no quality loss.',
     },
     twitter: {
-      title: 'Grayscale Image Online Free — Black & White Photo Converter | PDF and Image',
+      title: 'Black and White Image Converter — Grayscale Free | PDF and Image',
       description: 'Convert color images to black and white online for free. Instant, no quality loss.',
     },
     alternates: { canonical: `/${tool.slug}` },

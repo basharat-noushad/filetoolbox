@@ -35,14 +35,14 @@ const PDF_STEPS = (label: string) => [
   'Check the reported size, open the download to confirm small text is readable, then upload it.',
 ]
 
-export const SIZE_PAGES: SizePage[] = [
+const PAGES: SizePage[] = [
   {
     slug: 'resize-image-to-20kb',
     kind: 'image',
     targetKb: 20,
     label: '20 KB',
     title: 'Resize Image to 20KB Online Free (JPG, PNG)',
-    metaDescription: 'Reduce a photo or JPG to under 20 KB for online application forms. The 20 KB target is preselected. Free, runs in your browser, no sign-up.',
+    metaDescription: 'Resize or compress a photo to under 20 KB for online application forms. The 20 KB target is preselected. Free, runs in your browser.',
     h1: 'Resize Image to 20 KB',
     intro: 'Make a photo or scan smaller than 20 KB for an online form. The target is already set to 20 KB, so you only need to choose your image.',
     guideTitle: 'Getting a clear image under 20 KB',
@@ -152,9 +152,10 @@ export const SIZE_PAGES: SizePage[] = [
     faqs: [
       { q: 'How do I resize my signature to 20 KB?', a: 'Crop the signature, select it on this page and click Compress. The tool reduces quality and, if needed, dimensions until the file is under 20 KB.' },
       { q: 'What if my form needs the signature between 10 KB and 20 KB?', a: 'Check the final size after compressing. If it is below the minimum, set a target such as 18 KB and try again.' },
+      { q: 'Can I resize my photo and signature for the same form?', a: 'Yes. Compress the photo first with the size the form asks for, such as 50 KB, then come back here for the signature. Crop each one separately so neither has extra background.' },
       { q: 'Should I save my signature as JPG or PNG?', a: 'Use the format the form asks for. Most accept JPG. If the result must be PNG, keep in mind a PNG of a full photo is usually larger than the same image as JPG.' },
     ],
-    keywords: ['signature resize', 'resize signature to 20kb', 'signature resize online', 'reduce signature size'],
+    keywords: ['signature resize', 'signature resizer', 'resize signature to 20kb', 'photo and signature resize', 'signature resize online', 'reduce signature size'],
   },
   {
     slug: 'compress-pdf-to-100kb',
@@ -244,7 +245,124 @@ export const SIZE_PAGES: SizePage[] = [
     ],
     keywords: ['compress pdf to 1mb', 'reduce pdf size to 1mb', 'pdf compress 1mb', 'compress pdf under 1mb'],
   },
+  {
+    slug: 'compress-image-to-30kb',
+    kind: 'image',
+    targetKb: 30,
+    label: '30 KB',
+    title: 'Compress Image to 30KB Online Free',
+    metaDescription: 'Reduce a photo to under 30 KB for exam and job application forms. The 30 KB target is preselected. Free, runs in your browser, no sign-up.',
+    h1: 'Compress Image to 30 KB',
+    intro: 'Get a passport-style photo or a scan under 30 KB. The 30 KB target is already selected, so choose your image and compress.',
+    guideTitle: 'Getting a sharp photo under 30 KB',
+    guide: [
+      '30 KB leaves a little more room than 20 KB, so a cropped head-and-shoulders photo can often stay at its full size with only the JPEG quality lowered. Larger photos may still be scaled down, and the new dimensions are shown.',
+      'Use the crop tool to remove everything except what the form needs before compressing. Cropping is the easiest way to keep detail at a small file size.',
+      'If the form sets a range such as 10 KB to 30 KB, look at the reported size before uploading. A plain photo can come out well below 30 KB.',
+    ],
+    steps: IMAGE_STEPS('30 KB'),
+    faqs: [
+      { q: 'How do I compress a photo to 30 KB?', a: 'Select the photo on this page and click Compress. The 30 KB target is preset and the tool keeps the highest quality that fits.' },
+      { q: 'Can I compress to 25 KB or 35 KB instead?', a: 'Yes. Type any number of KB in the target field before you compress.' },
+      { q: 'Why did my image get smaller in pixels?', a: 'When lowering quality alone cannot reach 30 KB, the tool also reduces the width and height. Crop the photo first to avoid this.' },
+    ],
+    keywords: ['compress image to 30kb', 'resize image to 30kb', 'photo resize 30kb', 'compress image to 25kb', 'compress image to 40kb'],
+  },
+  {
+    slug: 'compress-image-to-500kb',
+    kind: 'image',
+    targetKb: 500,
+    label: '500 KB',
+    title: 'Compress Image to 500KB Online Free',
+    metaDescription: 'Compress a large phone or camera photo to under 500 KB without visible quality loss. Target preselected. Free browser tool for JPG, PNG, WebP.',
+    h1: 'Compress Image to 500 KB',
+    intro: 'Bring a multi-megabyte photo under 500 KB for an upload limit, a listing or an email, while keeping it sharp enough to view full screen.',
+    guideTitle: 'Why 500 KB rarely needs smaller dimensions',
+    guide: [
+      '500 KB is a generous limit. For most phone photos the tool reaches it by lowering JPEG quality slightly, so the width and height usually stay the same.',
+      'If you need the photo for print, keep the original as well. A compressed copy is best for screens and uploads.',
+      'For many photos at once, use the bulk image compressor, which can target 0.5 MB for every image in a batch.',
+    ],
+    steps: IMAGE_STEPS('500 KB'),
+    faqs: [
+      { q: 'How do I compress a photo to 500 KB?', a: 'Select it here and click Compress. The 500 KB target is preset.' },
+      { q: 'Will a 500 KB photo look worse?', a: 'Usually not on a phone or computer screen. Compare it with the original before deleting anything.' },
+    ],
+    keywords: ['compress image to 500kb', 'reduce image size to 500kb', 'compress jpg to 500kb', 'compress image to 300kb'],
+  },
+  {
+    slug: 'compress-pdf-to-50kb',
+    kind: 'pdf',
+    targetKb: 50,
+    label: '50 KB',
+    title: 'Compress PDF to 50KB Online Free',
+    metaDescription: 'Compress a one-page PDF to under 50 KB for strict upload limits. Target preselected. Tips for keeping text readable. Free, in your browser.',
+    h1: 'Compress PDF to 50 KB',
+    intro: 'Squeeze a one-page document such as a certificate or ID scan under 50 KB. The target is already set to 50 KB.',
+    guideTitle: 'Working within a 50 KB limit',
+    guide: [
+      '50 KB is very small for a PDF. It usually works for a single page, and rarely for multi-page scans. Upload only the page the form asks for.',
+      'If the page is a scan, it will almost certainly be converted to an image to fit. Read the smallest text in the result before you submit it.',
+      'If the form accepts JPG as well as PDF, an image of a single page compressed to 50 KB is often clearer than a PDF of the same size.',
+    ],
+    steps: PDF_STEPS('50 KB'),
+    faqs: [
+      { q: 'How do I compress a PDF to 50 KB?', a: 'Select a one-page PDF here and click Compress PDF. The 50 KB target is preset. For longer files, extract the page you need first.' },
+      { q: 'Why can I not get my PDF under 50 KB?', a: 'Multi-page or colour scans contain too much detail for 50 KB. Remove pages, or scan in grayscale if the form allows it.' },
+      { q: 'Can I compress a PDF to 20 KB?', a: 'Sometimes, for a simple single page. Enter 20 in the custom target and check that the text is still readable.' },
+    ],
+    keywords: ['compress pdf to 50kb', 'reduce pdf size to 50kb', 'compress pdf to 20kb', 'compress pdf to 80kb'],
+  },
+  {
+    slug: 'compress-pdf-to-300kb',
+    kind: 'pdf',
+    targetKb: 300,
+    label: '300 KB',
+    title: 'Compress PDF to 300KB Online Free',
+    metaDescription: 'Reduce a PDF to under 300 KB for certificates and application uploads. Target preselected; keeps text when lossless is enough. Free.',
+    h1: 'Compress PDF to 300 KB',
+    intro: 'Get certificates, mark sheets and application documents under 300 KB. The 300 KB target is already selected.',
+    guideTitle: 'Fitting documents into 300 KB',
+    guide: [
+      'Two or three scanned pages usually fit in 300 KB. The tool tries lossless optimisation first, which keeps text selectable when the file is mostly text.',
+      'If several certificates go in one upload, merge them first and compress the merged file once, rather than compressing each and merging afterwards.',
+      'Scans made with a phone app often include a coloured background. Cropping the page edges and using grayscale reduce the size a lot.',
+    ],
+    steps: PDF_STEPS('300 KB'),
+    faqs: [
+      { q: 'How do I compress a PDF to 300 KB?', a: 'Select the PDF here and click Compress PDF. The tool targets 300 KB and reports the final size in KB and bytes.' },
+      { q: 'Can I compress to 250 KB or 400 KB instead?', a: 'Yes. Type any value in the custom target field, for example 250 or 400.' },
+    ],
+    keywords: ['compress pdf to 300kb', 'reduce pdf size to 300kb', 'compress pdf to 250kb', 'compress pdf to 400kb'],
+  },
+  {
+    slug: 'compress-pdf-to-2mb',
+    kind: 'pdf',
+    targetKb: 2000,
+    label: '2 MB',
+    title: 'Compress PDF to 2MB Online Free',
+    metaDescription: 'Compress a large PDF to under 2 MB for email and portals. Target preselected, lossless first so text stays selectable. Free browser tool.',
+    h1: 'Compress PDF to 2 MB',
+    intro: 'Make a large report, presentation export or scan small enough for a 2 MB upload or email limit.',
+    guideTitle: 'Most PDFs fit in 2 MB without losing text',
+    guide: [
+      'Large PDFs are usually large because of photos or embedded fonts. Lossless optimisation often brings them under 2 MB with no visible change and with text, links and bookmarks kept.',
+      'The tool measures 2 MB as 2,000,000 bytes, which also fits portals that count 2 MB as 2,097,152 bytes.',
+      'If a very long scan will not fit, split it into parts or remove pages that are not needed.',
+    ],
+    steps: PDF_STEPS('2 MB'),
+    faqs: [
+      { q: 'How do I compress a PDF to 2 MB?', a: 'Select the PDF here and click Compress PDF. The 2 MB target is preset.' },
+      { q: 'Can I compress a 20 MB PDF to 2 MB?', a: 'Often, if most of the size comes from photos. Check the result message to see whether lossless compression was enough.' },
+      { q: 'What about 3 MB or 10 MB limits?', a: 'Use the full Compress PDF tool and type your limit in KB, for example 3000 for 3 MB.' },
+    ],
+    keywords: ['compress pdf to 2mb', 'reduce pdf size to 2mb', 'compress pdf to 3mb', 'compress pdf to 10mb'],
+  },
 ]
+
+// Sorted so size links read smallest to largest; the signature page stays after the image sizes.
+export const SIZE_PAGES = [...PAGES].sort((a, b) =>
+  a.kind.localeCompare(b.kind) || Number(a.slug === 'signature-resize') - Number(b.slug === 'signature-resize') || a.targetKb - b.targetKb)
 
 export function getSizePage(slug: string) {
   return SIZE_PAGES.find(p => p.slug === slug)
