@@ -4160,6 +4160,171 @@ export const BLOG_POSTS: BlogPost[] = [
         "a": "The code is drawn in your browser from the text you enter, and the page shows a preview and a scan check on your device. No account is needed. Avoid putting secrets in a link that you will print on a public sign."
       }
     ]
+  },
+  {
+    "slug": "how-to-convert-image-to-pdf",
+    "title": "How to Convert an Image to PDF: PNG, Screenshots and Mixed Photos in One File",
+    "metaTitle": "How to Convert Image to PDF: PNG, JPG, WebP, Mixed",
+    "metaDescription": "Learn how to convert an image to PDF free in your browser. Combine PNG, JPG, WebP and screenshots into one PDF, set the page order and fix common problems.",
+    "excerpt": "Turn a screenshot, a phone photo or a mixed stack of PNG, JPG and WebP files into one PDF. Covers page order, page size, HEIC photos and the mistakes that trip people up.",
+    "category": "PDF Guide",
+    "readTime": "8 min read",
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "relatedTool": "image-to-pdf",
+    "relatedTools": [
+      "heic-to-jpg",
+      "rotate-image",
+      "compress-pdf"
+    ],
+    "keywords": [
+      "how to convert image to pdf",
+      "convert image to pdf",
+      "png to pdf",
+      "screenshot to pdf",
+      "combine images into one pdf",
+      "multiple images to pdf"
+    ],
+    "sections": [
+      {
+        "paragraphs": [
+          "To convert an image to PDF, open the Image to PDF tool, add your file or files, put them in the order you want and click Convert. Each image becomes one page, and you download a single PDF. It works the same way on a phone, Windows or Mac because it runs in the browser, so there is nothing to install.",
+          "This guide goes beyond JPG. It covers PNG screenshots, WebP images saved from websites, and a mixed folder of different formats going into one document. It also explains how big the PDF pages will be, which catches many people out, and what to do with iPhone HEIC photos, which this tool does not accept directly."
+        ]
+      },
+      {
+        "heading": "When Do You Need to Convert an Image to PDF?",
+        "paragraphs": [
+          "A PDF is the format that most official systems expect. Images are easy to create, but many portals, email systems and print shops handle a single PDF better than a handful of loose pictures."
+        ],
+        "bullets": [
+          "Job, visa or bank forms that accept only one PDF upload, when your documents are photos or screenshots.",
+          "Proof of payment, such as a screenshot of a confirmation page or a banking app, that you need to attach to an expense claim.",
+          "Several photos of a paper contract that must arrive in page order as one attachment.",
+          "A PNG diagram, chart or design mockup that a client wants as a document they can open anywhere.",
+          "Images saved as WebP from a website, which some programs cannot open, but any PDF viewer can.",
+          "Receipts and notes you want to keep together in a single file rather than 30 separate photos."
+        ]
+      },
+      {
+        "heading": "How to Convert an Image to PDF Step by Step",
+        "steps": [
+          "Open the Image to PDF tool and drag your images into the upload area, or click to choose them. You can add up to 20 images in one go.",
+          "Check the file list. The first file in the list becomes page one. Drag a file by its handle, or use its Move up and Move down buttons, until the order is correct.",
+          "Click the Convert to PDF button. The PDF is built on your own device and nothing is sent to a server.",
+          "Download the result. The file is saved with the name images.pdf, so rename it to something meaningful such as \"rent-agreement.pdf\" straight away.",
+          "Open the PDF and flip through every page. Confirm the order, check that nothing is sideways and make sure the text is readable at full zoom before you send it."
+        ],
+        "tip": "Add your files in the order you need them. The list follows the order the files were selected, so choosing page 1 first saves a lot of dragging later."
+      },
+      {
+        "heading": "Which Image Formats Can You Turn Into a PDF?",
+        "paragraphs": [
+          "The tool accepts JPG, PNG, WebP, GIF, BMP and AVIF, and you can mix them freely in one batch. How each format is handled is different, and it explains most of the questions people have afterwards.",
+          "JPG and PNG files are placed into the PDF as they are, without being redrawn. WebP, GIF, BMP and AVIF files are first drawn by your browser and then placed in the PDF as PNG. That means your browser has to be able to open the file. If it cannot, the tool shows a message naming the file it could not read."
+        ],
+        "bullets": [
+          "JPG / JPEG: embedded directly. Best for photos and scanned pages.",
+          "PNG: embedded directly. Best for screenshots, text and diagrams, because edges stay crisp.",
+          "WebP, BMP, AVIF: redrawn by the browser and saved in the PDF as PNG.",
+          "GIF: only the first frame is used, because a PDF page is a still image. Animation is lost.",
+          "HEIC / HEIF from an iPhone: not accepted. Convert the photos to JPG first with the HEIC to JPG tool.",
+          "SVG and TIFF: not on the accepted list. Export them as PNG or JPG before you start."
+        ]
+      },
+      {
+        "heading": "How Large Will the PDF Pages Be?",
+        "paragraphs": [
+          "There is no A4 or Letter option. Each page is created to match the pixel dimensions of its image, so a 1200 by 1600 pixel image gives a page of 1200 by 1600 points. A point is 1/72 of an inch, so that page measures about 16.7 by 22.2 inches when displayed at 100 percent.",
+          "For viewing on screen this is fine, because PDF viewers zoom to fit the window. It matters when you print. Most printer dialogs have a Fit to page option, and if you turn it on, the page is scaled down to your paper size. If your images have different sizes, the pages in the PDF will also have different sizes, which is normal for a combined file but sometimes looks uneven when scrolling.",
+          "The image is never cropped or stretched, and it covers the whole page without margins. If you need a white border around a picture, or a fixed paper size, add that before converting using an image editor, or place the image on a canvas of the right proportions."
+        ],
+        "tip": "To get pages with consistent proportions, resize or crop all images to the same width and height first. Then every PDF page will have the same shape."
+      },
+      {
+        "heading": "Convert Screenshots and PNG Files to PDF",
+        "paragraphs": [
+          "Screenshots work well because PNG files are embedded as they are, so sharp text stays sharp. Take the screenshot at the highest scale your device offers, since the PDF cannot add detail that was not in the picture.",
+          "On a phone, a long scrolling screenshot is usually one very tall image. That is fine for the PDF, but it becomes a single tall page. If the recipient will print it, crop it into screen-sized pieces and add them as separate images instead.",
+          "For documents that include sensitive data, such as account numbers, crop or cover them in the screenshot before conversion. Once the picture is in a PDF, the image data is inside the file and cannot be considered hidden by anything you draw on top later."
+        ]
+      },
+      {
+        "heading": "Combine Multiple Images Into One PDF",
+        "paragraphs": [
+          "Mixed batches are where an image-to-PDF tool saves the most time. You can add a JPG photo of a signed page, a PNG screenshot of an email and a WebP picture saved from a website, and they all go into the same document. There is no need to convert each one and merge the results afterwards.",
+          "If you already have separate PDFs to join, the images step is not needed. Merge those with a PDF merger instead, and keep Image to PDF for pictures. Because the tool takes up to 20 images, a longer document needs two passes. Create two PDFs, then join them in order with the Merge PDF tool."
+        ]
+      },
+      {
+        "heading": "Common Mistakes and How to Fix Them",
+        "paragraphs": [
+          "Most problems come from the source files, not the converter. These are the ones that come up most."
+        ],
+        "bullets": [
+          "The page appears sideways: a phone photo can carry a rotation flag that some viewers ignore. Rotate the image with the Rotate Image tool, then convert again and check the first page.",
+          "An iPhone photo will not load: it is probably HEIC. Convert it to JPG first with the HEIC to JPG tool, then add the JPG.",
+          "The tool says your browser cannot decode a file: the browser could not open that WebP, AVIF or BMP. Try another browser, or re-save the picture as PNG or JPG and add it again.",
+          "The pages are in the wrong order: the list order decides the page order. Move files with the handle or arrows, then convert again, as the PDF is not reordered after it is created.",
+          "The PDF is far too big to email: a stack of full-size photos produces a large file. Run the finished PDF through Compress PDF, or shrink the images first with Compress Image.",
+          "The GIF is not moving: this is expected. Only the first frame goes into a PDF.",
+          "You added more than 20 images: the tool stops at 20. Split the images into two groups and join the two PDFs afterwards."
+        ]
+      },
+      {
+        "heading": "Tips for the Best Result",
+        "bullets": [
+          "Photograph paper in even light, with the camera square on to the page, so text is readable and corners are not stretched.",
+          "Crop away the table, your fingers and shadows before converting. The PDF will show whatever is in the image.",
+          "Name your source files page-01, page-02 and so on, so they are easy to recognise when you pick them.",
+          "Use PNG for screenshots and text, JPG for photographs. Avoid saving a screenshot as JPG first, because it adds blur around letters.",
+          "Check the file size against the limit of the site you are uploading to before you send it.",
+          "Keep the original images until the recipient confirms the PDF is accepted."
+        ],
+        "tip": "Zoom to 100 percent on the finished PDF and read a line of small text. If you cannot read it, the source images were too small, and a larger original is the only fix."
+      },
+      {
+        "heading": "Related Tasks and Tools",
+        "paragraphs": [
+          "If your pictures come from an iPhone, run them through the HEIC to JPG tool first, because HEIC files are not accepted by the Image to PDF tool. If a photo is sideways or upside down, the Rotate Image tool fixes it before you convert.",
+          "Once the PDF exists, the Compress PDF tool reduces its size for email or form uploads. If you only work with JPG files and want advice that is specific to them, see the separate guide on converting JPG to PDF, which includes combining scanned pages."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How do I convert an image to PDF for free?",
+        "a": "Open the Image to PDF tool, add your image, and click Convert to PDF. The PDF is built in your browser and downloads as images.pdf. You do not need an account or any software."
+      },
+      {
+        "q": "Can I convert a PNG or a screenshot to PDF?",
+        "a": "Yes. PNG files are placed in the PDF without being changed, so text and lines stay sharp. You can also mix PNG screenshots with JPG photos in the same document."
+      },
+      {
+        "q": "How do I put multiple images into one PDF?",
+        "a": "Add them all at once, up to 20 images. Arrange them in the list with the drag handle or the Move up and Move down buttons, then convert. Each image becomes one page in that order."
+      },
+      {
+        "q": "Does converting an image to PDF lower the quality?",
+        "a": "JPG and PNG files are embedded as they are, so they are not recompressed during conversion. WebP, GIF, BMP and AVIF are redrawn by the browser and saved as PNG at their original pixel size. The PDF can still be large because it holds the full image data."
+      },
+      {
+        "q": "Can I convert an iPhone HEIC photo to PDF?",
+        "a": "Not directly. HEIC is not on the list of accepted formats, so convert the photo to JPG with the HEIC to JPG tool first, then add the JPG to Image to PDF."
+      },
+      {
+        "q": "What page size does the PDF use?",
+        "a": "Each page matches the pixel size of its image, so there is no fixed A4 or Letter size. When you print, use the Fit to page option in your printer settings to scale it to paper."
+      },
+      {
+        "q": "Why is my image upside down or sideways in the PDF?",
+        "a": "The photo probably has a rotation flag that some viewers do not apply. Rotate the image with the Rotate Image tool and convert it again. Always check the first page of the PDF before sending."
+      },
+      {
+        "q": "Are my images uploaded when I make the PDF?",
+        "a": "The PDF is built in your browser on your own device, so the images are not sent to a server for conversion. Large batches may be slow on an older phone for that reason."
+      }
+    ]
   }
 ]
 
