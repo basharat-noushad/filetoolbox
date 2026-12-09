@@ -3691,7 +3691,162 @@ export const BLOG_POSTS: BlogPost[] = [
       }
     ]
   }
+,
 
+  // ── 2026-12-09: how-to-convert-jpg-to-pdf-under-200kb ──
+  {
+    "slug": "how-to-convert-jpg-to-pdf-under-200kb",
+    "title": "How to Convert JPG to PDF Under 200KB (or 100KB) for Online Forms",
+    "metaTitle": "Convert JPG to PDF Under 200KB or 100KB (Free Guide)",
+    "metaDescription": "Get a JPG-to-PDF file under 200 KB or 100 KB for a form upload. Shrink the photo first, convert it, then check the size. Runs in your browser.",
+    "excerpt": "Application portals often cap uploads at 200 KB or 100 KB. Here is how to turn a JPG into a PDF that fits, why the order of the steps matters, and what to do when it will not shrink enough.",
+    "category": "PDF Guide",
+    "readTime": "8 min read",
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "relatedTool": "jpg-to-pdf",
+    "relatedTools": [
+      "compress-pdf",
+      "compress-image",
+      "merge-pdf"
+    ],
+    "keywords": [
+      "jpg to pdf under 200kb",
+      "convert jpg to pdf under 200kb",
+      "jpg to pdf under 100kb",
+      "jpg to pdf 200kb",
+      "reduce jpg to pdf size for upload",
+      "photo to pdf for online form"
+    ],
+    "sections": [
+      {
+        "paragraphs": [
+          "To get a JPG into a PDF under 200 KB, shrink the photo first and convert it second. The JPG to PDF tool embeds a JPEG into the PDF as it is, so the PDF ends up about as large as the photo you put in. If the photo is 3 MB, the PDF will be around 3 MB, and a PDF built from a 150 KB photo will fit a 200 KB limit.",
+          "This guide covers two routes that both work on pdfandimage.com, how to split a size budget across several pages, how to check the final size before you upload, and what to do when the file will not get small enough. The same method works for a 100 KB limit, only with a smaller budget."
+        ]
+      },
+      {
+        "heading": "Why Forms Ask for a PDF Under 200 KB or 100 KB",
+        "paragraphs": [
+          "Many government, exam, scholarship, job and university portals cap uploads at a few hundred kilobytes, and the cap is usually written as \"PDF, maximum 200 KB\" or \"between 20 KB and 100 KB\". Portals store millions of files, so a straight-from-camera photo is rejected outright.",
+          "The usual trigger is a document that only exists on paper: an ID card, a marksheet, a signed declaration, a certificate or a utility bill. You photograph it, and the portal wants a PDF. The photo is typically 2 to 8 MB, which is 10 to 40 times over the limit, so the conversion alone does not solve the problem."
+        ]
+      },
+      {
+        "heading": "How to Convert JPG to PDF Under 200 KB (Step by Step)",
+        "paragraphs": [
+          "This is the most predictable route because you control the size of the image before it goes into the PDF."
+        ],
+        "steps": [
+          "Open the Compress Image tool, select your JPG, choose the target size mode and enter the budget in KB. For a one-page PDF with a 200 KB limit, 150 KB is a safe target because the PDF adds a little structure of its own. If the photo is already smaller than the target, the tool leaves it unchanged and tells you.",
+          "Click compress, then check the reported size and the dimensions line. If the tool had to reduce the pixel dimensions, it shows the new width and height. Download the compressed JPG.",
+          "Open the JPG to PDF tool and add the compressed JPG. If you have several pages, add them all (up to 20 images) and drag them into the order the form expects.",
+          "Click \"Convert to PDF\" and download the file. It is named images.pdf, so rename it to something the portal will accept, such as your name and the document type.",
+          "Check the file size in your file manager before uploading. Use decimal units if you can: 200 KB is 200,000 bytes, and a file of 195 KB on your phone may be shown as slightly different on another system. Aim at least 10 percent under the limit.",
+          "Open the PDF and zoom in on the smallest text, the signature and any stamps to confirm they are still readable. Upload only after this check."
+        ],
+        "tip": "Keep your original photos. If the portal rejects the PDF, you can always redo the work from the full-quality image, while a heavily compressed copy cannot be restored."
+      },
+      {
+        "heading": "The Other Route: Convert First, Then Compress the PDF",
+        "paragraphs": [
+          "If you already have a PDF made from JPGs, or you would rather not touch each photo, convert first and then run the PDF through Compress PDF with a target size of 200 KB or 100 KB. The tool tries a lossless pass first, which keeps the PDF structure and does not change the images. For a PDF made of photos, that rarely gets under 200 KB on its own.",
+          "When the lossless pass is not enough, the tool re-renders each page as a JPEG image and rebuilds the PDF, adjusting resolution and quality over up to six passes until it fits or runs out of room. It reports whether it reached your target and shows the exact size. Because your PDF is already made of pictures, nothing visible is lost that was not already an image. The cost is that fine print can soften more than if you had compressed the original photo directly.",
+          "Use this route when you need a quick answer for a single page. Use the first route when you have several pages, when each page has a different importance, or when the result must stay legible."
+        ]
+      },
+      {
+        "heading": "How to Split a 200 KB Budget Across Several Pages",
+        "paragraphs": [
+          "A PDF built from several JPGs is roughly the sum of those JPGs plus a small amount of PDF overhead. That means the limit applies to the total, and every page takes a share of it.",
+          "Divide the limit by the number of pages and leave headroom. For a 200 KB limit and a two-page document, a target of about 90 KB per image gives roughly 180 KB in total. For a 100 KB limit and the same two pages, about 45 KB each is a sensible starting point. Compress each page to its own target, then convert them together.",
+          "If one page is mostly white paper and another is a dense photo ID, they do not need equal shares. Give the denser page more of the budget, check the result, and rebalance if the total is over. Compress Image reports the size it reached, so you can add the numbers before you convert."
+        ],
+        "bullets": [
+          "1 page at 200 KB: aim for an image of about 150 to 180 KB.",
+          "2 pages at 200 KB: aim for about 80 to 90 KB per image.",
+          "3 pages at 200 KB: aim for about 55 to 60 KB per image, and consider whether all three pages are needed.",
+          "1 page at 100 KB: aim for about 70 to 90 KB.",
+          "2 pages at 100 KB: aim for about 40 to 45 KB per image."
+        ]
+      },
+      {
+        "heading": "What the Tools Do: Formats, Limits and Sizes",
+        "paragraphs": [
+          "These details come from how the tools on this site actually behave, so you can plan around them."
+        ],
+        "bullets": [
+          "JPG to PDF accepts JPG and PNG files, up to 20 images per run and up to 50 MB per file. Each image becomes one page, in the order shown in the list.",
+          "A JPG is placed into the PDF without being recompressed, so converting does not make it smaller. A PNG is embedded in a different way and a PNG photograph is usually much larger than the same photo as a JPG, so convert photos to JPG first if size matters.",
+          "The PDF page takes the pixel dimensions of the image. A 4000 by 3000 pixel photo becomes a very large page that your viewer scales down, so reducing the pixel dimensions also reduces the file size.",
+          "Compress Image offers target sizes such as 20, 50, 100 and 200 KB and a custom value of at least 1 KB. If it cannot reach the target, it tells you the smallest size it managed.",
+          "Compress PDF accepts one PDF up to 50 MB and a custom target of at least 20 KB. Presets include 100 KB, 200 KB, 500 KB, 1 MB and 2 MB.",
+          "If Compress PDF has to turn pages into images, text in the output is no longer selectable and links and form fields are removed. For a PDF that came from photos, this changes nothing you could use."
+        ]
+      },
+      {
+        "heading": "Common Problems and How to Fix Them",
+        "bullets": [
+          "The PDF is still over the limit: the budget was too generous. Recompress the JPG to a lower target, or run the PDF through Compress PDF with the same limit. Check the size again before uploading.",
+          "The text is blurry after compression: the target is too aggressive for a photographed page. Raise the limit slightly if the form allows, or re-photograph the page closer, in even light, so the text fills more of the frame and survives compression.",
+          "The tool says it could not reach the target: the document has too much detail for that size. Remove pages the form does not need, crop away empty margins before compressing, or use a larger target if there is any flexibility.",
+          "The PDF is smaller than the portal minimum: some forms require 20 KB or more. Compress to a higher target, such as 40 KB, and convert again.",
+          "A page is sideways or upside down: rotate the photo with the Rotate Image tool before converting, or fix the PDF afterwards with Rotate PDF.",
+          "A PNG screenshot makes the PDF huge: convert it to JPG first with PNG to JPG, then compress it."
+        ]
+      },
+      {
+        "heading": "Tips for the Smallest Readable PDF",
+        "bullets": [
+          "Start with a good photo. A sharp, evenly lit, straight-on shot compresses far better than a dark, tilted one, because noise and shadow use up bytes without adding information.",
+          "Crop out the table, fingers and background before compressing. Every pixel of desk you remove is a pixel that does not take part of the budget.",
+          "Use grayscale for black-and-white documents if the form allows it. The Grayscale Image tool removes colour before you compress, and a document with no colour usually needs fewer bytes to look clean."
+        ],
+        "tip": "If a form asks for 100 KB and your document is three dense pages, check whether it accepts a single combined page or separate uploads per document. Splitting the upload is often easier than squeezing everything under one tiny limit."
+      },
+      {
+        "heading": "Related Tasks and Tools",
+        "paragraphs": [
+          "If you already have a PDF and only need it smaller, go straight to Compress PDF and pick 100 KB or 200 KB as the target. If you need to shrink a photo for an upload that wants an image rather than a PDF, Compress Image covers 20, 50, 100 and 200 KB targets.",
+          "If you have several PDFs that must go in as one file, join them with Merge PDF first, then compress the merged file once so the budget applies to the final document. And if a portal wants an image and you have a PDF, the reverse is PDF to JPG, which extracts each page as its own picture."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How do I convert a JPG to a PDF under 200 KB?",
+        "a": "Compress the JPG to roughly 150 KB with Compress Image, then convert it with JPG to PDF and check the size of the result. The converter does not recompress the JPG, so the PDF will be close to the size of the image you put in. If it is still over, run the PDF through Compress PDF with a 200 KB target."
+      },
+      {
+        "q": "Does converting JPG to PDF make the file smaller?",
+        "a": "No. The JPG is embedded as it is, so the PDF is about the same size as the image, plus a little overhead. Any size reduction has to come from compressing the image before converting or compressing the PDF afterwards."
+      },
+      {
+        "q": "Can I get a multi-page PDF under 100 KB?",
+        "a": "Sometimes. The pages share the budget, so two pages leave about 45 KB each, which works for a clean black-and-white scan but not for a dense colour photo. Crop, convert to grayscale and compress each page, and test the readability of the smallest text."
+      },
+      {
+        "q": "Will my text still be readable at 100 KB?",
+        "a": "For a single well-lit page, usually yes, but there is no guarantee. Open the final PDF, zoom in on the smallest print and the signature, and compare it with the original. If it is not readable, increase the limit or retake the photo closer to the page."
+      },
+      {
+        "q": "Is my document uploaded when I convert or compress it here?",
+        "a": "No. The JPG to PDF, Compress Image and Compress PDF tools run in your browser, so the file is processed on your own device. That is useful when the document is an ID card or a certificate."
+      },
+      {
+        "q": "Why does the form say my PDF is too large when my computer shows less than 200 KB?",
+        "a": "Different systems count a kilobyte as 1,000 or 1,024 bytes, so the displayed size can vary slightly. Aim at least 10 percent under the limit, and for the tools on this site the target is treated as 1,000 bytes per KB, which is the stricter reading."
+      },
+      {
+        "q": "Should I use JPG or PNG as the source image?",
+        "a": "Use JPG for photographs and scans. A PNG of a photo is usually several times larger, which uses up the budget quickly. If you only have a PNG, convert it to JPG first."
+      },
+      {
+        "q": "What if the tool cannot reach 100 KB or 200 KB?",
+        "a": "It reports the smallest size it could produce. Remove pages you do not need, crop empty margins, convert to grayscale, or ask whether the portal accepts a slightly larger file. Retaking the photo in better light also helps more than extra compression does."
+      }
+    ]
+  }
 ]
 
 export const getBlogPostBySlug = (slug: string): BlogPost | undefined =>
