@@ -14,11 +14,12 @@ const chip = (active: boolean) =>
     active ? 'border-brand-600 bg-brand-50 text-brand-700' : 'border-gray-300 text-gray-700 hover:border-brand-400'
   }`
 
-export function CompressPdfClient() {
+export function CompressPdfClient({ initialTargetKb }: { initialTargetKb?: number } = {}) {
+  const isPreset = initialTargetKb !== undefined && PRESETS.includes(initialTargetKb)
   const [file, setFile] = useState<File | null>(null)
-  const [mode, setMode] = useState<Mode>('lossless')
-  const [targetKb, setTargetKb] = useState(500)
-  const [custom, setCustom] = useState('')
+  const [mode, setMode] = useState<Mode>(initialTargetKb ? 'target' : 'lossless')
+  const [targetKb, setTargetKb] = useState(isPreset ? initialTargetKb : 500)
+  const [custom, setCustom] = useState(initialTargetKb && !isPreset ? String(initialTargetKb) : '')
   const [result, setResult] = useState<{ blob: Blob; label: string } | null>(null)
   const [processing, setProcessing] = useState(false)
   const [status, setStatus] = useState('')

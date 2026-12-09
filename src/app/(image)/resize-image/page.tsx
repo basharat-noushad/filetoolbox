@@ -3,6 +3,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { getToolBySlug } from '@/lib/toolsRegistry'
 import { ToolLayout } from '@/components/tools/ToolLayout'
+import { SizeShortcuts } from '@/components/tools/SizeShortcuts'
 import { ResizeImageClient } from './ResizeImageClient'
 
 const tool = getToolBySlug('resize-image')!
@@ -46,6 +47,7 @@ export default function ResizeImagePage() {
         Use this tool when a form specifies width or height. If it only gives a file-size limit, <Link className="underline" href="/compress-image">compress your image to a KB limit</Link> instead.
       </p>
       <ResizeImageClient />
+      <SizeShortcuts kind="image" />
     </ToolLayout>
   )
 }

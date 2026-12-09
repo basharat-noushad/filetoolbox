@@ -17,11 +17,11 @@ const QUICK_PRESETS = PRESETS.slice(0, 4)
 const EXT: Record<string, string> = { 'image/jpeg': 'jpg', 'image/webp': 'webp', 'image/png': 'png' }
 const kb = (n: number) => `${(n / 1000).toFixed(1)} KB`
 
-export function CompressImageClient() {
+export function CompressImageClient({ initialTargetKb }: { initialTargetKb?: number } = {}) {
   const [file, setFile] = useState<File | null>(null)
-  const [mode, setMode] = useState<Mode>('quality')
+  const [mode, setMode] = useState<Mode>(initialTargetKb ? 'target' : 'quality')
   const [quality, setQuality] = useState(80)
-  const [targetKb, setTargetKb] = useState('100')
+  const [targetKb, setTargetKb] = useState(String(initialTargetKb ?? 100))
   const [pngFormat, setPngFormat] = useState<TargetMime>('image/jpeg')
   const [outcome, setOutcome] = useState<Outcome | null>(null)
   const [processing, setProcessing] = useState(false)

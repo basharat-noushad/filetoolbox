@@ -9,6 +9,7 @@ import {
   type FitMode, type IconOpts, type Shape,
 } from '@/lib/tools/image/favicon'
 import { detectBackground, type RGB } from '@/lib/tools/image/transparentBg'
+import Link from 'next/link'
 
 const CHECKER = {
   backgroundColor: '#fff',
@@ -164,7 +165,7 @@ export function FaviconGeneratorClient() {
               <span><span className="block font-medium text-gray-900">Remove plain background</span><span className="block text-xs text-gray-500">Best for logos on white or a solid colour.</span></span>
             </label>
           </div>
-          <p className="text-xs text-gray-500">Photo with a complex background? Use <a href="/remove-background" className="underline text-brand-700">Remove Background</a> first, then upload the PNG here.</p>
+          <p className="text-xs text-gray-500">Photo with a complex background? Use <Link href="/remove-background" className="underline text-brand-700">Remove Background</Link> first, then upload the PNG here.</p>
 
           {remove && (
             <div className="space-y-4 pt-1">
