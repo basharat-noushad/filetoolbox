@@ -4325,6 +4325,156 @@ export const BLOG_POSTS: BlogPost[] = [
         "a": "The PDF is built in your browser on your own device, so the images are not sent to a server for conversion. Large batches may be slow on an older phone for that reason."
       }
     ]
+  },
+  {
+    "slug": "how-to-make-an-image-black-and-white",
+    "title": "How to Make an Image Black and White (Grayscale) Online",
+    "metaTitle": "How to Make an Image Black and White Online (Grayscale)",
+    "metaDescription": "Learn how to make an image black and white in your browser: steps, supported formats, file limits, and fixes for flat, dark or black-background results.",
+    "excerpt": "Turn a colour photo into a black and white image in a few clicks, and learn what happens to format, size and transparency along the way.",
+    "category": "Image Guide",
+    "readTime": "7 min read",
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "relatedTool": "grayscale-image",
+    "relatedTools": [
+      "image-brightness",
+      "compress-image",
+      "png-to-jpg"
+    ],
+    "keywords": [
+      "how to make an image black and white",
+      "convert image to black and white",
+      "black and white image converter",
+      "make photo grayscale",
+      "turn picture black and white"
+    ],
+    "sections": [
+      {
+        "paragraphs": [
+          "To make an image black and white, open the Grayscale Image tool, add your JPG, PNG or WebP file, click Convert to Grayscale and download the result. The conversion runs in your browser, so you do not need an account or any software.",
+          "This guide covers when a grayscale copy is useful, the exact steps, what the tool does to your file format and size, and how to fix the most common problems, such as a flat-looking result or a black background where transparency used to be."
+        ]
+      },
+      {
+        "heading": "When Do You Need a Black and White Image?",
+        "paragraphs": [
+          "Removing colour is a practical step more often than an artistic one. A grayscale copy is smaller to print in many workflows, easier to read as a document, and it hides distracting colour casts.",
+          "These are the situations where people usually reach for it:"
+        ],
+        "bullets": [
+          "Printing on a black and white printer. Converting first lets you preview how the picture will really look, instead of leaving the printer driver to decide how reds and blues turn into grey.",
+          "Scanned or photographed documents. A photo of a form or receipt has a yellow or blue cast from the room lighting. Removing colour makes the text look cleaner and often compresses better.",
+          "Forms and portals that ask for a black and white scan. Some offices state that an upload should be monochrome or grayscale.",
+          "Design and presentations. A grayscale version of a logo or product shot shows whether it still works without colour, which matters for fax, photocopies and accessibility.",
+          "Artistic photos. Portraits, street shots and landscapes with strong shapes and shadows often look better when colour does not compete with them."
+        ],
+        "tip": "If a form says 'black and white', check whether it means grayscale (shades of grey) or pure black and white (only two tones). This tool produces grayscale, which keeps all the grey shades."
+      },
+      {
+        "heading": "How to Convert an Image to Black and White: Step by Step",
+        "paragraphs": [
+          "The Grayscale Image tool on pdfandimage.com works with one image at a time. Follow these steps:"
+        ],
+        "steps": [
+          "Open the Grayscale Image tool and drag your photo into the drop area, or click it to choose a file. Accepted formats are JPG, PNG and WebP, up to 50 MB.",
+          "Check the file name that appears. If you picked the wrong image, drop a different one to replace it.",
+          "Click Convert to Grayscale. The button changes to Converting while the image is processed on your device.",
+          "When the success message appears, click the Download button to save the black and white copy.",
+          "Open the saved file and look at it at full size before you use it. If it looks flat, adjust the contrast as described below."
+        ],
+        "tip": "Your original is never changed. The tool saves a new file with _grayscale added to the name, so you can always go back to the colour version."
+      },
+      {
+        "heading": "What the Tool Does to Your File: Formats, Size and Limits",
+        "paragraphs": [
+          "Knowing what happens to the file helps you avoid surprises, especially when the result has to meet an upload rule."
+        ],
+        "bullets": [
+          "Supported inputs: JPG, JPEG, PNG and WebP.",
+          "Maximum file size: 50 MB per image. Larger files are rejected with a message showing the limit.",
+          "One image per run. To convert several pictures, repeat the steps for each one.",
+          "Output format: a PNG input is saved as PNG data. JPG and WebP inputs are saved as JPEG at quality 0.92, which is high quality but not lossless.",
+          "Dimensions: the width and height in pixels stay the same as the original.",
+          "Colour removal: the image is drawn onto a canvas with a 100 percent grayscale filter, which converts each pixel to a shade of grey based on its brightness.",
+          "Metadata: the output is redrawn, so camera details and location data from the original file are not carried over.",
+          "Processing location: the conversion happens in your browser using the canvas, so the image is not sent to a server to be converted."
+        ]
+      },
+      {
+        "heading": "Common Problems and How to Fix Them",
+        "paragraphs": [
+          "Most problems come from the format rules above or from the nature of the photo itself."
+        ],
+        "bullets": [
+          "The picture looks flat or muddy. Colour often carries contrast: a red flower against green leaves has strong colour contrast but nearly the same brightness once converted. Run the grayscale copy through the Adjust Brightness & Contrast tool and raise contrast a little.",
+          "Transparent areas turned black. JPEG cannot store transparency, so a WebP with a see-through background is saved as JPEG and the empty areas are filled with black. Use a PNG source if you need to keep a transparent background, since PNG input stays PNG.",
+          "The download name ends in .jpg but I uploaded a PNG. The file name is built with a .jpg ending for every input, even though PNG input keeps PNG data. Rename it to .png if you need the extension to match, or convert it with the PNG to JPG tool if you want a real JPG.",
+          "The result still has some colour. The conversion relies on a browser feature that a few older browsers do not support. Try a current version of Chrome, Edge, Firefox or Safari.",
+          "The file got larger. A PNG photo converted to grayscale stays a PNG, and PNG photos can be big. Run the result through the Compress Image tool, or save a JPG version of the photo first.",
+          "The file is rejected as too large. Reduce it below 50 MB with the Compress Image tool, then convert it.",
+          "The image looks rotated compared with the original. Rotate it with the Rotate Image tool and check the preview before you send it."
+        ],
+        "tip": "If a scan is mostly text, convert it to grayscale and then compress it. Documents without colour usually need fewer bytes to look clean."
+      },
+      {
+        "heading": "Tips for Better Black and White Results",
+        "paragraphs": [
+          "A good black and white image is more than a colour image with the saturation removed. These habits make a visible difference:"
+        ],
+        "bullets": [
+          "Start with the best source. Grayscale cannot add detail, so a sharp, well exposed original gives the best result.",
+          "Look for contrast in shapes and light, not colour. Strong shadows, texture and clear edges survive the conversion well.",
+          "Convert first, adjust second. After removing colour, raise contrast or lift the brightness slightly, because the eye reads grey tones differently from colour.",
+          "Compare before you commit. Open the colour original and the grayscale copy side by side and make sure faces, text and small details are still easy to read.",
+          "Keep both versions. Store the original colour file in case you need it later, and name the grayscale copy clearly.",
+          "Check the size limit of where you are uploading. If the grayscale file is over the limit, compress it afterwards rather than shrinking the image before conversion.",
+          "For documents, make sure text is still legible at 100 percent zoom. If it is not, the problem was the source photo, and retaking it in better light is the fix.",
+          "Use JPG output when you plan to share the image, since JPEG files are widely accepted by email, forms and social media."
+        ]
+      },
+      {
+        "heading": "Related Tasks and Tools",
+        "paragraphs": [
+          "After converting, the Adjust Brightness & Contrast tool is the most useful follow-up, because it lets you rebuild the punch that disappears with colour. The Compress Image tool reduces the file size for email or upload forms, and it is especially useful when a PNG result is larger than you expected.",
+          "If you need the grayscale picture as a JPG for a form that insists on it, the PNG to JPG tool converts it. If the end goal is a document, you can put the finished black and white pages into a single file with the Image to PDF tool."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How do I make a picture black and white for free?",
+        "a": "Open the Grayscale Image tool, add your JPG, PNG or WebP image and click Convert to Grayscale. Then download the new file. It runs in your browser and does not need an account."
+      },
+      {
+        "q": "Is grayscale the same as black and white?",
+        "a": "In everyday use, yes, but strictly they differ. Grayscale keeps many shades of grey from white to black, while pure black and white has only two tones. This tool produces grayscale, which looks like a classic black and white photo."
+      },
+      {
+        "q": "Can I convert several images to black and white at once?",
+        "a": "Not in one run. The tool takes one image at a time, so you convert each file separately. Each run is quick, and every copy is saved with _grayscale in the name."
+      },
+      {
+        "q": "Does converting to black and white reduce the quality?",
+        "a": "Pixel dimensions stay the same. JPG and WebP inputs are saved as JPEG at 0.92 quality, which is a small loss that is hard to notice, while PNG input stays PNG. Keep your original in case you need the colour version."
+      },
+      {
+        "q": "Why did the transparent background turn black?",
+        "a": "JPEG has no transparency, so transparent areas in a WebP file are filled with black when it is saved as JPEG. Use a PNG source if you need to keep transparency, because PNG input is saved as PNG."
+      },
+      {
+        "q": "Will the grayscale file be smaller than the colour original?",
+        "a": "Not always. A grayscale JPEG often ends up a little smaller, but a PNG stays PNG and can be as large as before. If size matters, run the result through the Compress Image tool."
+      },
+      {
+        "q": "Is my photo uploaded when I convert it?",
+        "a": "No. The conversion happens in your browser, on your own device, so the image is not sent to a server to be converted. Very large photos may take a moment on an older phone for that reason."
+      },
+      {
+        "q": "How can I make a black and white image look less flat?",
+        "a": "Increase the contrast after converting. The Adjust Brightness & Contrast tool lets you raise contrast and lighten or darken the picture. Small steps work best, so check the preview after each change."
+      }
+    ]
   }
 ]
 
