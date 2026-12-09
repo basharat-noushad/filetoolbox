@@ -350,8 +350,10 @@
       "workingTitle": "How to Scan a QR Code on Your Phone (iPhone and Android)",
       "relatedTool": "qr-code-scanner",
       "category": "Image Tips",
-      "status": "pending",
-      "note": "Semrush 2026-12-09: 8,100/mo US KD29; also 'how to scan a qr code on iphone' 5,400 KD26. Include scanning a QR code from a screenshot/image with the tool."
+      "status": "published",
+      "note": "Semrush 2026-12-09: 8,100/mo US KD29; also 'how to scan a qr code on iphone' 5,400 KD26. Include scanning a QR code from a screenshot/image with the tool.",
+      "publishedSlug": "how-to-scan-a-qr-code-on-your-phone",
+      "publishedDate": "2026-12-09"
     },
     {
       "keyword": "how to create a qr code for a link",
