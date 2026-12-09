@@ -4003,6 +4003,163 @@ export const BLOG_POSTS: BlogPost[] = [
         "a": "Yes. The scanner reads a Wi-Fi code and lists the network name, security type, password and hidden setting. That is handy for recovering a password that you only have as a code."
       }
     ]
+  },
+  {
+    "slug": "how-to-create-a-qr-code-for-a-link",
+    "title": "How to Create a QR Code for a Link (Free, No Expiry)",
+    "metaTitle": "How to Create a QR Code for a Link (Free, No Expiry)",
+    "metaDescription": "Create a QR code for any link in under a minute: paste the URL, test the scan, then download PNG, SVG or PDF. Static codes never expire.",
+    "excerpt": "Turn any web address into a QR code that anyone can scan. Here is how to make one, which file to download, how to track visits and what to fix when it will not scan.",
+    "category": "Image Guide",
+    "readTime": "8 min read",
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "relatedTool": "qr-code-generator",
+    "relatedTools": [
+      "qr-code-scanner",
+      "add-text-to-image",
+      "crop-image"
+    ],
+    "keywords": [
+      "how to create a qr code for a link",
+      "how do you create a qr code",
+      "make a qr code for a url",
+      "qr code for a website link",
+      "qr code that never expires",
+      "qr code for a link with logo",
+      "download qr code as svg"
+    ],
+    "sections": [
+      {
+        "paragraphs": [
+          "To create a QR code for a link, open the QR Code Generator, keep the URL type selected, paste your web address, check the \"Scans OK\" message and download the image as PNG, SVG or PDF. The whole process takes under a minute and needs no account.",
+          "The code you get is a static code: the link is written directly into the pattern. That means it never expires and nothing is tracked, but it also means the destination cannot be changed later. This guide covers when that matters, how to build the code, which file to choose and how to fix a code that will not scan."
+        ]
+      },
+      {
+        "heading": "When You Need a QR Code for a Link",
+        "paragraphs": [
+          "A QR code is a bridge between paper (or a screen) and a web page. Typing a long address on a phone is slow and error-prone, while pointing a camera takes a second. That is useful whenever people see the link somewhere they cannot click it.",
+          "Typical situations include:"
+        ],
+        "bullets": [
+          "Printed flyers, posters, menus and business cards that point to a website, booking page or portfolio.",
+          "Product packaging or manuals that link to instructions, a warranty form or a video.",
+          "Slides and presentations, so the audience can open your resources from the room.",
+          "Event signs, shop windows and name badges that point to a schedule, a review page or a social profile.",
+          "Documents and PDFs that will be printed, where a clickable link would be lost."
+        ],
+        "tip": "If the link is long, shorten it or use a clean page address first. A shorter address produces a simpler code with larger squares, which scans more reliably at small print sizes."
+      },
+      {
+        "heading": "How to Create a QR Code for a Link Step by Step",
+        "paragraphs": [
+          "These steps use the QR Code Generator. It runs in your browser, so the address you type is used to draw the code on your device."
+        ],
+        "steps": [
+          "Open the QR Code Generator and make sure the URL type is selected under Basics.",
+          "Paste or type your web address into the Website address field. If you leave out https://, the tool adds it for you. It only accepts http and https links.",
+          "Optional: fill in utm_source, utm_medium and utm_campaign if you use analytics. They are appended to the link as parameters, so you can see in your analytics which printed piece brought the visit.",
+          "Check the preview. A green \"Scans OK\" message means the generated image was decoded back to your exact link. An amber warning means you should raise contrast or error correction, shorten the link or shrink any logo.",
+          "Choose your design if you want one (colours, dot style, logo, frame text such as \"Scan me\"), then set the image width.",
+          "Click PNG, JPG, SVG or PDF to download. Finally, scan the downloaded file with a phone before you print or publish it."
+        ]
+      },
+      {
+        "heading": "QR Code Settings and File Formats Explained",
+        "paragraphs": [
+          "The generator offers a handful of settings that affect whether your code scans and how it looks in print. These are the ones that matter for a link code."
+        ],
+        "bullets": [
+          "PNG: the default for screens, slides and websites. Image width goes from 128 to 4000 px.",
+          "JPG: for places that only accept JPG. It has a white background and no transparency.",
+          "SVG: a vector file that stays sharp at any size. Best for signs, banners and anything a designer will place in a layout.",
+          "PDF: a print-ready page at 300 DPI, sized to the width you enter in cm or inches. It is a raster image inside a PDF page, so it is not vector.",
+          "Error correction: L, M, Q or H. The default is M. With a logo it is forced to High (30%) so the code still reads with the centre covered.",
+          "Quiet zone (margin): 0 to 8 modules, default 4. This is the blank border scanners need to find the code. Keep it at 4 for print.",
+          "Frame: none, a label bar above or below, or an outline with text of up to 30 characters.",
+          "Transparent background: available for PNG and SVG when you place the code on a coloured surface. Keep strong contrast against that surface."
+        ],
+        "tip": "Use SVG or a large PNG for anything bigger than a business card. Enlarging a small PNG later blurs the edges and makes scanning less reliable."
+      },
+      {
+        "heading": "Static vs Dynamic QR Codes: Will the Link Expire?",
+        "paragraphs": [
+          "A static code stores the web address itself. As long as the page at that address exists, the code works, and no company sits in the middle that can switch it off. That is why a static code has no expiry date and no subscription.",
+          "A dynamic code stores a short redirect address owned by the provider, which then forwards to your page. It lets you change the destination and see scan counts, but it stops working if the subscription ends. The generator on this site makes static codes only, so there is no scan count and no editing.",
+          "This is the main decision before you print. If the page address might change, either keep the address stable (a page you control that you can redirect on your own site) or accept that you will need to reprint. For tracking, use the UTM fields and read the results in your own analytics tool."
+        ]
+      },
+      {
+        "heading": "Common Problems and How to Fix Them",
+        "paragraphs": [
+          "Most failures come from a handful of causes. Work through these in order."
+        ],
+        "bullets": [
+          "The code will not scan on screen: the preview needs good contrast. Dark dots on a light background is the safest. Avoid light dots on a dark background, which some scanners cannot read, and low-contrast colour pairs.",
+          "The code is too dense: a long link with tracking parameters creates many tiny squares. Shorten the page address, drop unused UTM fields or move to a cleaner URL.",
+          "The logo breaks the scan: the logo size slider goes up to 40%. Reduce it, and keep it near 25% or less. The tool warns above 30%.",
+          "The printed code fails but the screen version works: it is usually too small or has lost its border. Print at least about 2 cm (0.8 in) wide for close-range scanning, keep the quiet zone and avoid glossy surfaces that reflect light.",
+          "The link opens the wrong page: the code is correct and the address is not. Open the link yourself first, then scan the final file and confirm where it lands.",
+          "The tool says the content is too long: the link has more data than a QR code can hold. Shorten it or lower the error correction level.",
+          "The address is rejected: only http and https links are accepted in URL mode. For a phone number, email or Wi-Fi details, choose the matching type instead."
+        ],
+        "tip": "Always test the exact file you will print, on two different phones, from the distance people will actually scan from."
+      },
+      {
+        "heading": "Tips for a Link QR Code That Works in the Real World",
+        "bullets": [
+          "Add a short call to action next to the code, such as \"Scan to book\". People scan more when they know what they get.",
+          "Use the frame text feature for a label like \"Scan me\", or add your own text with a separate editor if you need more words.",
+          "Keep brand colours dark enough. Check that the code still shows \"Scans OK\" after every colour change.",
+          "Do not put the code on a curved or folded surface, or across a fold in a brochure.",
+          "Link to a mobile-friendly page. Most people scan on a phone, so a page that needs zooming wastes the scan.",
+          "Prefer https links, since phones may show a warning for plain http pages.",
+          "Keep a copy of the original link and the SVG file somewhere safe so you can reprint later."
+        ]
+      },
+      {
+        "heading": "Related Tasks and Tools",
+        "paragraphs": [
+          "Once your code is ready, a few other tools on the site can help. The QR Code Scanner reads a code from an image or camera and shows exactly where it points, which is a quick way to double-check a code you did not make yourself.",
+          "If you want a caption or instruction on a poster image next to the code, Add Text to Image lets you place words on a picture. And if your screenshot of a code has too much empty space around it, Crop Image trims it before you scan or share it."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How do I create a QR code for a link for free?",
+        "a": "Open the QR Code Generator, paste your link into the Website address field and download the result as PNG, SVG, JPG or PDF. There is no account to create, and the code you get is static, so it does not expire."
+      },
+      {
+        "q": "Does a QR code for a link expire?",
+        "a": "Not a static code. The link is stored in the code itself, so it works for as long as the web page exists. Codes that expire are usually dynamic codes tied to a provider subscription."
+      },
+      {
+        "q": "Can I change the link after I print the QR code?",
+        "a": "No, not with a static code. The address is part of the pattern, so a different link needs a new code. If you expect changes, point the code at a page on your own site and change where that page leads."
+      },
+      {
+        "q": "Can I track how many people scan my QR code?",
+        "a": "The generator does not count scans. You can add utm_source, utm_medium and utm_campaign to the link, then read the visits in your own analytics tool under those names."
+      },
+      {
+        "q": "What file should I download for printing?",
+        "a": "Use SVG when a designer or print shop can accept it, because it stays sharp at any size. Otherwise download the PDF at your print width, or a large PNG. Avoid enlarging a small PNG after download."
+      },
+      {
+        "q": "Can I put a logo in the middle of a QR code?",
+        "a": "Yes. Upload an image under Logo, and the tool switches error correction to High (30%) so the code can still be read. Keep the logo small, around 25% or less, and check for the \"Scans OK\" message."
+      },
+      {
+        "q": "Why does my QR code say it may not scan?",
+        "a": "The tool decoded its own image and did not get your exact link back. Raise the colour contrast, reduce the logo, shorten the link or increase error correction, then check the message again."
+      },
+      {
+        "q": "Does the generator upload my link to a server?",
+        "a": "The code is drawn in your browser from the text you enter, and the page shows a preview and a scan check on your device. No account is needed. Avoid putting secrets in a link that you will print on a public sign."
+      }
+    ]
   }
 ]
 

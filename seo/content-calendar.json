@@ -360,8 +360,10 @@
       "workingTitle": "How to Create a QR Code for a Link (Free, No Expiry)",
       "relatedTool": "qr-code-generator",
       "category": "Image Tips",
-      "status": "pending",
-      "note": "Semrush 2026-12-09: 5,400/mo US KD23; also 'how do you create a qr code' 5,400 KD24. Must not duplicate the existing wifi QR post."
+      "status": "published",
+      "note": "Semrush 2026-12-09: 5,400/mo US KD23; also 'how do you create a qr code' 5,400 KD24. Must not duplicate the existing wifi QR post.",
+      "publishedSlug": "how-to-create-a-qr-code-for-a-link",
+      "publishedDate": "2026-12-09"
     },
     {
       "keyword": "how to convert image to pdf",
