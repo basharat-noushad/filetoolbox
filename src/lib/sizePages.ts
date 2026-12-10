@@ -3,7 +3,7 @@
 // that is specific to that size. Keep this list short: only add a size when people search
 // for it and the page can say something different from the others.
 
-export type SizePageKind = 'image' | 'pdf'
+export type SizePageKind = 'image' | 'pdf' | 'jpgpdf'
 
 export interface SizePage {
   slug: string
@@ -357,6 +357,62 @@ const PAGES: SizePage[] = [
       { q: 'What about 3 MB or 10 MB limits?', a: 'Use the full Compress PDF tool and type your limit in KB, for example 3000 for 3 MB.' },
     ],
     keywords: ['compress pdf to 2mb', 'reduce pdf size to 2mb', 'compress pdf to 3mb', 'compress pdf to 10mb'],
+  },
+  {
+    slug: 'jpg-to-pdf-under-200kb',
+    kind: 'jpgpdf',
+    targetKb: 200,
+    label: '200 KB',
+    title: 'JPG to PDF Under 200KB Online Free',
+    metaDescription: 'Convert JPG photos to one PDF under 200 KB for online forms. The 200 KB limit is preselected and pages keep their size. Free, in your browser.',
+    h1: 'JPG to PDF Under 200 KB',
+    intro: 'Turn one or more photos into a single PDF that fits a 200 KB upload limit. The limit is already selected; add your images and convert.',
+    guideTitle: 'How the 200 KB limit is met',
+    guide: [
+      'The 200 KB budget is shared evenly between the images. Each image is compressed to its share by lowering JPEG quality first, then its pixel size if needed, and the whole PDF is checked against 200,000 bytes.',
+      'Every page keeps the size of the original photo, so the PDF looks the same in a viewer. Only the detail inside each page is reduced.',
+      'Fewer pages means more detail per page. If the form only asks for one document, upload only that page.',
+      'Photograph documents flat, in good light, and crop the edges first. A clean photo stays readable at a much smaller size.',
+    ],
+    steps: [
+      'Select up to 20 JPG or PNG images and drag them into the order the form expects.',
+      'The maximum PDF size is already 200 KB. Change it if your form asks for a different limit.',
+      'Click Convert to PDF, check the reported size, open the PDF to confirm the text is readable, then upload it.',
+    ],
+    faqs: [
+      { q: 'How do I convert a JPG to PDF under 200 KB?', a: 'Add the JPG on this page and click Convert to PDF. The 200 KB limit is preset, and the result shows the final size in KB and bytes.' },
+      { q: 'Can I put several photos in one PDF under 200 KB?', a: 'Yes. The limit is shared between the images. With many pages each one gets less detail, so check the smallest text before uploading.' },
+      { q: 'Will my PDF pages become smaller?', a: 'No. Each page keeps the dimensions of its original image. If a photo has to be reduced in pixels to fit, it is stretched back to the same page size.' },
+      { q: 'What if it cannot reach 200 KB?', a: 'The tool tells you and gives you the smallest PDF it made. Remove pages you do not need, or crop the photos, and try again.' },
+    ],
+    keywords: ['jpg to pdf under 200kb', 'jpg to pdf 200kb', 'image to pdf under 200kb', 'photo to pdf under 200kb', 'convert jpg to pdf under 200kb'],
+  },
+  {
+    slug: 'jpg-to-pdf-under-100kb',
+    kind: 'jpgpdf',
+    targetKb: 100,
+    label: '100 KB',
+    title: 'JPG to PDF Under 100KB Online Free',
+    metaDescription: 'Make a PDF from JPG photos under 100 KB for strict upload limits. 100 KB preselected, pages keep their size. Free and runs in your browser.',
+    h1: 'JPG to PDF Under 100 KB',
+    intro: 'Convert a photo of a certificate, ID or form to a PDF under 100 KB. The 100 KB limit is already selected.',
+    guideTitle: 'Making 100 KB work',
+    guide: [
+      '100 KB is tight for more than one or two pages. The budget is split evenly, so a single page gets the whole 100 KB and stays much clearer.',
+      'Crop away the table or background around the document before converting. Less background leaves more of the budget for text.',
+      'If the form accepts grayscale, convert the photo to black and white first. Colour noise from phone cameras takes a lot of space.',
+    ],
+    steps: [
+      'Select one or two JPG or PNG images, cropped to the document.',
+      'The maximum PDF size is already 100 KB. Click Convert to PDF.',
+      'Check the reported size and open the PDF to read the smallest text before uploading.',
+    ],
+    faqs: [
+      { q: 'How do I make a JPG to PDF under 100 KB?', a: 'Add the image here and click Convert to PDF. The 100 KB limit is preset and the result shows the final size.' },
+      { q: 'Can I get a PDF under 50 KB?', a: 'Often, for a single cropped page. Type 50 in the Custom field and check the text is still readable.' },
+      { q: 'Why is my text blurry at 100 KB?', a: 'There are too many pages or too much background for the budget. Crop the photo, use fewer pages, or raise the limit if the form allows it.' },
+    ],
+    keywords: ['jpg to pdf under 100kb', 'jpg to pdf 100kb', 'image to pdf under 100kb', 'jpg to pdf under 50kb'],
   },
 ]
 
