@@ -11,7 +11,8 @@ export function WordToPdfClient() {
       onlineEndpoint="/api/word-to-pdf"
       accept={ACCEPT}
       label="Drag & drop your Word document here"
-      sublabel="Supports .docx and .doc formats — up to 100MB"
+      sublabel="Supports .docx and .doc formats — up to 100 MiB"
+      privacyNote="Starts in your browser. An eligible file up to 4 MB may be uploaded automatically if browser conversion fails."
       buttonLabel="Convert to PDF"
       successLabel="Word document converted to PDF!"
       emptyError="Please select a Word document first."
