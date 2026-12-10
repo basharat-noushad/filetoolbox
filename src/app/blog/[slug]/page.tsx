@@ -4,6 +4,14 @@ import { notFound } from 'next/navigation'
 import { ArrowLeft, Clock, Calendar } from 'lucide-react'
 import { getBlogPostBySlug, getAllBlogSlugs, BLOG_POSTS } from '@/lib/blogPosts'
 import { SITE_URL } from '@/lib/seo'
+import { SizeShortcuts } from '@/components/tools/SizeShortcuts'
+import type { SizePageKind } from '@/lib/sizePages'
+
+// Posts about these tools also link to the exact-size landing pages.
+const SIZE_LINK_KIND: Record<string, SizePageKind> = {
+  'compress-pdf': 'pdf', 'jpg-to-pdf': 'pdf', 'image-to-pdf': 'pdf', 'merge-pdf': 'pdf',
+  'compress-image': 'image', 'resize-image': 'image', 'bulk-image-compressor': 'image', 'passport-photo-maker': 'image',
+}
 
 
 export function generateStaticParams() {
@@ -119,6 +127,7 @@ export default async function BlogPostPage({
     })
     .slice(0, 3)
 
+  const sizeKind = [post.relatedTool, ...post.relatedTools].map(t => SIZE_LINK_KIND[t]).find(Boolean)
   const toolName = post.relatedTool
     .split('-')
     .map(w => w.charAt(0).toUpperCase() + w.slice(1))
@@ -227,6 +236,8 @@ export default async function BlogPostPage({
             Use {toolName} Tool →
           </Link>
         </div>
+
+        {sizeKind && <SizeShortcuts kind={sizeKind} />}
 
         {/* FAQ section + FAQPage schema injected above */}
         {post.faqs.length > 0 && (
