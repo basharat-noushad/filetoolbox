@@ -20,6 +20,7 @@ interface OfficeConvertToolProps {
   buttonLabel: string
   successLabel: string
   emptyError: string
+  privacyNote?: string
 }
 
 type Phase = null | 'browser' | 'online'
@@ -35,7 +36,7 @@ const code = (e: unknown) => (e instanceof DocConvertError ? e.code : 'failed')
  * Services, via our API route) is the fallback: automatically when the browser can't convert the file or
  * scanned pages remain that it could not read, and on request afterwards.
  */
-export function OfficeConvertTool({ to, onlineEndpoint, accept, label, sublabel, buttonLabel, successLabel, emptyError }: OfficeConvertToolProps) {
+export function OfficeConvertTool({ to, onlineEndpoint, accept, label, sublabel, buttonLabel, successLabel, emptyError, privacyNote }: OfficeConvertToolProps) {
   const [file, setFile] = useState<File | null>(null)
   const [result, setResult] = useState<Result | null>(null)
   const [phase, setPhase] = useState<Phase>(null)
@@ -113,9 +114,9 @@ export function OfficeConvertTool({ to, onlineEndpoint, accept, label, sublabel,
         onFilesSelected={f => { abort.current?.abort(); setFile(f[0] || null); setResult(null); setError(null) }}
         label={label}
         sublabel={sublabel}
-        privacyNote={to === 'pdf'
+        privacyNote={privacyNote ?? (to === 'pdf'
           ? "Converted in your browser. Only files your browser can't convert are sent to our online converter."
-          : "Converted in your browser, scanned pages included. A file is sent to our online converter only if your browser can't convert it or can't read a scan."}
+          : "Converted in your browser, scanned pages included. A file is sent to our online converter only if your browser can't convert it or can't read a scan.")}
       />
       {fromPdf && (
         <div className="mt-3 flex items-center gap-2">

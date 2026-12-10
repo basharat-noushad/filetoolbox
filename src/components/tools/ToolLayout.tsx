@@ -11,12 +11,13 @@ interface ToolLayoutProps {
   howToTitle?: string
   howToSteps: string[]
   faqs: { q: string; a: string }[]
+  browserFirstNotice?: string
   children: React.ReactNode
 }
 
 const ADS_ON = !!process.env.NEXT_PUBLIC_ADSENSE_ID && process.env.NEXT_PUBLIC_ADSENSE_ID !== 'ca-pub-XXXXXXXXXXXXXXXXX'
 
-export function ToolLayout({ tool, howToTitle = `How to use ${tool.name}`, howToSteps, faqs, children }: ToolLayoutProps) {
+export function ToolLayout({ tool, howToTitle = `How to use ${tool.name}`, howToSteps, faqs, browserFirstNotice, children }: ToolLayoutProps) {
   const serverProcessing = usesProcessingServer(tool.slug)
   const guides = BLOG_POSTS.filter(post => post.relatedTool === tool.slug || post.relatedTools.includes(tool.slug))
     .sort((a, b) => Number(b.relatedTool === tool.slug) - Number(a.relatedTool === tool.slug)).slice(0, 3)
@@ -37,7 +38,7 @@ export function ToolLayout({ tool, howToTitle = `How to use ${tool.name}`, howTo
                 <p className="text-lg text-gray-600 leading-relaxed">{tool.description}</p>
               </div>
               <div className="flex flex-wrap gap-2 mb-6">
-                {['No registration required', serverProcessing ? 'Server processing' : 'Browser processing', 'Free to use'].map(badge => (
+                {['No registration required', browserFirstNotice ? 'Browser-first processing' : serverProcessing ? 'Server processing' : 'Browser processing', 'Free to use'].map(badge => (
                   <span key={badge} className="inline-flex items-center gap-1.5 px-3 py-1 bg-emerald-50 text-emerald-700 text-sm rounded-full border border-emerald-200 font-medium">
                     <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M5 13l4 4L19 7" />
@@ -46,7 +47,7 @@ export function ToolLayout({ tool, howToTitle = `How to use ${tool.name}`, howTo
                   </span>
                 ))}
               </div>
-              {serverProcessing && <p className="mb-6 text-sm text-gray-600 leading-relaxed">This tool uploads your selected file to a processing service. Only submit files you are comfortable sending. <Link href="/privacy" className="text-brand-700 underline">Read how files are handled</Link>.</p>}
+              {serverProcessing && <p className="mb-6 text-sm text-gray-600 leading-relaxed">{browserFirstNotice ?? 'This tool uploads your selected file to a processing service. Only submit files you are comfortable sending.'}{' '}<Link href="/privacy" className="text-brand-700 underline">Read how files are handled</Link>.</p>}
               {children}
               <div className="mt-8 flex justify-center">
                 <AdBanner slot="below-tool" format="rectangle" />

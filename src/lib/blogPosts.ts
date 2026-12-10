@@ -35,6 +35,93 @@ export type BlogPost = {
 }
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    "slug": "how-to-convert-word-to-pdf-without-losing-formatting",
+    "title": "How to Convert Word to PDF Without Losing Formatting",
+    "metaTitle": "Convert Word to PDF: Keep and Check Your Formatting",
+    "metaDescription": "Convert a Word file to PDF and check what matters: page breaks, table columns, headers and fonts. Try a downloadable two-page DOCX example.",
+    "excerpt": "Try a two-page sample with a table, a running header and footer, and an intentional page break. Compare the PDF with the original before you share it.",
+    "category": "PDF Guide",
+    "readTime": "4 min read",
+    "datePublished": "2026-12-10",
+    "dateModified": "2026-12-10",
+    "relatedTool": "word-to-pdf",
+    "relatedTools": [
+      "pdf-to-word",
+      "compress-pdf"
+    ],
+    "keywords": [
+      "convert Word to PDF without losing formatting",
+      "DOCX to PDF formatting",
+      "Word to PDF page breaks"
+    ],
+    "sections": [
+      {
+        "heading": "Start with a document you can compare",
+        "paragraphs": [
+          "A PDF is only useful if the person opening it can read the same information in the right order. For a résumé, that might mean keeping the last role on page one. For a report, it might mean keeping a column heading above the correct numbers. Before exporting, note the page count and identify a few details you need to preserve. If your document is open in Word, use its Print Preview as the reference."
+        ]
+      },
+      {
+        "heading": "Convert the file and inspect the PDF",
+        "steps": [
+          "Save a copy of the Word document and review it in Print Preview. Confirm the page size, margins and the pages where important sections start.",
+          "Open the Word to PDF tool, choose the DOCX or DOC file and select Convert to PDF. For sensitive documents, use a local export instead: an eligible browser conversion failure can send the file to Adobe PDF Services automatically.",
+          "Open the download in a PDF viewer. Compare the page count first, then check the first and last lines on each page, table columns, headers, footers and any images. Zoom in on the smallest text."
+        ]
+      },
+      {
+        "heading": "Try the two-page sample",
+        "paragraphs": [
+          "The Word to PDF tool page has a sample DOCX called Sample layout check. It contains an intentional page break rather than a stack of blank lines. Page one contains Workshop schedule and a two-column table; Registration is at 09:00 and Design review is at 10:15. Page two starts with Setup checklist. Check those positions, and look for the running header and footer on both pages.",
+          "Try the example before converting a time-sensitive application or report. It shows what to inspect, not a guarantee that every Word feature carries over."
+        ]
+      },
+      {
+        "heading": "Why line breaks can change",
+        "paragraphs": [
+          "The browser converter uses open substitute fonts for common Word fonts. A substitute can look similar but fit a slightly different amount of text in one line. That matters most when a heading sits at the end of a page, a table is already close to its margins, or a one-page letter has almost no spare space. If exact layout matters, export directly from Word with the original fonts available and still check the file."
+        ]
+      },
+      {
+        "heading": "Fix the Word file before converting again",
+        "bullets": [
+          "If a new section starts too early or too late, replace repeated blank paragraphs with an explicit page break. Compare the page before and after the break in the PDF.",
+          "If a column gets squeezed, shorten its header or widen the column in Word. Look for wrapped totals and clipped text in the PDF.",
+          "If the final lines spill onto another page, simplify spacing or adjust margins before exporting. Don’t shrink the whole document until important text is hard to read.",
+          "If a document must fit an upload cap, check the layout first, then compress a copy if needed. Open the final compressed file and check the same pages a second time."
+        ]
+      },
+      {
+        "heading": "Know where your file is processed",
+        "paragraphs": [
+          "The tool tries conversion in your browser. The picker accepts up to 100 MiB. For eligible browser failures, files up to 4 MB (4,000,000 bytes) may be sent automatically to Adobe PDF Services. The optional online retry also sends the file. If a file is confidential or must remain on your device, export it from your desktop editor rather than using the tool."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can I convert DOCX to PDF without any changes?",
+        "a": "Simple layouts often carry over, but the same line and page breaks are not guaranteed. Compare the finished PDF with Print Preview or export directly from Word when exact layout is required."
+      },
+      {
+        "q": "Why is my two-page document three pages in the PDF?",
+        "a": "A font substitution, margin or paper-size difference can move content onto another page. Open the source, check Print Preview, and look for the first heading or table row that moved."
+      },
+      {
+        "q": "Do DOC and DOCX both work?",
+        "a": "Yes. The picker supports both. If an older DOC converts poorly and you can still open it, save a copy as DOCX in Word and compare both outputs."
+      },
+      {
+        "q": "Will tables and headers stay in place?",
+        "a": "Simple tables and running headers can carry over. Check column widths, row breaks and section-specific headers before you send the PDF."
+      },
+      {
+        "q": "Can my Word file be uploaded automatically?",
+        "a": "Yes, for eligible browser failures on files up to 4 MB. Choosing the online retry also sends the document to Adobe PDF Services. Export locally if it must remain on your device."
+      }
+    ]
+  },
 
   // ── 1 ──────────────────────────────────────────────────────────────────────
   {
