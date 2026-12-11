@@ -187,6 +187,10 @@ export default async function BlogPostPage({
                 <p key={j} className="text-gray-700 leading-relaxed mb-4 text-base">{para}</p>
               ))}
 
+              {i === 0 && slug === 'how-to-convert-jpg-to-pdf-under-200kb' && (
+                <SizeShortcuts kind="jpgpdf" />
+              )}
+
               {/* Numbered steps — <ol> enables How-To featured snippets */}
               {section.steps && section.steps.length > 0 && (
                 <ol className="space-y-3 my-5 pl-0 list-none">
