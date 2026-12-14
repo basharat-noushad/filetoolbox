@@ -4822,6 +4822,150 @@ export const BLOG_POSTS: BlogPost[] = [
         "a": "The Compress PDF tool takes one PDF per run. Compress each file separately and name the outputs clearly. If you want one file instead, combine them with Merge PDF first, then compress the result."
       }
     ]
+  },
+  {
+    "slug": "how-to-convert-word-to-pdf-without-losing-formatting",
+    "title": "How to Convert Word to PDF Without Losing Formatting",
+    "metaTitle": "Convert Word to PDF Without Losing Formatting",
+    "metaDescription": "Convert Word to PDF and keep fonts, tables and page breaks intact. Step-by-step guide, font tips and fixes for layouts that shift after converting.",
+    "keywords": [
+      "how to convert word to pdf without losing formatting",
+      "word to pdf formatting changed",
+      "docx to pdf keep layout",
+      "word to pdf fonts changed",
+      "convert doc to pdf"
+    ],
+    "excerpt": "Convert your .docx or .doc file to PDF and check three things afterwards: fonts, page breaks and tables. This guide explains why layouts shift, how to prevent it and what to do when they still do.",
+    "category": "PDF Guide",
+    "readTime": "8 min read",
+    "datePublished": "2026-12-14",
+    "dateModified": "2026-12-14",
+    "relatedTool": "word-to-pdf",
+    "relatedTools": [
+      "compress-pdf",
+      "merge-pdf",
+      "protect-pdf"
+    ],
+    "sections": [
+      {
+        "paragraphs": [
+          "To convert Word to PDF without losing formatting, upload the .docx or .doc file to the Word to PDF tool, convert it, then check the first page, any table and the last page of the result before you send it. Most formatting problems come from fonts the converter does not have, so the biggest fix happens before you convert: use common fonts and avoid features that rely on Word itself to lay out the page.",
+          "This guide explains what usually changes during conversion, a step-by-step method, a reference of fonts and limits, and fixes for the problems people hit most: shifted page breaks, swapped fonts, broken tables and missing images."
+        ]
+      },
+      {
+        "heading": "When do you need to convert Word to PDF?",
+        "paragraphs": [
+          "A Word file is an editable document that gets laid out again every time it opens, so the same file can look different on another computer. A PDF stores the finished pages instead. That is why PDF is the expected format in these situations:"
+        ],
+        "bullets": [
+          "Job applications and CVs. Recruiters open files on phones and in different Word versions, and a shifted heading or spilled second page looks careless.",
+          "Forms, letters and assignments. Many portals only accept PDF, and a PDF stops the recipient accidentally editing your text.",
+          "Printing. A PDF prints with the same page breaks everywhere, which matters for booklets, contracts and anything with page numbers.",
+          "Email size limits. A PDF is often smaller than a Word file full of images, and you can shrink it further afterwards.",
+          "Archiving. A PDF is far more likely to look the same in five years than a document that depends on installed fonts."
+        ]
+      },
+      {
+        "heading": "How to convert a Word document to PDF step by step",
+        "steps": [
+          "Open the Word to PDF tool and drop in your .docx or .doc file, or click to choose it. The upload box accepts files up to 100 MB.",
+          "Click \"Convert to PDF\". The tool converts the file in your browser first, so the document stays on your device for most files. Keep the tab open until it finishes.",
+          "Download the PDF when the success message appears. The file keeps your original name with a .pdf extension.",
+          "Open the PDF and check the first page, any page with a table or image, and the last page. Page count and where each page breaks are the quickest signs of a problem.",
+          "If the layout is not right, use the \"Try the online converter\" link under the result. It uploads the file for a second conversion, and only works for files up to 4 MB."
+        ]
+      },
+      {
+        "heading": "Why does formatting change when converting Word to PDF?",
+        "paragraphs": [
+          "A .docx file does not contain pages. It contains text, styles and instructions, and the program that opens it decides where lines wrap and pages break. Convert with a different set of fonts than the one you wrote with, and the wrapping changes. A single wider letter shape can push a line onto the next page and move everything after it.",
+          "Fonts are the cause in most cases. If your document uses a font the converter does not have, it substitutes a similar one with different widths. The Word to PDF tool bundles metric-compatible stand-ins for common Office fonts: Carlito for Calibri, Caladea for Cambria, and the Liberation family for Arial, Times New Roman and Courier New, plus DejaVu Sans. Documents in those fonts keep their line breaks closely. Decorative or brand fonts that are not bundled are the ones that drift.",
+          "Other causes are less common: manual spacing made with repeated spaces or empty paragraphs, text boxes anchored to unusual positions, and tracked changes that are showing when you do not expect them."
+        ],
+        "tip": "The quickest test: if your document is in Calibri, Cambria, Arial, Times New Roman or Courier New, expect a close match. If it uses a decorative font, expect the text to be redrawn in a stand-in and check every page."
+      },
+      {
+        "heading": "Reference: supported formats, limits and what to expect",
+        "bullets": [
+          "Input formats: .docx (Word 2007 and later) and .doc (Word 97 to 2003). Other formats such as .pages or .odt are not accepted, so save them as .docx first.",
+          "Upload limit: 100 MB per file, one file per conversion.",
+          "Where it runs: in your browser first. If the browser cannot convert the file, the tool falls back to an online converter, but only for files up to 4 MB. Larger files that fail in the browser show an error instead.",
+          "Bundled font stand-ins: Carlito, Caladea, Liberation Sans, Liberation Serif, Liberation Mono and DejaVu Sans.",
+          "Time limit: a conversion that takes more than about five minutes is stopped.",
+          "Password-protected files: not converted. Remove the password in Word first, and the tool tells you when it finds one.",
+          "Output: one PDF named after your file. There is no watermark."
+        ]
+      },
+      {
+        "heading": "Common mistakes and how to fix them",
+        "paragraphs": [
+          "These are the problems that come up most often after converting, with a fix for each."
+        ],
+        "bullets": [
+          "Text wraps differently or a page spills over. Cause: a font was swapped. Fix: change the document to Calibri, Arial or Times New Roman, then convert again.",
+          "A table runs off the page or columns shrink. Cause: the table width is fixed in a way that depends on Word. Fix: in Word, select the table, choose AutoFit to Window and convert again.",
+          "A heading is stranded at the bottom of a page. Cause: the page break moved. Fix: turn on \"Keep with next\" for headings in Word so the heading follows its paragraph.",
+          "The conversion says the file is damaged. Cause: the file is corrupted or not a real Word file. Fix: open it in Word, use Save As to a new .docx and convert that copy.",
+          "The conversion says the file is password-protected. Fix: open it in Word, remove the password under File, Info, Protect Document, save and convert again.",
+          "The file is huge. Cause: full-resolution photos. Fix: after converting, run the PDF through Compress PDF, or shrink the pictures in Word first.",
+          "Hyperlinks or page numbers look off. Cause: fields not updated in Word. Fix: press Ctrl+A then F9 in Word to update all fields, save and convert again."
+        ]
+      },
+      {
+        "heading": "Tips for the best result",
+        "bullets": [
+          "Update fields first. Press Ctrl+A then F9 in Word so tables of contents, cross-references and page numbers show their final values.",
+          "Use styles, not manual spacing. Heading styles, paragraph spacing and page-break-before settings survive conversion better than extra blank lines or tabs.",
+          "Accept tracked changes or switch to Final view. Otherwise comments and revision marks can affect how the text flows.",
+          "Embed pictures at a sensible size. Photos around 150 to 200 DPI at their printed size look fine and keep the PDF small.",
+          "Check the PDF at 100% zoom before sending, not just in the thumbnail view. Look for orphaned lines at the top of a page.",
+          "Keep the original Word file. A PDF is the finished copy, and editing text inside it is much harder than editing the source."
+        ],
+        "tip": "Run the check on the pages most likely to break: the first page, any page with a table, and the final page. Problems nearly always show up there first."
+      },
+      {
+        "heading": "Related tasks after converting",
+        "paragraphs": [
+          "Once you have the PDF, three other tools cover the usual next steps. Compress PDF reduces the file when an email or upload form has a size limit. Merge PDF combines several converted documents, such as a CV, cover letter and certificates, into one file in the order you choose. Protect PDF adds a password if the document is confidential.",
+          "If you need to go the other way, our guide to PDF to Word conversion explains what to expect when editing a PDF."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How do I convert Word to PDF without losing formatting?",
+        "a": "Use common fonts such as Calibri, Arial or Times New Roman, update fields in Word, then convert with the Word to PDF tool. Check the first page, any tables and the last page of the result. If something shifted, change the font in the original and convert again."
+      },
+      {
+        "q": "Why did my fonts change after converting to PDF?",
+        "a": "The converter did not have the font your document uses, so it substituted a similar one. The tool bundles stand-ins for Calibri, Cambria, Arial, Times New Roman and Courier New. Decorative or brand fonts are the ones most likely to be replaced."
+      },
+      {
+        "q": "Is my Word document uploaded when I convert it?",
+        "a": "The tool converts in your browser first, so most files never leave your device. Only if the browser cannot convert the file does it use an online converter, and that is limited to files up to 4 MB. A message tells you when your file is being sent."
+      },
+      {
+        "q": "Can I convert a .doc file as well as .docx?",
+        "a": "Yes. The tool accepts both .docx and the older .doc format. If a very old .doc looks wrong, open it in Word, save it as .docx and convert that copy."
+      },
+      {
+        "q": "What is the maximum Word file size I can convert?",
+        "a": "The upload box accepts files up to 100 MB. Very large or image-heavy documents take longer, and a conversion that runs past about five minutes is stopped. For files over 4 MB, the online fallback is not available."
+      },
+      {
+        "q": "Why does my PDF have more pages than my Word file?",
+        "a": "Line wrapping changed slightly, usually because of a swapped font, and pushed text onto an extra page. Switch to a common font, remove empty paragraphs used as spacing and convert again."
+      },
+      {
+        "q": "Can I convert a password-protected Word file?",
+        "a": "Not directly. The tool shows a message asking you to remove the password first. Open the file in Word, remove the protection, save it and convert the new copy. You can add a password to the PDF afterwards with Protect PDF."
+      },
+      {
+        "q": "Does converting add a watermark?",
+        "a": "No. The output is your document as a plain PDF with no watermark and no sign-up needed."
+      }
+    ]
   }
 ]
 
