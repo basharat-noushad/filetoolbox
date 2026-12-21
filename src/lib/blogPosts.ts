@@ -4966,6 +4966,149 @@ export const BLOG_POSTS: BlogPost[] = [
         "a": "No. The output is your document as a plain PDF with no watermark and no sign-up needed."
       }
     ]
+  },
+  {
+    "slug": "how-to-rotate-a-pdf-and-save-it",
+    "title": "How to Rotate PDF Pages and Save Them Permanently",
+    "metaTitle": "How to Rotate a PDF and Save It Permanently (Free)",
+    "metaDescription": "Rotate a PDF and save it so pages stay turned in every viewer. Fix sideways scans, rotate one page or all, and avoid the usual mistakes.",
+    "keywords": [
+      "how to rotate a pdf and save it",
+      "rotate pdf and save permanently",
+      "rotate one page in pdf",
+      "pdf pages sideways after scanning",
+      "rotate pdf pages 90 degrees"
+    ],
+    "excerpt": "Turning a page in your PDF viewer only changes what you see for now. This guide shows how to rotate pages and save a new PDF that opens the right way up everywhere, plus fixes for the mistakes that trip people up.",
+    "category": "PDF Guide",
+    "readTime": "8 min read",
+    "datePublished": "2026-12-21",
+    "dateModified": "2026-12-21",
+    "relatedTool": "rotate-pdf",
+    "relatedTools": [
+      "reorder-pdf-pages",
+      "delete-pdf-pages",
+      "merge-pdf"
+    ],
+    "sections": [
+      {
+        "heading": "How do you rotate a PDF and save it?",
+        "paragraphs": [
+          "To rotate a PDF and keep the change, you need to produce a new PDF file with the rotation written into it, rather than just turning the page on screen. With the Rotate PDF tool you choose 90° right, 180° or 90° left, pick all pages or specific pages, and download the result as a new file.",
+          "The distinction matters because most PDF viewers have a rotate button that only changes your current view. Close the file and it opens sideways again, and anyone you send the original to sees it sideways too. Saving a rotated copy fixes the problem for every viewer, printer and upload form."
+        ]
+      },
+      {
+        "heading": "When do you need to rotate a PDF?",
+        "paragraphs": [
+          "Sideways pages show up in a few predictable places, and knowing which one you are dealing with helps you choose between rotating all pages or only some."
+        ],
+        "bullets": [
+          "Scanned documents. A scanner or phone app fed the paper in landscape, so every page comes out turned 90°. Rotate all pages once.",
+          "Mixed-orientation files. A report with portrait text and a landscape spreadsheet page, or a scanned stack where a few sheets were loaded upside down. Rotate only those pages.",
+          "Forms and portals. Upload systems for visas, tax returns or job applications often show the first page as a thumbnail, and a sideways thumbnail looks like a rejected file.",
+          "Printing. A landscape page in a portrait print job prints small or cut off. Turning it first avoids wasted paper.",
+          "Merged files. When you combine documents from different sources, one of them often arrives turned the wrong way."
+        ]
+      },
+      {
+        "heading": "How to rotate PDF pages and save the file (step by step)",
+        "paragraphs": [
+          "The Rotate PDF tool on pdfandimage.com does the rotation in your browser, so the file is not uploaded to a server for this step. It accepts one PDF at a time, up to 50 MB."
+        ],
+        "steps": [
+          "Open the Rotate PDF tool and drag your PDF into the drop area, or click it to choose the file.",
+          "Pick the rotation angle: 90° Right turns pages clockwise, 90° Left turns them anticlockwise, and 180° flips them upside down. If a page is sideways with its top on the left, choose 90° Right. If its top is on the right, choose 90° Left.",
+          "Choose which pages to rotate. Leave All pages selected to turn the whole document, or select Specific pages and type the page numbers separated by commas, for example 2, 5, 9.",
+          "Click Rotate PDF. The tool processes the file in your browser and shows a success message when it is done.",
+          "Click the download button to save the file. It is named rotated.pdf, so rename it if you want to keep the original beside it. Open it and scroll through to confirm every page looks right."
+        ],
+        "tip": "The tool does not show a page preview before you rotate, so work out the direction from the original first. Open the PDF in your viewer, note which pages are wrong and which way they need to turn, then use the same numbers in the tool."
+      },
+      {
+        "heading": "Rotation reference: angles, page numbers and limits",
+        "paragraphs": [
+          "These are the specifics worth knowing before you start, based on how the tool actually behaves."
+        ],
+        "bullets": [
+          "Angles available: 90° Right (clockwise), 180°, and 90° Left (270° clockwise). There is no free-angle option, because PDF page rotation works in steps of 90°.",
+          "Rotation is cumulative. The tool adds your choice to whatever rotation the page already has. A page already turned 90° that you rotate 90° Right again ends up at 180°.",
+          "Page numbers start at 1 and are separated by commas, as in 1, 3, 5. Enter each page individually. A range such as 1-3 is not read as a range, so type 1, 2, 3 instead.",
+          "Page numbers must exist. If you enter 12 for a 10-page file, the rotation fails and you see an error message.",
+          "Typing the same page number twice rotates that page twice, which is an easy way to turn a page 180° by accident.",
+          "File limit: one PDF per run, up to 50 MB.",
+          "Output: a new file called rotated.pdf. Your original file on your device is not changed.",
+          "Page content is not re-drawn. The page is flagged as turned, so text stays text, images keep their quality and the file size stays close to the original."
+        ],
+        "tip": "For a document where most pages are wrong, rotate all pages first, then run the result through the tool again for the few pages that were already right and are now wrong. That is two quick passes instead of typing a long list."
+      },
+      {
+        "heading": "Common mistakes and how to fix them",
+        "paragraphs": [
+          "Most problems with rotating come down to a handful of causes. Here is each one with its fix."
+        ],
+        "bullets": [
+          "The page is still sideways after you saved. You probably rotated it only in your viewer. Rotate with the tool and open the downloaded rotated.pdf, not the original file.",
+          "The page turned the wrong way. Rotate it again by 180°, or choose the opposite direction, since rotations stack. Do not worry about overshooting, because you can keep adjusting.",
+          "Only page 1 rotated when you typed 1-4. A range is not understood. Retype it as 1, 2, 3, 4.",
+          "You see Rotation failed. Check that every page number is within the document's page count and that the file is a real PDF. A password-protected file can also fail to load, so remove the password with Unlock PDF first if you have the right to do so.",
+          "Everything turned, but only some pages were wrong. You left All pages selected. Switch to Specific pages, or rotate the whole file and then correct the few pages that were right.",
+          "The upload was refused because of size. The limit is 50 MB. Compress the PDF first, then rotate the smaller copy.",
+          "Text is turned but the print preview is still wrong. Some printers apply their own auto-rotate setting. Switch it off in the print dialog, or choose the paper orientation that matches the page."
+        ]
+      },
+      {
+        "heading": "Tips for best results",
+        "bullets": [
+          "Check page numbers before you type. Viewer page numbers count from the first physical page, and a printed number on the page may differ if the document has a cover or roman-numeral front matter. Use the position in the viewer, not the number printed on the page.",
+          "Rotate before you do anything else. If you plan to merge, reorder or add page numbers, fix orientation first so later steps show the pages the way they will end up.",
+          "Keep the original. The tool gives you a separate file, so keep the source until you have scrolled through the result.",
+          "Test with the destination in mind. If the PDF is for an upload portal, open the downloaded file in a different viewer or in your browser to check that the first page looks right.",
+          "Scan correctly next time. In most scanning apps you can lock the orientation or choose portrait before scanning, which saves repeating this step on every document."
+        ],
+        "tip": "After rotating a scan, zoom in on a line of text. If the text is straight but the page is slightly skewed, that is a scan alignment problem, not a rotation problem, and a 90° step will not fix it."
+      },
+      {
+        "heading": "Related tasks after rotating",
+        "paragraphs": [
+          "Orientation is often one of several small fixes a PDF needs. Reorder PDF Pages lets you drag pages into the right sequence when a scan came out of order. Delete PDF Pages removes blank or duplicate sheets that a scanner added. Merge PDF joins several corrected files into one document, in the order you choose. Run them in that order and you can turn a messy stack of scans into one clean file in a few minutes."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How do I rotate a PDF and save it permanently?",
+        "a": "Use the Rotate PDF tool, choose the angle and pages, click Rotate PDF and download the result. The downloaded rotated.pdf has the rotation saved inside it, so it opens the same way in any viewer. Turning the page with a viewer's rotate button usually changes only your current view."
+      },
+      {
+        "q": "Can I rotate just one page in a PDF?",
+        "a": "Yes. Select Specific pages and type the page number, for example 4. Only that page is turned and the rest of the document stays as it was."
+      },
+      {
+        "q": "Which direction is 90° Right?",
+        "a": "90° Right turns the page clockwise, so the top of the page moves toward the right. 90° Left turns it anticlockwise. If you pick the wrong way, run the tool again on the new file with the opposite option."
+      },
+      {
+        "q": "Can I rotate several pages at once, such as pages 2, 5 and 7?",
+        "a": "Yes. Type them with commas between them: 2, 5, 7. All the listed pages turn by the same angle. Ranges like 2-7 are not supported, so list each page number."
+      },
+      {
+        "q": "Does rotating a PDF reduce quality or change the file size?",
+        "a": "Rotation changes how the page is displayed and does not re-render its content. Text stays selectable and images keep their original quality, so the file size stays close to the original."
+      },
+      {
+        "q": "Is my PDF uploaded when I rotate it?",
+        "a": "No. The rotation runs in your browser, so the file stays on your device during this step. You download the finished rotated.pdf straight from the page."
+      },
+      {
+        "q": "Why does my rotated PDF still look sideways in some places?",
+        "a": "Check that you opened the new rotated.pdf and not the original. Also check the print dialog, because some printers and programs apply their own auto-rotate option on top of the page's orientation."
+      },
+      {
+        "q": "What is the largest PDF I can rotate?",
+        "a": "The upload area accepts one file at a time, up to 50 MB. If yours is bigger, compress it first with Compress PDF, or split it into smaller parts and rotate the part you need."
+      }
+    ]
   }
 ]
 
