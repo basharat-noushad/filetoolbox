@@ -419,7 +419,9 @@
       "workingTitle": "How to Rotate PDF Pages and Save Them Permanently",
       "relatedTool": "rotate-pdf",
       "category": "PDF Guides",
-      "status": "pending"
+      "status": "published",
+      "publishedSlug": "how-to-rotate-a-pdf-and-save-it",
+      "publishedDate": "2026-12-21"
     },
     {
       "keyword": "what is pdf/a and when do you need it",
