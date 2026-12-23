@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { getToolsByCategory } from '@/lib/toolsRegistry'
+import { getSizePage } from '@/lib/sizePages'
 import Image from 'next/image'
 import {
   FileText, ImageIcon, UserX, ArrowRight,
@@ -28,6 +29,10 @@ const IMAGE_LINKS = [
   { name: 'Flip Image',        slug: '/flip-image' },
   { name: 'Add Watermark',     slug: '/add-watermark-image' },
 ]
+
+// Most-searched exact-size pages (Semrush India, Dec 2026).
+const SIZE_LINKS = ['compress-pdf-to-200kb', 'compress-pdf-to-100kb', 'compress-pdf-to-500kb', 'compress-image-to-50kb', 'resize-image-to-20kb', 'jpg-to-pdf-under-200kb', 'signature-resize']
+  .map(slug => getSizePage(slug)!)
 
 const RESOURCE_LINKS = [
   { name: 'About',    slug: '/about',   Icon: Info },
@@ -189,6 +194,17 @@ export function Footer() {
           </div>
         </div>
       </div>
+
+      {/* ── Exact-size pages ─────────────────────────────────────── */}
+      <nav aria-label="Popular file sizes" className="max-w-7xl mx-auto px-6 pb-8">
+        <ul className="flex flex-wrap gap-x-5 gap-y-2">
+          {SIZE_LINKS.map(p => (
+            <li key={p.slug}>
+              <Link href={`/${p.slug}`} className="text-[13px] text-slate-300 hover:text-white transition-colors duration-150">{p.h1}</Link>
+            </li>
+          ))}
+        </ul>
+      </nav>
 
       {/* ── Bottom bar ──────────────────────────────────────────── */}
       <div className="border-t border-brand-800">
