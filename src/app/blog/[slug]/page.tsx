@@ -237,6 +237,8 @@ export default async function BlogPostPage({
           </Link>
         </div>
 
+        {/* Photo-to-PDF posts get the JPG to PDF limits as well as the PDF sizes */}
+        {['jpg-to-pdf', 'image-to-pdf'].includes(post.relatedTool) && <SizeShortcuts kind="jpgpdf" />}
         {sizeKind && <SizeShortcuts kind={sizeKind} />}
 
         {/* FAQ section + FAQPage schema injected above */}

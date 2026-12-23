@@ -1,5 +1,6 @@
 import { withSocialMetadata } from '@/lib/seo'
 import type { Metadata } from 'next'
+import { SizeShortcuts } from '@/components/tools/SizeShortcuts'
 import { getToolBySlug } from '@/lib/toolsRegistry'
 import { ToolLayout } from '@/components/tools/ToolLayout'
 import { JpgToPdfClient } from '../jpg-to-pdf/JpgToPdfClient'
@@ -42,6 +43,7 @@ export default function ImageToPdfPage() {
   return (
     <ToolLayout tool={tool} howToSteps={HOW_TO_STEPS} faqs={FAQS}>
       <JpgToPdfClient accept={{ 'image/jpeg': ['.jpg', '.jpeg'], 'image/png': ['.png'], 'image/webp': ['.webp'], 'image/gif': ['.gif'], 'image/bmp': ['.bmp'], 'image/avif': ['.avif'] }} label="Drag & drop your images here" sublabel="JPG, PNG, WebP, GIF, BMP, AVIF — mix formats freely" formats="supported" />
+      <SizeShortcuts kind="jpgpdf" />
     </ToolLayout>
   )
 }

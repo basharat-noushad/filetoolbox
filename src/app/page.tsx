@@ -7,6 +7,7 @@ import {
 } from 'lucide-react'
 import { tools } from '@/lib/toolsRegistry'
 import { BLOG_POSTS } from '@/lib/blogPosts'
+import { SIZE_PAGES, type SizePageKind } from '@/lib/sizePages'
 import { MotionRoot } from '@/components/home-v2/MotionRoot'
 import { Reveal } from '@/components/home-v2/Reveal'
 import { CountUp } from '@/components/home-v2/CountUp'
@@ -85,6 +86,12 @@ const USE_CASES = [
   { who: 'Office and business', icon: Briefcase, text: 'Sign contracts, password-protect a PDF, turn Word files into PDFs and keep email attachments small.', slugs: ['sign-pdf', 'protect-pdf', 'word-to-pdf', 'compress-pdf'] },
   { who: 'Forms, visas and ID', icon: IdCard, text: 'Make a passport photo, get a PDF under the upload limit and turn phone photos into a single document.', slugs: ['passport-photo-maker', 'compress-pdf', 'jpg-to-pdf', 'resize-image'] },
   { who: 'Designers and developers', icon: Palette, text: 'Cut out backgrounds, export WebP, convert SVG to PNG and generate favicons and QR codes.', slugs: ['remove-background', 'image-to-webp', 'svg-to-png', 'favicon-generator'] },
+]
+
+const SIZE_GROUPS: { kind: SizePageKind; title: string; text: string; cls: string }[] = [
+  { kind: 'pdf', title: 'Compress a PDF', text: 'For portals and email limits. Text stays selectable when lossless compression is enough.', cls: 'border-brand-200 text-brand-700' },
+  { kind: 'image', title: 'Shrink a photo or signature', text: 'For application forms that ask for a photo or signature under a set number of KB.', cls: 'border-emerald-200 text-emerald-700' },
+  { kind: 'jpgpdf', title: 'Turn photos into a small PDF', text: 'Several photos in one PDF, with the whole file kept under the limit.', cls: 'border-brand-200 text-brand-700' },
 ]
 
 const COMPARE = [
@@ -170,6 +177,33 @@ export default function HomePage() {
               <p className={lede}>Eight tools cover most everyday file jobs.</p>
             </Reveal>
             <div className="mt-10"><PopularTools items={pick(POPULAR_SLUGS) as ToolItem[]} /></div>
+          </div>
+        </section>
+
+        {/* Exact-size pages */}
+        <section className="pb-16 sm:pb-24" aria-labelledby="size-h">
+          <div className={wrap}>
+            <Reveal>
+              <h2 id="size-h" className={h2}>Fit a file under an upload limit</h2>
+              <p className={lede}>Pick the limit your form asks for. The tool opens with that size already selected.</p>
+            </Reveal>
+            <div className="mt-10 divide-y divide-gray-200 border-y border-gray-200">
+              {SIZE_GROUPS.map(g => (
+                <div key={g.kind} className="grid gap-4 py-7 md:grid-cols-[minmax(0,4fr)_minmax(0,8fr)] md:gap-10">
+                  <div>
+                    <h3 className="text-xl font-bold text-gray-900">{g.title}</h3>
+                    <p className="mt-2 max-w-[42ch] leading-relaxed text-gray-700">{g.text}</p>
+                  </div>
+                  <ul className="flex flex-wrap content-start gap-2">
+                    {SIZE_PAGES.filter(p => p.kind === g.kind).map(p => (
+                      <li key={p.slug}>
+                        <Link href={`/${p.slug}`} className={`inline-flex rounded-full border bg-white px-3 py-1.5 text-sm font-semibold hover:bg-gray-50 focus-visible:outline-2 focus-visible:outline-brand-600 ${g.cls}`}>{p.h1}</Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
           </div>
         </section>
 

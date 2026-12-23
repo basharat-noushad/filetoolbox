@@ -11,7 +11,7 @@ const HEADINGS: Record<SizePageKind, string> = {
 export function SizeShortcuts({ kind }: { kind: SizePageKind }) {
   const pages = SIZE_PAGES.filter(p => p.kind === kind)
   return (
-    <nav aria-label="Compress to a specific size" className="mt-8">
+    <nav aria-label={HEADINGS[kind]} className="mt-8">
       <h2 className="text-lg font-semibold text-gray-900 mb-2">
         {HEADINGS[kind]}
       </h2>
