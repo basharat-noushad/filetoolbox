@@ -5109,6 +5109,163 @@ export const BLOG_POSTS: BlogPost[] = [
         "a": "The upload area accepts one file at a time, up to 50 MB. If yours is bigger, compress it first with Compress PDF, or split it into smaller parts and rotate the part you need."
       }
     ]
+  },
+  {
+    "slug": "what-is-pdf-a-and-when-do-you-need-it",
+    "title": "What Is PDF/A? When You Need It and How to Convert",
+    "metaTitle": "What Is PDF/A? When You Need It and How to Convert",
+    "metaDescription": "PDF/A is an archival PDF format that embeds fonts and colour so files look the same in future. Learn when you need it and how to convert.",
+    "keywords": [
+      "what is pdf/a",
+      "when do you need pdf/a",
+      "pdf/a vs pdf",
+      "convert pdf to pdf/a",
+      "pdf/a-2b",
+      "pdf/a for archiving",
+      "pdf/a court filing"
+    ],
+    "excerpt": "PDF/A is a restricted version of PDF built so a document looks the same decades from now. This guide explains what it changes, when an agency or archive asks for it, and how to convert a file in your browser.",
+    "category": "PDF Guide",
+    "readTime": "9 min read",
+    "datePublished": "2026-12-28",
+    "dateModified": "2026-12-28",
+    "relatedTool": "pdf-to-pdfa",
+    "relatedTools": [
+      "unlock-pdf",
+      "compress-pdf",
+      "flatten-pdf"
+    ],
+    "sections": [
+      {
+        "heading": "What is PDF/A?",
+        "paragraphs": [
+          "PDF/A is a version of PDF designed for long-term archiving. It is defined by the ISO 19005 standard, and its main rule is that a file must contain everything needed to display it, so it looks the same in 20 years as it does today.",
+          "An ordinary PDF can quietly depend on things outside the file. It may point to a font installed on the author's computer, rely on a colour setting that only some programs understand, or contain features that need a specific viewer. PDF/A removes those dependencies. Fonts are embedded, colour is described in a defined colour space, and features that could change the page over time are not allowed.",
+          "The trade-off is that PDF/A is stricter, not fancier. It is not a different file extension and it opens in any PDF viewer. A PDF/A file is simply a PDF that follows extra rules."
+        ]
+      },
+      {
+        "heading": "When do you need a PDF/A file?",
+        "paragraphs": [
+          "Most people meet PDF/A because someone else asks for it. The request usually appears as a line on a submission page, such as \"upload your document as PDF/A\", and it is easy to miss until the upload is rejected. These are the situations where it comes up most often:"
+        ],
+        "bullets": [
+          "Court and legal filings. Many courts and e-filing systems require or prefer PDF/A so that the record stays readable. Check the court's current rules, because requirements differ by country and by court.",
+          "Government and tax submissions. Some agencies accept only archival PDFs for applications, tenders and grant reports.",
+          "Records retention. Companies that must keep invoices, contracts or tax records for years often store them as PDF/A so the files stay readable after software changes.",
+          "Libraries, universities and archives. Theses, journal articles and digitised collections are commonly deposited in an archival format.",
+          "Scanned paperwork you want to keep. If you are digitising family or business records, an archival copy is a safer long-term master than a normal PDF."
+        ],
+        "tip": "Read the exact wording of the request. Some portals say \"PDF/A\" without naming a level, others require a specific one such as PDF/A-1b. If a level is named, make sure it matches what you produce before you upload."
+      },
+      {
+        "heading": "PDF/A versions and levels explained",
+        "paragraphs": [
+          "PDF/A comes in several parts and conformance levels, which is why the name often looks like \"PDF/A-2b\". The number is the part, based on a different PDF version. The letter is how strict the conformance is. The list below covers what you are most likely to see:"
+        ],
+        "bullets": [
+          "PDF/A-1 is based on PDF 1.4. It is the oldest and strictest part, and does not allow transparency or layers.",
+          "PDF/A-2 is based on PDF 1.7. It adds support for transparency, JPEG 2000 images and embedded files that are themselves PDF/A. It is the most widely accepted part today.",
+          "PDF/A-3 is also based on PDF 1.7 and additionally allows other file types, such as an XML invoice, to be embedded inside the PDF.",
+          "Level b (basic) guarantees the page looks the same when displayed. This is the level most submission portals ask for.",
+          "Level a (accessible) also requires a tagged structure so screen readers can follow the document. It needs real tagging work that no automatic converter can invent from a flat file.",
+          "Level u (Unicode) adds the guarantee that all text can be mapped to Unicode, which helps with searching and copying."
+        ]
+      },
+      {
+        "heading": "How to convert a PDF to PDF/A",
+        "paragraphs": [
+          "The PDF to PDF/A tool on pdfandimage.com converts one PDF at a time into PDF/A-2b. The conversion runs in your browser using Ghostscript compiled to WebAssembly, so the document is not uploaded to a server for this step. Follow these steps:"
+        ],
+        "steps": [
+          "Open the PDF to PDF/A tool and drop in your PDF, or click the area to browse. The picker accepts one file of up to 50 MB.",
+          "If the file asks for a password when you open it, remove the password first with the Unlock PDF tool, using the password you were given, and then come back with the unlocked copy.",
+          "Click Convert to PDF/A. The first time you use the tool, the page downloads a conversion engine of roughly 11 MB, which can take a few seconds on a slow connection. After that the conversion starts.",
+          "Wait for the message that says the PDF was converted to PDF/A-2b. Large or image-heavy files take longer because the whole file is rewritten.",
+          "Download the result. It is named after your original file with -pdfa added, for example report-pdfa.pdf. Keep your original, because the converted copy is a rewritten file."
+        ],
+        "tip": "The tool always produces PDF/A-2b and does not offer a level picker. If your portal demands PDF/A-1b or PDF/A-3, this output will not match, so confirm what the recipient accepts before converting."
+      },
+      {
+        "heading": "What changes inside the file",
+        "paragraphs": [
+          "Converting is not just renaming. The file is rewritten, and a few things change that are worth knowing before you send it:"
+        ],
+        "bullets": [
+          "Colour is converted to RGB with an sRGB output profile attached, so every colour is defined inside the file. Documents prepared for professional printing in CMYK will see their colours converted, which can shift how some of them look.",
+          "Fonts that the converter can embed are embedded, so text no longer relies on the viewer's installed fonts.",
+          "Features PDF/A does not allow are dropped or flattened where the converter can do so safely. Examples are certain scripts, audio and video, and encryption.",
+          "Visible content stays: text, images and page layout carry over. Text that was selectable normally stays selectable, but check the result.",
+          "File size can go up or down. Embedding fonts and a colour profile adds data, while rewriting can also tidy a file, so compare sizes rather than assuming."
+        ]
+      },
+      {
+        "heading": "Common mistakes and how to fix them",
+        "paragraphs": [
+          "Most failed conversions and rejected uploads come from a short list of problems. Each one has a direct fix:"
+        ],
+        "bullets": [
+          "The tool says the PDF is password-protected. PDF/A does not allow encryption, so the converter cannot read a locked file. Unlock it first with Unlock PDF, then convert the unlocked copy.",
+          "The tool says the file could not be read. The PDF may be damaged. Try re-saving or re-exporting it from the program that created it, then convert again.",
+          "The conversion fails with a general error. The file may use features the converter cannot handle. Try printing the document to PDF from your viewer to produce a simpler copy, then convert that.",
+          "The portal still rejects the file. The portal may be checking for a different level, such as PDF/A-1b, or running a strict validator. Read the rejection message and compare it with the level you produced.",
+          "You protected the file after converting. Adding a password after conversion breaks PDF/A, because encryption is not allowed. Apply any password protection only to a separate copy, never to the archival one.",
+          "The conversion engine will not load. The first run needs to download the engine, so check your connection and reload the page before trying again."
+        ],
+        "tip": "Do your editing first and convert last. Merging, compressing, rotating or adding a watermark after conversion rewrites the file again and can remove the PDF/A properties."
+      },
+      {
+        "heading": "Tips for best results",
+        "bullets": [
+          "Make the file final before converting. Fix page order, orientation and size first, then convert as the very last step.",
+          "Keep two copies: the editable original and the PDF/A master. Treat the archival file as read-only.",
+          "Flatten forms first. Interactive form fields and annotations behave better once flattened, so run Flatten PDF on filled forms before conversion if the recipient only needs the final look.",
+          "Check the output visually. Open the converted file, scroll through every page and look for missing characters, shifted colours and layout changes before you submit it.",
+          "Do not expect the tool to certify the file. The converter applies PDF/A settings, but it does not issue a validation report. If a regulator requires proof of compliance, run the file through the validator that body recommends.",
+          "Mind the size limit. If a file is above 50 MB, shrink it with Compress PDF or split it into parts before converting."
+        ]
+      },
+      {
+        "heading": "Related tasks to do before or after",
+        "paragraphs": [
+          "PDF/A is usually one step in a longer clean-up. Unlock PDF removes a password you are allowed to remove, which you must do before conversion because PDF/A cannot be encrypted. Compress PDF reduces the size of a large scan before conversion, which helps if the destination has an upload limit. Flatten PDF turns form fields into fixed page content so the archival copy cannot be changed by accident. Run them in that order, convert last, and the finished file is ready to submit or store."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the difference between PDF and PDF/A?",
+        "a": "PDF/A is a stricter subset of PDF made for long-term preservation. It requires fonts and colour information to be inside the file and bans features such as encryption and external dependencies. Any PDF viewer can open a PDF/A file."
+      },
+      {
+        "q": "Which PDF/A level does the pdfandimage.com tool create?",
+        "a": "It creates PDF/A-2b. The b level means the visual appearance is preserved. There is no option to choose PDF/A-1 or PDF/A-3 in the tool."
+      },
+      {
+        "q": "Is my file uploaded when I convert it to PDF/A?",
+        "a": "No. The conversion runs in your browser using a WebAssembly engine, so the PDF stays on your device during this step. The only download is the engine itself, which is fetched the first time you use the tool."
+      },
+      {
+        "q": "Can I convert a password-protected PDF to PDF/A?",
+        "a": "Not directly. PDF/A does not allow encryption, and the tool will ask you to unlock the file first. Use the Unlock PDF tool with the password you were given, then convert the unlocked copy."
+      },
+      {
+        "q": "Will converting to PDF/A change how my PDF looks?",
+        "a": "Usually very little, but colours are converted to RGB with an sRGB profile, so print-oriented CMYK colours may shift slightly. Fonts are embedded, so text should look the same on any device. Always scroll through the result before you submit it."
+      },
+      {
+        "q": "Does the tool prove that my file is valid PDF/A?",
+        "a": "No. It converts the file using PDF/A settings but does not produce a compliance report. If a court or agency requires a validated file, check it with the validator they recommend."
+      },
+      {
+        "q": "Does PDF/A make the file bigger?",
+        "a": "It can, because fonts and a colour profile are embedded, but it does not always. The file is rewritten, so the size can go up or down. Compare the sizes, and use Compress PDF first if you are close to an upload limit."
+      },
+      {
+        "q": "Can I edit a PDF/A file afterwards?",
+        "a": "You can open it and edit it in most PDF editors, but changes may break the PDF/A properties. Keep the original editable file, make changes there, and convert again to produce a fresh archival copy."
+      }
+    ]
   }
 ]
 

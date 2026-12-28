@@ -428,7 +428,9 @@
       "workingTitle": "What Is PDF/A? When You Need It and How to Convert",
       "relatedTool": "pdf-to-pdfa",
       "category": "PDF Guides",
-      "status": "pending"
+      "status": "published",
+      "publishedSlug": "what-is-pdf-a-and-when-do-you-need-it",
+      "publishedDate": "2026-12-28"
     },
     {
       "keyword": "how to blur part of an image",
